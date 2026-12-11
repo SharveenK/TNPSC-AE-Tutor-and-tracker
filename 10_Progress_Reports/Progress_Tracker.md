@@ -4,6 +4,8 @@ _Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
+PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Downloads](../13_PDF_Downloads/README.md)
+
 ## Unit progress
 
 | Unit | Subject | Topics | Not Started | Learning | Understood | Practised | Revision Due | Mastered | Accuracy |

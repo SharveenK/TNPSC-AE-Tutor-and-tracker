@@ -22,6 +22,7 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 ## Quick links
 
 - [🔍 Search the portal](search.md)
+- [📥 PDF Downloads (notes + formula sheets, unit-wise and Total Civil)](13_PDF_Downloads/README.md)
 - [Syllabus Tracker (every topic + status)](00_Syllabus/Syllabus_Tracker.md)
 - [Master Formula Index](02_Formula_Book/Master_Formula_Index.md)
 - [Important Values](03_Important_Values/README.md)
@@ -50,6 +51,9 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 10_Progress_Reports/    Progress_Tracker.md + weekly reports
 11_PYQ_Collection/      topic-wise PYQs (genuine vs model, labelled)
 12_Revision_Tracker/    spaced repetition schedule
+13_PDF_Downloads/       PDF tracker + download page (auto-generated)
+pdfs/                   generated notes and formula-sheet PDFs (auto-built)
+scripts/                PDF build script
 ```
 
 ## Status meanings

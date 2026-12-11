@@ -1,0 +1,61 @@
+name: Build study PDFs
+
+# Rebuilds the notes and formula-sheet PDFs whenever notes, formulas,
+# important values or the syllabus tracker change on main.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "00_Syllabus/**"
+      - "01_Subjects/**"
+      - "02_Formula_Book/**"
+      - "03_Important_Values/**"
+      - "scripts/build_pdfs.py"
+      - "scripts/pdf_style.css"
+      - ".github/workflows/build-pdfs.yml"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild every PDF even if unchanged"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pdfs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install pandoc and fonts (Tamil, math, emoji)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q pandoc fonts-noto-core fonts-noto-color-emoji fonts-dejavu-core
+          fc-cache -f
+
+      - name: Build PDFs
+        run: python3 scripts/build_pdfs.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit updated PDFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pdfs 13_PDF_Downloads 01_Subjects/*/README.md
+          if git diff --cached --quiet; then
+            echo "PDFs already up to date"
+            exit 0
+          fi
+          git commit -m "Auto-rebuild study PDFs"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

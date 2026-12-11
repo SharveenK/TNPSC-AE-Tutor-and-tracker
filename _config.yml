@@ -12,5 +12,6 @@ relative_links:
 optional_front_matter:
   remove_originals: true
 exclude:
-  - "*.pdf"
   - CHANGELOG.md.bak
+  - scripts
+  - pdfs/manifest.json
