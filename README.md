@@ -21,6 +21,7 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 
 ## Quick links
 
+- [🔍 Search the portal](search.md)
 - [Syllabus Tracker (every topic + status)](00_Syllabus/Syllabus_Tracker.md)
 - [Master Formula Index](02_Formula_Book/Master_Formula_Index.md)
 - [Important Values](03_Important_Values/README.md)

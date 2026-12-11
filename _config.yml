@@ -1,0 +1,16 @@
+title: "TNPSC AE CIVIL – MY LEARNING PORTAL"
+description: "Notes, formulas, values, tests and revision for TNPSC AE Civil (Code 398)"
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+  collections: false
+optional_front_matter:
+  remove_originals: true
+exclude:
+  - "*.pdf"
+  - CHANGELOG.md.bak
