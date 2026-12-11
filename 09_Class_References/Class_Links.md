@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-11_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -18,4 +18,4 @@ _Will be updated when shared._
 
 | Date | Unit | Topic | Link | Notes file |
 |---|---|---|---|---|
-| – | – | _No classes logged yet_ | – | – |
+| 2026-12-12 | 10 | Estimating, Costing & Valuation – Class 1 (Er. S. Sathish, VGO IAS Academy) | [YouTube live](https://youtube.com/live/TVW3xBcnUNg?feature=share) | [Class 1 notes (provisional)](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) |

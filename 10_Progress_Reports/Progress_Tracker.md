@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-11_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -17,7 +17,7 @@ Updated only from real study logs and test results.
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 17 | 0 | 0 | 0 | 0 | 0 | – |
+| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | – |
 
 ## Test score history
 
