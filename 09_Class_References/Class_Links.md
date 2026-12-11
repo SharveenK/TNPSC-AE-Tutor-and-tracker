@@ -18,4 +18,4 @@ _Will be updated when shared._
 
 | Date | Unit | Topic | Link | Notes file |
 |---|---|---|---|---|
-| 2026-12-12 | 10 | Estimating, Costing & Valuation – Class 1 (Er. S. Sathish, VGO IAS Academy) | [YouTube live](https://youtube.com/live/TVW3xBcnUNg?feature=share) | [Class 1 notes (provisional)](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) |
+| 2026-12-12 | 10 | Estimating, Costing & Valuation – Class 1 (Er. S. Sathish, VGO IAS Academy) | [YouTube live](https://youtube.com/live/TVW3xBcnUNg?feature=share) | [Class 1 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) |

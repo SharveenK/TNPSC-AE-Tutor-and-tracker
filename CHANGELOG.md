@@ -15,3 +15,8 @@
 - Class link added to Class_Links.md. Class 1 PDF listed as pending upload.
 - Topics 10.11 and 10.12 set to Currently Learning; Day 1 recall due 2026-12-13.
 - Provisional revision points added for Estimating Class 1 (from a chat outside the project; to be checked against the PDF).
+
+## 2026-12-12 (Class 1 PDF)
+- Class 1 PDF read in full (47 slides). Provisional Estimating Class 1 points replaced with full Tanglish notes.
+- Added Unit 10 formula file (F10.1, F10.2), Unit 10 important values, Unit 10 PYQ file (11 class-slide PYQs, year unverified).
+- PDF Index updated (PDF private, not committed). 10.15 Building valuation: definition taught, status kept Not Started.
