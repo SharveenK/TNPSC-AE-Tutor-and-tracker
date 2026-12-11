@@ -1,0 +1,34 @@
+# Progress Tracker
+
+_Last Updated: 2026-12-11_ · [🏠 Home](../README.md)
+
+Updated only from real study logs and test results.
+
+## Unit progress
+
+| Unit | Subject | Topics | Not Started | Learning | Understood | Practised | Revision Due | Mastered | Accuracy |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Building Materials and Construction Practices | 23 | 23 | 0 | 0 | 0 | 0 | 0 | – |
+| 2 | Engineering Survey | 16 | 16 | 0 | 0 | 0 | 0 | 0 | – |
+| 3 | Engineering Mechanics and Strength of Materials | 17 | 17 | 0 | 0 | 0 | 0 | 0 | – |
+| 4 | Structural Analysis | 12 | 12 | 0 | 0 | 0 | 0 | 0 | – |
+| 5 | Geotechnical Engineering | 24 | 24 | 0 | 0 | 0 | 0 | 0 | – |
+| 6 | Environmental Engineering and Pollution Control | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
+| 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
+| 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
+| 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
+| 10 | Project Management and Estimation | 17 | 17 | 0 | 0 | 0 | 0 | 0 | – |
+
+## Test score history
+
+| Date | Test type | Score | Accuracy | Notes |
+|---|---|---|---|---|
+| – | _No tests yet_ | – | – | – |
+
+## Weekly reports
+
+| Week | Study days | 1-hour days | Strong | Moderate | Weak | Report |
+|---|---|---|---|---|---|---|
+| – | – | – | – | – | – | – |
+
+Bands: Strong ≥80% · Moderate 60–79% · Weak <60%.
