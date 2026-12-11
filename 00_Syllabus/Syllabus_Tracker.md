@@ -294,6 +294,6 @@ Folder: [`01_Subjects/Unit_10_Project_Management_and_Estimation`](../01_Subjects
 | 10.12 | Technical specifications | 2026-12-12 (Class 1, intro) | Currently Learning | 2026-12-12 |
 | 10.13 | Tender documents | – | Not Started | – |
 | 10.14 | e-tender | – | Not Started | – |
-| 10.15 | Building valuation | – | Not Started | – |
+| 10.15 | Building valuation | 2026-12-12 (definition only) | Not Started | 2026-12-12 |
 | 10.16 | Law relating to contracts | – | Not Started | – |
 | 10.17 | Arbitration | – | Not Started | – |
