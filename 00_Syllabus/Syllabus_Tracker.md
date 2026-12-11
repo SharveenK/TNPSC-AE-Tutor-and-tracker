@@ -1,6 +1,6 @@
 # TNPSC AE Civil (Code 398, Degree Standard) – Syllabus Tracker
 
-_Last Updated: 2026-12-11_
+_Last Updated: 2026-12-12_
 
 Source: official TNPSC syllabus PDF "Civil Engineering (Degree Standard), Code 398" uploaded by me on 2026-12-11. Topics below are split from the official unit text; wording is kept close to the PDF.
 
@@ -290,8 +290,8 @@ Folder: [`01_Subjects/Unit_10_Project_Management_and_Estimation`](../01_Subjects
 | 10.08 | PERT | – | Not Started | – |
 | 10.09 | Methods of project management | – | Not Started | – |
 | 10.10 | Resource planning and management | – | Not Started | – |
-| 10.11 | Types of estimates | – | Not Started | – |
-| 10.12 | Technical specifications | – | Not Started | – |
+| 10.11 | Types of estimates | 2026-12-12 (Class 1) | Currently Learning | 2026-12-12 |
+| 10.12 | Technical specifications | 2026-12-12 (Class 1, intro) | Currently Learning | 2026-12-12 |
 | 10.13 | Tender documents | – | Not Started | – |
 | 10.14 | e-tender | – | Not Started | – |
 | 10.15 | Building valuation | – | Not Started | – |

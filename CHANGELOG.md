@@ -9,3 +9,9 @@
 
 ## 2026-12-11 (diagnostic)
 - Diagnostic baseline test prepared, then skipped by my choice. Recorded as not attempted (no score, not counted as a test or a missed day).
+
+## 2026-12-12
+- Daily log started (`05_Daily_Study_Log/2026-12.md`): class attended, Estimating Class 1, 1 hour done, no doubts.
+- Class link added to Class_Links.md. Class 1 PDF listed as pending upload.
+- Topics 10.11 and 10.12 set to Currently Learning; Day 1 recall due 2026-12-13.
+- Provisional revision points added for Estimating Class 1 (from a chat outside the project; to be checked against the PDF).

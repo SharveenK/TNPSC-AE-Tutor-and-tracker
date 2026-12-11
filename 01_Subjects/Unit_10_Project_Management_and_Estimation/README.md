@@ -1,6 +1,6 @@
 # Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-11_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-12_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
 
 Tanglish teaching notes for each topic will be added here as classes progress (one file per topic, e.g. `01_Topic_Name.md`).
 
@@ -18,8 +18,8 @@ Tanglish teaching notes for each topic will be added here as classes progress (o
 | 10.08 | PERT | – | – | – | Not Started |
 | 10.09 | Methods of project management | – | – | – | Not Started |
 | 10.10 | Resource planning and management | – | – | – | Not Started |
-| 10.11 | Types of estimates | – | – | – | Not Started |
-| 10.12 | Technical specifications | – | – | – | Not Started |
+| 10.11 | Types of estimates | [Class 1 (provisional)](01_Estimating_Class_01.md) | – | – | Currently Learning |
+| 10.12 | Technical specifications | [Class 1 (provisional)](01_Estimating_Class_01.md) | – | – | Currently Learning |
 | 10.13 | Tender documents | – | – | – | Not Started |
 | 10.14 | e-tender | – | – | – | Not Started |
 | 10.15 | Building valuation | – | – | – | Not Started |
