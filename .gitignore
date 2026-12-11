@@ -1,0 +1,3 @@
+# Private class PDFs must never be committed. Only generated study PDFs in pdfs/ are allowed.
+*.pdf
+!pdfs/*.pdf
