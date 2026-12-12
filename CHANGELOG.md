@@ -26,3 +26,6 @@
 - `scripts/build_pdfs.py` includes only topics that are started/completed in the syllabus tracker; a GitHub Action rebuilds PDFs on every push to main and updates their last-updated dates only when content changes.
 - Added PDF tracker + download page (`13_PDF_Downloads/README.md`) and download buttons on every unit page.
 - `.gitignore` now blocks committing any PDF outside `pdfs/`, so private class PDFs stay out of the public repo.
+
+## 2026-12-12 (Saturday weekly test)
+- Saturday test (30 MCQs, Unit 10 Class 1 only, 27/30 = 90%) saved with key, answers and mistakes. Weak-point note added. Topic status unchanged (Currently Learning): one test is not mastery; Day 1 recall still due 2026-12-13.

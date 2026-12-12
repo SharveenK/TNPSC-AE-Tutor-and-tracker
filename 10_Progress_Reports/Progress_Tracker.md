@@ -25,7 +25,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 
 | Date | Test type | Score | Accuracy | Notes |
 |---|---|---|---|---|
-| – | _No tests yet_ | – | – | – |
+| 2026-12-12 | Saturday weekly (30 MCQs, Unit 10 Class 1) | 27/30 | 90% | 3 wrong: QS vs detailed estimate, Nos unit, decimal slip |
 
 ## Weekly reports
 
