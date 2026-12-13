@@ -1,6 +1,6 @@
 # Weak Points – Unit 10 Estimating Class 1
 
-_Last Updated: 2026-12-12_ · [Weak topics](README.md) · [Notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-13_ · [Weak topics](README.md) · [Notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) · [🏠 Home](../README.md)
 
 Source: [Saturday test 2026-12-12](../06_Weekly_Tests/Saturday/2026-12-12_Weekly_Test.md) (27/30). Overall Strong, but 3 slips to fix. History below is never deleted.
 
@@ -24,3 +24,4 @@ Source: [Saturday test 2026-12-12](../06_Weekly_Tests/Saturday/2026-12-12_Weekly
 | Date | Event | Result |
 |---|---|---|
 | 2026-12-12 | Saturday test | Q12, Q18, Q19 wrong |
+| 2026-12-13 | [Sunday cumulative test](../06_Weekly_Tests/Sunday/2026-12-13_Cumulative_Test.md) | QS vs detailed estimate (Q1) ✅ fixed; Nos/running metre (Q5, Q8) ✅ fixed; decimal slip: Q7 ✅ but Q33 ❌ (18 × 1.0 × 0.9 → 1.62), **repeated**, see [Classes 2–4 note](Unit_10_Estimating_Classes_02-04_Weak_Points.md) |

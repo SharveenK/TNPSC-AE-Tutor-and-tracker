@@ -6,10 +6,12 @@ Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 
 
 | Topic ID | Topic | Day 0 (learned) | Day 1 | Day 3 | Day 7 | Day 30 | Band | Next due |
 |---|---|---|---|---|---|---|---|---|
-| 10.11 | Types of estimates | 2026-12-12 | Due 2026-12-13 | 2026-12-15 | 2026-12-19 | 2027-01-11 | – | 2026-12-13 (recall) |
-| 10.12 | Technical specifications | 2026-12-12 | Due 2026-12-13 | 2026-12-15 | 2026-12-19 | 2027-01-11 | – | 2026-12-13 (recall) |
-| 10.11 (C2) | Main/sub estimate, trade & group system, analysis of rates, lead statement, reports – [Class 2](../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | – | 2026-12-14 (recall) |
-| 10.11 (C3) | Centre line & long wall–short wall methods, quantity numericals, deduction rules – [Class 3](../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | – | 2026-12-14 (recall) |
-| 10.11 (C4) | Degree of accuracy, units of measurement, out-turn of labour – [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | – | 2026-12-14 (recall) |
+| 10.11 | Types of estimates | 2026-12-12 | Due 2026-12-13 | 2026-12-15 | 2026-12-19 | 2027-01-11 | Strong (90%, 100%) | 2026-12-13 (recall) |
+| 10.12 | Technical specifications | 2026-12-12 | Due 2026-12-13 | 2026-12-15 | 2026-12-19 | 2027-01-11 | Strong (90%, 100%) | 2026-12-13 (recall) |
+| 10.11 (C2) | Main/sub estimate, trade & group system, analysis of rates, lead statement, reports – [Class 2](../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | Strong (92%) | 2026-12-14 (recall) |
+| 10.11 (C3) | Centre line & long wall–short wall methods, quantity numericals, deduction rules – [Class 3](../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | Moderate (79%) | 2026-12-14 (recall) + extra numerical practice |
+| 10.11 (C4) | Degree of accuracy, units of measurement, out-turn of labour – [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | Strong, borderline (80%) | 2026-12-14 (recall) |
 
 Classes 2–4 (2026-12-13) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.
+
+Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 section (100%); Classes 2–4 = Sunday 2026-12-13 sections. MCQ tests are not counted as Day 1 recall (recall = without notes, in my own words). Class 3 is Moderate, so it gets extra numerical practice at each step. Weak points: [Classes 2–4 note](../04_Weak_Topic_Revision/Unit_10_Estimating_Classes_02-04_Weak_Points.md).

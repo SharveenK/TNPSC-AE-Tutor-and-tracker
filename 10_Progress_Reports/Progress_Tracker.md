@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | – |
+| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | 86% (latest test) |
 
 ## Class coverage
 
@@ -33,11 +33,18 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | Date | Test type | Score | Accuracy | Notes |
 |---|---|---|---|---|
 | 2026-12-12 | Saturday weekly (30 MCQs, Unit 10 Class 1) | 27/30 | 90% | 3 wrong: QS vs detailed estimate, Nos unit, decimal slip |
+| 2026-12-13 | [Sunday cumulative](../06_Weekly_Tests/Sunday/2026-12-13_Cumulative_Test.md) (50 MCQs, Unit 10 Classes 1–4) | 43/50 | 86% | Class 1 100%, Class 2 92%, Class 3 79% (Moderate), Class 4 80%. Decimal slip repeated; Saturday QS and Nos slips fixed |
 
 ## Weekly reports
 
 | Week | Study days | 1-hour days | Strong | Moderate | Weak | Report |
 |---|---|---|---|---|---|---|
 | – | – | – | – | – | – | – |
+
+## Repeated mistakes
+
+| Mistake | Seen | Status |
+|---|---|---|
+| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33 | Open: rough-estimate check before choosing |
 
 Bands: Strong ≥80% · Moderate 60–79% · Weak <60%.
