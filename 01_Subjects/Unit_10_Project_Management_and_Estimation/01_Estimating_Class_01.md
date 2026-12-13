@@ -1,11 +1,12 @@
 # Estimating, Costing & Valuation – Class 1
 
-_Last Updated: 2026-12-12_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-13_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-12 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/TVW3xBcnUNg?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 1" (47 slides, read in full on 2026-12-12; the PDF itself is private and not committed)
 **Syllabus topics:** 10.11 Types of estimates · 10.12 Technical specifications · 10.15 Building valuation (definition only)
 **Status:** Currently Learning (Day 1 recall pending)
+**Next:** [Class 2](02_Estimating_Class_02.md)
 **Related:** [Formulas](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) · [Important values](../../03_Important_Values/Unit_10_Estimation_Values.md) · [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md)
 
 ---
@@ -144,3 +145,4 @@ Moonu data venum: **Drawing, Schedule of rates, Specification** (memory: **D-S-S
 ## Change record
 
 - 2026-12-12: provisional points (from a chat outside the project) replaced with notes made from the full class PDF. Changes vs provisional: added taking off quantities section, data-required details (drawing contents, SOR as tender document), "information not shown in drawing → specification" point, and a textbook note on analysis of rates. "Special specification" is in a slide PYQ, not in the PDF's list of three types.
+- 2026-12-13: added "Next: Class 2" link only (content unchanged).

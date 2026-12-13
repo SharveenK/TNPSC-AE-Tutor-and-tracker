@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -20,6 +20,13 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
 | 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | – |
+
+## Class coverage
+
+| Date | Classes | Topics | Status after class |
+|---|---|---|---|
+| 2026-12-12 | Estimating Class 1 | 10.11, 10.12 (intro), 10.15 (definition) | Currently Learning |
+| 2026-12-13 | Estimating Classes 2, 3, 4 | 10.11 (main/sub estimate, rate analysis, lead, reports, methods of estimation, deductions, units, out-turn) | Currently Learning (no recall check yet) |
 
 ## Test score history
 

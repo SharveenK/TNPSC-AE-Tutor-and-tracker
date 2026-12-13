@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -8,3 +8,8 @@ Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 
 |---|---|---|---|---|---|---|---|---|
 | 10.11 | Types of estimates | 2026-12-12 | Due 2026-12-13 | 2026-12-15 | 2026-12-19 | 2027-01-11 | – | 2026-12-13 (recall) |
 | 10.12 | Technical specifications | 2026-12-12 | Due 2026-12-13 | 2026-12-15 | 2026-12-19 | 2027-01-11 | – | 2026-12-13 (recall) |
+| 10.11 (C2) | Main/sub estimate, trade & group system, analysis of rates, lead statement, reports – [Class 2](../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | – | 2026-12-14 (recall) |
+| 10.11 (C3) | Centre line & long wall–short wall methods, quantity numericals, deduction rules – [Class 3](../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | – | 2026-12-14 (recall) |
+| 10.11 (C4) | Degree of accuracy, units of measurement, out-turn of labour – [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) | 2026-12-13 | Due 2026-12-14 | 2026-12-16 | 2026-12-20 | 2027-01-12 | – | 2026-12-14 (recall) |
+
+Classes 2–4 (2026-12-13) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.

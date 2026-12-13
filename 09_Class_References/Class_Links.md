@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -19,3 +19,6 @@ _Will be updated when shared._
 | Date | Unit | Topic | Link | Notes file |
 |---|---|---|---|---|
 | 2026-12-12 | 10 | Estimating, Costing & Valuation – Class 1 (Er. S. Sathish, VGO IAS Academy) | [YouTube live](https://youtube.com/live/TVW3xBcnUNg?feature=share) | [Class 1 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) |
+| 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 2 (Er. S. Sathish, VGO IAS Academy): main/sub estimate, trade & group system, analysis of rates, lead statement, report writing | [YouTube live](https://youtube.com/live/lIgTHKrHIVY?feature=share) | [Class 2 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) |
+| 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 3 (Er. S. Sathish, VGO IAS Academy): centre line & long wall–short wall methods, quantity numericals, deduction rules | [YouTube live](https://youtube.com/live/xuN_IY0G_84?feature=share) | [Class 3 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) |
+| 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 4 (Er. S. Sathish, VGO IAS Academy): degree of accuracy, units of measurement, task work / out-turn | [YouTube live](https://youtube.com/live/V6PbUaqUQQ0?feature=share) | [Class 4 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) |

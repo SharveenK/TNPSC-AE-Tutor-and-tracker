@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-12_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-13_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -31,3 +31,112 @@ _Last Updated: 2026-12-12_ · [Master index](../Master_Formula_Index.md) · [�
 - **Detailed estimate item cost** = Quantity × Unit rate; total = sum of all item costs.
 
 Source: [Estimating Class 1 notes](../../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md)
+
+## 10.11 Analysis of rates and lead statement (Class 2)
+
+### F10.3 Rate analysis (rate per unit of an item)
+
+**Rate per unit = [Σ (material qty × rate) + Σ (labour nos × wage) + contractor's profit] ÷ quantity of the item**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| Material qty × rate | Each material from standard data book × SOR rate | ₹ |
+| Labour nos × wage | Mazdoor / mason etc. × daily wage | ₹ |
+| Contractor's profit | **10%** (class value) | ₹ |
+
+- **Conditions:** quantities from TN PWD Standard Data Book (or observed data for new items); rates from current SOR.
+- **Example (class, TN PWD data 3.1.16, dispersion trench, 1 No):** 14.4 m³ × ₹149 + 14.4 m³ × ₹645 + 1.8 m³ × ₹480 + 17 × ₹145 + 2 × ₹341 = ₹15,444.60; + profit (slide ₹614.34) = **₹16,058.94 per No**. (Slide's profit figure is not 10% of the subtotal; learn the method, not this total.)
+- **Abstract estimate item cost** = quantity (detailed estimate) × rate (SOR). Total cost = Σ item costs. Class: 30 m³ × ₹1000 = ₹30,000.
+- **Shortcut:** labour ≈ 25% of total cost; contractor's profit 10% (class values).
+
+### F10.4 Lead statement: cost per unit
+
+**Total cost per unit at site = Cost at source + Lead × Conveyance rate**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| Cost at source | First cost of material at quarry/depot | ₹/unit |
+| Lead | Distance from source to site | km |
+| Conveyance rate | Cost per km per unit | ₹/km/unit |
+
+- **Condition:** lead statement needed when material comes from **more than 8 km (5 miles)**. Loading, unloading, stacking charges are also included where applicable.
+- **Example (class):** rough stone 250 + 25 × 5 = **₹375/m³**; sand 12 + 20 × 4 = **₹92/m³**.
+
+## 10.11 Methods of estimation and quantities (Class 3)
+
+### F10.5 Centre line method
+
+**Total centre line length L = Σ centre line lengths − n_T × (t/2)**
+
+For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]**
+
+**Quantity = L × b × h** (masonry, m³) or **L × B_f × d** (foundation excavation/concrete, m³)
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| t | Wall thickness | m |
+| n_T | Number of T-junctions (cross walls) | – |
+| b, h | Wall breadth, height | m |
+| B_f, d | Foundation breadth, depth | m |
+
+- **Conditions:** best for symmetric/regular buildings; deduct t/2 at **each T-junction**, nothing at L-corners.
+- **Example (class):** room 5 × 4 m, t = 0.3 m, h = 4 m → L = 19.2 m; BW = 19.2 × 0.3 × 4 = 23.04 m³; deduct door 2.5 × 0.3 × 2.1 = 1.575 and 2 windows 1.5 × 0.3 × 1.5 × 2 = 1.35 → **net 20.115 m³**.
+- **Example (class):** earthwork, room 4.2 × 3.6 m, t = 0.3, B_f = 0.9, d = 1 → L = 16.8 m → **15.12 m³**.
+
+### F10.6 Long wall – short wall method
+
+**Long wall (out-to-out) = c/c length + t/2 + t/2 = c/c + t**
+**Short wall (in-to-in) = c/c length − t/2 − t/2 = c/c − t**
+
+- **Conditions:** any shape (regular or irregular); used by TN PWD.
+- **Example (class):** room 3 × 5 m internal, t = 0.3, h = 3.5 → long 5.6 m × 2, short 3 m × 2 → 17.2 m → BW = 17.2 × 0.3 × 3.5 = **18.06 m³** (same length as centre line method).
+- **Shortcut:** Long = Larger (+t), Short = Smaller (−t).
+
+### F10.7 Net quantity with deductions
+
+**Net quantity = Gross quantity − Σ (No × l × b × h of openings to be deducted)**
+
+- Masonry: openings **≤ 0.1 m²** not deducted; ends of beams/posts/rafters ≤ **500 cm²** section not deducted.
+- Plastering: **≤ 0.5 m²** no deduction; **0.5–3 m²** deduct one face; **> 3 m²** deduct both faces and add jambs, soffits, sills (IS 1200 Part 12).
+
+### F10.8 Plastering / painting area
+
+**Area = l × h × (number of faces)**, unit m² (thickness given in specification, not in the quantity)
+
+- **Example (class):** 6 m × 5 m wall, both sides = 6 × 5 × 2 = **60 m²**. PYQ: 4 m × 3 m, two faces = **24 m²**.
+
+### F10.9 RCC slab with projection
+
+**V = (L_ext + 2p) × (B_ext + 2p) × t_s**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| L_ext, B_ext | External dimensions of room (incl. walls) | m |
+| p | Projection all around | m |
+| t_s | Slab thickness | m |
+
+- **Example (class homework, solved in Class 4):** (4 + 0.4) × (5 + 0.4) × 0.175 = 4.4 × 5.4 × 0.175 = **4.158 m³**.
+
+## 10.11 Task work and units (Class 4)
+
+### F10.10 Labour required from out-turn
+
+**No. of labourers = Quantity of work ÷ (out-turn per person per day × no. of days)**
+
+- **Example (class PYQ):** disposal of 28.3 m³ surplus earth, out-turn 2.83 m³/person/day, 1 day → 28.3 ÷ 2.83 = **10 mazdoors**.
+- **Values:** excavation rock 1, hard soil 2, ordinary soil 3 m³; BW superstructure (CM/LM) 1 m³; BW arches 0.55 m³ (classroom values; full table in [Class 4 notes](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md#6-task-work--out-turn-of-labour)).
+- **Standard lead = 30 m, standard lift = 1.5 m** (earthwork).
+
+### F10.11 Degree of accuracy and unit conversions
+
+| Measure | Nearest |
+|---|---|
+| L, B, D | 0.01 m |
+| Area | 0.01 m² |
+| Volume | 0.01 m³ |
+| RCC slab thickness | 0.005 m |
+| Steel weight | 1 kg |
+
+- 1 m² = **10.764 sq.ft** (JDO 2025 key: 10.76) · 1 quintal = 100 kg · 1 tonne = 1000 kg.
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md)
