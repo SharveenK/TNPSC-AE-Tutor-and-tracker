@@ -38,3 +38,8 @@
 - PYQ collection: 34 more class-slide/practice questions (#12–45) and 50 JDO 2023–2025 questions (labelled "per coaching compilation, not verified"). Flagged: JDO 2025 Q161 key (26.4 m³) vs my working 13.2 m³; Q154 vs Q156 sand keys disagree; RSJ unit kg vs quintal; electrical fittings points vs Nos.
 - Daily log 2026-12-13, Class Links (3 links), PDF Index, syllabus tracker (10.11 last activity), unit README class table, revision tracker (3 new rows, Day 1 due 2026-12-14), progress tracker class coverage, home page "Latest update".
 - Topic status unchanged: 10.11 Currently Learning (no recall check yet).
+
+## 2026-12-13 (Sunday cumulative test)
+- Sunday cumulative test saved: 50 MCQs on Unit 10 Estimating Classes 1–4, all questions with options, key, my answers, labels. Score 43/50 (86%, Strong); Class 3 section 79% (Moderate).
+- New weak-topic note for Classes 2–4 (7 mistakes, decimal slip repeated from Saturday). Class 1 weak-point log updated (2 of 3 Saturday slips fixed).
+- Sunday test index, progress tracker (score history, repeated mistakes), revision tracker bands, daily log updated.
