@@ -29,3 +29,12 @@
 
 ## 2026-12-12 (Saturday weekly test)
 - Saturday test (30 MCQs, Unit 10 Class 1 only, 27/30 = 90%) saved with key, answers and mistakes. Weak-point note added. Topic status unchanged (Currently Learning): one test is not mastery; Day 1 recall still due 2026-12-13.
+
+## 2026-12-13 (Estimating Classes 2–4)
+- Read in full: ESTIMATION CLASS 2 (33 slides), CLASS 3 (26), CLASS 4 (45) and ESTIMATE JDO QUESTIONS (32 pages). PDFs stay private (not committed).
+- New notes: `02_Estimating_Class_02.md`, `03_Estimating_Class_03.md`, `04_Estimating_Class_04.md` (Unit 10). Class 1 notes unchanged except a "Next" link.
+- Formula sheet: added F10.3–F10.11 (rate analysis, lead statement, centre line, long wall–short wall, deductions, plastering area, slab with projection, labour from out-turn, accuracy/units). Master Formula Index updated.
+- Important values: 21 new Unit 10 rows. Deduction rules checked against IS 1200 Parts 3 and 12; slide typo "500 sq.m" corrected to 500 sq.cm.
+- PYQ collection: 34 more class-slide/practice questions (#12–45) and 50 JDO 2023–2025 questions (labelled "per coaching compilation, not verified"). Flagged: JDO 2025 Q161 key (26.4 m³) vs my working 13.2 m³; Q154 vs Q156 sand keys disagree; RSJ unit kg vs quintal; electrical fittings points vs Nos.
+- Daily log 2026-12-13, Class Links (3 links), PDF Index, syllabus tracker (10.11 last activity), unit README class table, revision tracker (3 new rows, Day 1 due 2026-12-14), progress tracker class coverage, home page "Latest update".
+- Topic status unchanged: 10.11 Currently Learning (no recall check yet).

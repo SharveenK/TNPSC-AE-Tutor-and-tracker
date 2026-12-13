@@ -1,9 +1,9 @@
 # PYQ Collection
 
-_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
 
 Topic-wise. Every question is labelled **[Genuine PYQ – year/source verified]** or **[AI model question]**. Years and sources are given only when verified.
 
 | Unit | Topic | Genuine PYQs | Model questions | File |
 |---|---|---|---|---|
-| 10 | Estimate, quantities, SOR, specifications | 0 verified (11 class-slide PYQs, year unverified) | 0 | [Unit 10 Estimation](Unit_10_Estimation.md) |
+| 10 | Estimate, quantities, SOR, specifications, main estimate, rate analysis, methods of estimation, units, out-turn | 0 verified (45 class-slide PYQs/practice Qs, year unverified; 50 JDO 2023–2025 questions from a coaching compilation, not verified) | 0 | [Unit 10 Estimation](Unit_10_Estimation.md) |

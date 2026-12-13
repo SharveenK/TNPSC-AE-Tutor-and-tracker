@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-12_
+_Last Updated: 2026-12-13_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -18,6 +18,12 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 8 | Hydraulics and Water Resources Engineering | 20 | [Unit 08](01_Subjects/Unit_08_Hydraulics_and_Water_Resources/README.md) |
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
+
+## Latest update (2026-12-13)
+
+- Estimating Classes 2, 3, 4 notes: [Class 2](01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md)
+- New formulas F10.3–F10.11 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md)
+- JDO 2023–2025 estimation questions in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md)
 
 ## Quick links
 

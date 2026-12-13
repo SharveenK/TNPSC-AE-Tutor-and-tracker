@@ -1,6 +1,6 @@
 # Class PDF / Material Index
 
-_Last Updated: 2026-12-12_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
 
 Private class PDFs are listed here by name; they are not committed to a public repo without my permission.
 
@@ -8,3 +8,7 @@ Private class PDFs are listed here by name; they are not committed to a public r
 |---|---|---|---|---|
 | 2026-12-11 | All | Official TNPSC syllabus (Code 398) | 398- Civil Engineering - UG.pdf | [Syllabus Tracker](../00_Syllabus/Syllabus_Tracker.md) |
 | 2026-12-12 | 10 | Estimating, Costing & Valuation – Class 1 | ESTIMATION CLASS 1.pdf (47 slides, private, not committed) | [Class 1 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/01_Estimating_Class_01.md) |
+| 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 2 | ESTIMATION CLASS 2.pdf (33 slides, private, not committed) | [Class 2 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) |
+| 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 3 | ESTIMATION CLASS 3.pdf (26 slides, private, not committed) | [Class 3 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) |
+| 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 4 | ESTIMATION CLASS 4.pdf (45 slides, private, not committed) | [Class 4 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) |
+| 2026-12-13 | 10 | JDO past-paper questions (Estimating, Costing & Valuation; JDO 2023, 2024, 2025) | ESTIMATE JDO QUESTIONS.pdf (32 pages, coaching compilation, private, not committed) | [PYQ collection](../11_PYQ_Collection/Unit_10_Estimation.md#jdo-past-paper-questions-from-the-estimate-jdo-questions-compilation-added-2026-12-13) |
