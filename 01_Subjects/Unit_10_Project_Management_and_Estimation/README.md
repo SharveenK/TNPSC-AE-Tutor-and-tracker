@@ -1,6 +1,6 @@
 # Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-13_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-14_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
 
 Tanglish teaching notes, one file per class, in class order:
 
@@ -10,6 +10,7 @@ Tanglish teaching notes, one file per class, in class order:
 | 2 | 2026-12-13 | Main / sub estimate, trade vs group system, analysis of rates, standard data book, observed data, task work, lead statement, report writing | [Class 2](02_Estimating_Class_02.md) |
 | 3 | 2026-12-13 | Centre line and long wall–short wall methods, quantity numericals, deduction rules, window parts | [Class 3](03_Estimating_Class_03.md) |
 | 4 | 2026-12-13 | Degree of accuracy, units of measurement, plaster thickness, hold fasts, out-turn of labour | [Class 4](04_Estimating_Class_04.md) |
+| 5 | 2026-12-14 | Material quantity calculation: steel thumb rule, steel weight D²/162, densities, cement bag (50 kg = 35 L), modular and traditional brick sizes, wall thickness, bricks per m³ | [Class 5](05_Estimating_Class_05.md) |
 
 Practice: [PYQ collection](../../11_PYQ_Collection/Unit_10_Estimation.md) (class-slide PYQs + JDO 2023–2025 questions).
 
@@ -37,7 +38,7 @@ Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md
 | 10.08 | PERT | – | – | – | Not Started |
 | 10.09 | Methods of project management | – | – | – | Not Started |
 | 10.10 | Resource planning and management | – | – | – | Not Started |
-| 10.11 | Types of estimates | [Class 1](01_Estimating_Class_01.md) · [Class 2](02_Estimating_Class_02.md) · [Class 3](03_Estimating_Class_03.md) · [Class 4](04_Estimating_Class_04.md) | [F10.1–F10.11](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
+| 10.11 | Types of estimates | [Class 1](01_Estimating_Class_01.md) · [Class 2](02_Estimating_Class_02.md) · [Class 3](03_Estimating_Class_03.md) · [Class 4](04_Estimating_Class_04.md) · [Class 5](05_Estimating_Class_05.md) | [F10.1–F10.15](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.12 | Technical specifications | [Class 1](01_Estimating_Class_01.md) | – | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.13 | Tender documents | – | – | – | Not Started |
 | 10.14 | e-tender | – | – | – | Not Started |

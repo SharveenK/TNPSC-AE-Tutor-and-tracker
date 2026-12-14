@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-13_
+_Last Updated: 2026-12-14_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,7 +19,12 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-13)
+## Latest update (2026-12-14)
+
+- Estimating Class 5 notes: [material quantity calculation](01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) (steel D²/162, densities, cement bag 50 kg = 35 L, brick sizes, 500 bricks/m³)
+- New formulas F10.12–F10.15 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 11 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 3 more class-slide PYQs in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#material-quantity-calculation-class-5)
+
+### Earlier (2026-12-13)
 
 - Estimating Classes 2, 3, 4 notes: [Class 2](01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md)
 - New formulas F10.3–F10.11 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md)

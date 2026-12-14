@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-13_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-14_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -87,13 +87,23 @@ Same label as above: **[Class-slide PYQ – year/source not verified]** unless s
 | 44 | Unit in MKS for steel works using RSJ | Quintal (slide key; class list says kg) | Class-slide PYQ, unverified, **conflict** |
 | 45 | Unit of payment for grouting cracks, joints | Per metre | Class-slide PYQ, unverified |
 
+## Material quantity calculation (Class 5)
+
+| # | Question (short) | Answer | Label |
+|---|---|---|---|
+| 46 | Actual size of standard modular brick tile (options 19×9×4, 19×9×9, 20×10×10, 20×10×5 cm) | 19 cm × 9 cm × 4 cm | Class-slide PYQ (slide Q.93); teacher wrote "Sep-18-2021" on the slide, exam not verified |
+| 47 | Number of bricks of size 20 × 10 × 10 cm for 100 m³ of masonry (500 / 5000 / 50,000 / 5,00,000) | 50,000 (500 per m³ × 100) | Class-slide PYQ (slide Q.95), year/source not verified |
+| 48 | Weight of one bag of cement (45 / 50 / 60 / 65 kg) | 50 kg (volume 0.0347 m³ ≈ 35 L) | Class-slide PYQ (slide Q.196), year/source not verified |
+
+**Pattern (Class 5):** actual vs nominal brick size, bricks per m³, and cement bag weight/volume are one-line value questions. Teacher expects 2–3 TNPSC questions from material quantity calculation.
+
 ---
 
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
 
-Taught = covered in Classes 1–4. **Not yet taught** = topic not covered in class yet (attempt later).
+Taught = covered in Classes 1–5 (Q24 and Q125 re-marked Taught on 2026-12-14). **Not yet taught** = topic not covered in class yet (attempt later).
 
 ## JDO 2023
 
@@ -101,7 +111,7 @@ Taught = covered in Classes 1–4. **Not yet taught** = topic not covered in cla
 |---|---|---|---|
 | 22 | Floor area includes the area of the balcony up to | 50% | Not yet taught (plinth/floor area rules) |
 | 23 | Detailed estimate: areas worked out to nearest | 0.01 m² | Taught (Class 4) |
-| 24 | Bricks for 1 m³ brickwork in CM 1:5 | 500 Nos | Not yet taught (material calculation) |
+| 24 | Bricks for 1 m³ brickwork in CM 1:5 | 500 Nos | Taught (Class 5: 500 modular bricks per m³) |
 | 25 | Cement for mortar 1:2, thumb rule, 1 m³ | 0.5 m³ | Not yet taught (thumb rule: cement = 1 ÷ sand parts → 1/2) |
 | 26 | Lime mortar 1:1½: lime and sand in m³ | Lime 0.5, sand 1 | Not yet taught |
 | 27 | Work done by a labour in one day (8 h), normal condition | Out-turn of the labour | Taught (Class 2) |
@@ -112,7 +122,7 @@ Taught = covered in Classes 1–4. **Not yet taught** = topic not covered in cla
 | 122 | Revised estimate gives | Revised quantities and rates of items of original estimate | Not yet taught |
 | 123 | Estimate with itemwise quantities, unit rates, expenditure | Detailed estimate | Taught (Class 1) |
 | 124 | Document with detailed description of all items with current rates | Schedule of rates | Taught (Class 1) |
-| 125 | Standard modular bricks for 1 m³ of masonry | 500 | Not yet taught |
+| 125 | Standard modular bricks for 1 m³ of masonry | 500 | Taught (Class 5) |
 | 126 | Actual size of standard modular brick | 19 × 9 × 9 cm | Taught (Class 4 dimension unit; size itself from Unit 1) |
 | 127 | Procedure by which quantities of items are worked out | Taking off quantities | Taught (Class 1) |
 | 128 | Contingencies for petty/unforeseen items vary from | 2% to 5% | Not yet taught |

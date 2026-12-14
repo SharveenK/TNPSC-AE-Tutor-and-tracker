@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-14_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -17,3 +17,7 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.11 RCC slab | F10.9 V = (L + 2p)(B + 2p) × t | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |
 | 10 | 10.11 Task work | F10.10 Labourers = qty ÷ (out-turn × days) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |
 | 10 | 10.11 Accuracy & units | F10.11 Nearest 0.01 m / m² / m³; 1 m² = 10.764 sq.ft | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |
+| 10 | 10.11 Material quantity | F10.12 Steel weight W = D²L/162 (kg; D mm, L m) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |
+| 10 | 10.11 Material quantity | F10.13 Thumb-rule steel = p% × V_concrete × 7850 | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |
+| 10 | 10.11 Material quantity | F10.14 1 cement bag = 50/1440 = 0.0347 m³ ≈ 35 L | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |
+| 10 | 10.11 Material quantity | F10.15 Bricks = V ÷ nominal brick volume (500 per m³) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |

@@ -6,7 +6,7 @@ _Last Updated: 2026-12-13_ · [Unit 10](README.md) · [🏠 Home](../../README.m
 **Source:** class PDF "ESTIMATION CLASS 4" (45 slides, read in full on 2026-12-13; the PDF itself is private and not committed)
 **Syllabus topics:** 10.11 Types of estimates (degree of accuracy, units of measurement for materials and works, task work / out-turn of labour)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 3](03_Estimating_Class_03.md)
+**Previous:** [Class 3](03_Estimating_Class_03.md) · **Next:** [Class 5](05_Estimating_Class_05.md)
 **Related:** [Formulas](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) · [Important values](../../03_Important_Values/Unit_10_Estimation_Values.md) · [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md)
 
 ---
@@ -243,3 +243,4 @@ See [F10.10](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_E
 ## Change record
 
 - 2026-12-13: created from the full Class 4 PDF (45 slides incl. 27 image/PYQ slides). Flags: RSJ kg vs quintal; electrical fittings points vs Nos; "7.5 cu.m" for 2.5 cm CC floor likely an area unit.
+- 2026-12-14: added "Next: Class 5" link only (content unchanged).

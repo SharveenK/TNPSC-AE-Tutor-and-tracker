@@ -1,6 +1,6 @@
 # Class PDF / Material Index
 
-_Last Updated: 2026-12-13_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-14_ · [🏠 Home](../README.md)
 
 Private class PDFs are listed here by name; they are not committed to a public repo without my permission.
 
@@ -12,3 +12,4 @@ Private class PDFs are listed here by name; they are not committed to a public r
 | 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 3 | ESTIMATION CLASS 3.pdf (26 slides, private, not committed) | [Class 3 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) |
 | 2026-12-13 | 10 | Estimating, Costing & Valuation – Class 4 | ESTIMATION CLASS 4.pdf (45 slides, private, not committed) | [Class 4 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) |
 | 2026-12-13 | 10 | JDO past-paper questions (Estimating, Costing & Valuation; JDO 2023, 2024, 2025) | ESTIMATE JDO QUESTIONS.pdf (32 pages, coaching compilation, private, not committed) | [PYQ collection](../11_PYQ_Collection/Unit_10_Estimation.md#jdo-past-paper-questions-from-the-estimate-jdo-questions-compilation-added-2026-12-13) |
+| 2026-12-14 | 10 | Estimating, Costing & Valuation – Class 5 | ESTIMATION CLASS 5.pdf (17 slides, private, not committed) | [Class 5 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) |

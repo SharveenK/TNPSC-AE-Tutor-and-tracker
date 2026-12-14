@@ -43,3 +43,12 @@
 - Sunday cumulative test saved: 50 MCQs on Unit 10 Estimating Classes 1–4, all questions with options, key, my answers, labels. Score 43/50 (86%, Strong); Class 3 section 79% (Moderate).
 - New weak-topic note for Classes 2–4 (7 mistakes, decimal slip repeated from Saturday). Class 1 weak-point log updated (2 of 3 Saturday slips fixed).
 - Sunday test index, progress tracker (score history, repeated mistakes), revision tracker bands, daily log updated.
+
+## 2026-12-14 (Estimating Class 5)
+- Read in full: ESTIMATION CLASS 5 (17 slides). PDF stays private (not committed).
+- New notes: `05_Estimating_Class_05.md` (Unit 10): steel thumb rule, steel weight D²/162 with derivation, density table, cement bag volume, unit conversions, modular/traditional brick sizes, frog, wall thickness, bricks per m³. Class 4 notes unchanged except a "Next" link.
+- Formula sheet: added F10.12–F10.15. Master Formula Index updated.
+- Important values: 11 new Unit 10 rows. Checked against IS 456 cl. 19.2.1 (PCC 24, RCC 25 kN/m³) and IS 1077 (brick sizes, frog). Flagged: coarse aggregate 2300 and cement mortar 2320 kg/m³ (class values differ from common bulk-density references); frog depth 1–2 cm (class) vs 10 mm (IS 1077); 4⅜" = 11.1 cm vs textbook 11.2 cm.
+- PYQ collection: class-slide questions #46–48 (unverified). JDO Q24 and Q125 (bricks per m³) re-marked Taught.
+- Daily log 2026-12-14, Class Links, PDF Index, syllabus tracker, unit README class table, revision tracker (C5 row, Day 1 due 2026-12-15), progress tracker class coverage, home page "Latest update".
+- Topic status unchanged: 10.11 Currently Learning.

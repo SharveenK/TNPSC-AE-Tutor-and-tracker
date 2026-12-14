@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-13_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-14_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -139,4 +139,49 @@ For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]*
 
 - 1 m² = **10.764 sq.ft** (JDO 2025 key: 10.76) · 1 quintal = 100 kg · 1 tonne = 1000 kg.
 
-Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md)
+## 10.11 Material quantity calculation (Class 5)
+
+### F10.12 Weight of steel bar
+
+**W = D² L / 162** (kg) · per metre **W = 0.00617 D²** kg/m · L in feet: **W = D² L / 533**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| D | Bar diameter | mm |
+| L | Bar length | m (or ft for /533) |
+| W | Weight | kg |
+
+- **Derivation:** W = ρ × V = 7850 × (π/4)(D × 10⁻³)² × L = 0.006165 D² L ≈ D² L / 162 (slide with π = 3.14: D² L / 162.28).
+- **Conditions:** steel density 7850 kg/m³; D must be in mm.
+- **Example (class):** 10 mm → 100/162.28 = **0.616 kg/m**; 12 mm → 144/162.28 = **0.887 kg/m**.
+- **Application:** bar bending schedule weights, steel quantity in estimate.
+- **Shortcut:** double the dia → 4 × weight (16 mm = 4 × 8 mm).
+
+### F10.13 Steel by thumb rule (no detailed design)
+
+**Steel weight = (p/100) × V_concrete × 7850** (kg)
+
+- p = slab/lintel 0.6–1%, beam 1–2%, column 1–5%, footing/raft 0.5–0.8% (classroom values).
+- **Example (mine):** 10 m³ slab at 1% → 0.1 m³ × 7850 = **785 kg**.
+
+### F10.14 Volume of one cement bag
+
+**V = W / ρ = 50 / 1440 = 0.0347 m³ ≈ 0.035 m³ = 35 litres** · **bags in 1 m³ = 1440 / 50 = 28.8**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W | Weight of bag | 50 kg |
+| ρ | Density of cement | 1440 kg/m³ |
+
+- 1 m³ = 1000 litres.
+- **Application:** converting dry cement volume (from mix ratio) into bags.
+
+### F10.15 Number of bricks
+
+**N = V_masonry ÷ (nominal volume of one brick)**
+
+- Modular brick nominal 0.2 × 0.1 × 0.1 = 0.002 m³ → **500 bricks/m³**.
+- **Example (class PYQ):** 100 m³ → 500 × 100 = **50,000 Nos**.
+- **Trap:** use nominal size (with 10 mm mortar), not actual 19 × 9 × 9 cm.
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md)
