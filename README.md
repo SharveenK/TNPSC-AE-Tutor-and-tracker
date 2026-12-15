@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-14_
+_Last Updated: 2026-12-15_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,7 +19,13 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-14)
+## Latest update (2026-12-15)
+
+- Estimating Class 6 notes: [PYQ revision + mortar for brickwork](01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) (units, 0.01 accuracy, quick numericals, dry mortar 0.3 m³ per m³ brickwork)
+- Estimating Class 7 notes: [mortar and concrete materials](01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) (dry volume 1.52 / 1.57 / 1.54, plaster and flooring table, thumb rule 1440/n, lime and surki mortar)
+- New formulas F10.16–F10.20 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 11 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 20 more class-slide PYQs in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#classes-6-and-7-pyq-revision-mortar-and-concrete-materials)
+
+### Earlier (2026-12-14)
 
 - Estimating Class 5 notes: [material quantity calculation](01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) (steel D²/162, densities, cement bag 50 kg = 35 L, brick sizes, 500 bricks/m³)
 - New formulas F10.12–F10.15 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 11 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 3 more class-slide PYQs in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#material-quantity-calculation-class-5)

@@ -1,9 +1,9 @@
 # PYQ Collection
 
-_Last Updated: 2026-12-14_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-15_ · [🏠 Home](../README.md)
 
 Topic-wise. Every question is labelled **[Genuine PYQ – year/source verified]** or **[AI model question]**. Years and sources are given only when verified.
 
 | Unit | Topic | Genuine PYQs | Model questions | File |
 |---|---|---|---|---|
-| 10 | Estimate, quantities, SOR, specifications, main estimate, rate analysis, methods of estimation, units, out-turn, material quantities (steel, cement, bricks) | 0 verified (48 class-slide PYQs/practice Qs, year unverified; 50 JDO 2023–2025 questions from a coaching compilation, not verified) | 0 | [Unit 10 Estimation](Unit_10_Estimation.md) |
+| 10 | Estimate, quantities, SOR, specifications, main estimate, rate analysis, methods of estimation, units, out-turn, material quantities (steel, cement, bricks, mortar, concrete) | 0 verified (68 class-slide PYQs/practice Qs incl. 8 marked "JDO 2026" by the teacher, year unverified; 50 JDO 2023–2025 questions from a coaching compilation, not verified) | 0 | [Unit 10 Estimation](Unit_10_Estimation.md) |

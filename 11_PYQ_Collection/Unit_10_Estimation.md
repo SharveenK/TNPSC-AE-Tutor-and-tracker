@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-14_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-15_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -97,13 +97,44 @@ Same label as above: **[Class-slide PYQ – year/source not verified]** unless s
 
 **Pattern (Class 5):** actual vs nominal brick size, bricks per m³, and cement bag weight/volume are one-line value questions. Teacher expects 2–3 TNPSC questions from material quantity calculation.
 
+## Classes 6 and 7: PYQ revision, mortar and concrete materials
+
+Added 2026-12-15. Questions already in this file (JDO 2023–2025 compilation, Class 4 slides) are **not repeated**; their status is updated in the JDO tables below. Labels: **[JDO 2026 – per teacher's slide note, not verified]** = the teacher wrote "TNPSC-JDO-2026" (Class 6) or "Nov-22-2026 JDO (443)" (Class 7) on the slide; I have not seen the official paper or key. Others: **[Class-slide PYQ – year/source not verified]**.
+
+| # | Question (short) | Answer | Label / my check |
+|---|---|---|---|
+| 49 | Cement used 8,000 kg: no. of standard bags | 160 | JDO 2026 per teacher, not verified. 8000 ÷ 50 = 160 ✔ |
+| 50 | Area of RCC roof, room 6 m × 6 m, wall 200 mm, slab 100 mm | 40.96 m² | JDO 2026 per teacher, not verified. 6.4 × 6.4 = 40.96 ✔ (38.44 = trap) |
+| 51 | Unit for laying of tile | m² | JDO 2026 per teacher, not verified |
+| 52 | RCC 1:2:4 (10 m³, incl. centering, shuttering, bending & binding): labour as % of material cost (approx.) | 25% | JDO 2026 per teacher, not verified |
+| 53 | Tiles are measured in | Sq.m | JDO 2026 per teacher, not verified. ⚠️ Class 4 list said tiles = Nos (see Class 6 §2) |
+| 54 | Units of measurement for concrete work | m³ | JDO 2026 per teacher, not verified |
+| 55 | Earthwork excavation 8 m × 5 m × 0.7 m | 28 m³ | JDO 2026 per teacher, not verified. ✔ |
+| 56 | BIS: dimensions of works measured to an accuracy of | 0.01 m | Class-slide PYQ (Q77), unverified |
+| 57 | Unit of reinforcement steel | Quintal (1 q = 100 kg) | Class-slide PYQ (Q73), unverified (weight unit; only weight option) |
+| 58 | Match: earthwork excavation / masonry well sinking / supply of steel / switches & plugs | m³ / metre / quintal / numbers (option 4-3-1-2) | Class-slide PYQ (Q72), unverified |
+| 59 | Cost of plastering 24 m² at ₹8.50 per m² | ₹204 | Class-slide PYQ (Q70), unverified. ✔ |
+| 60 | Capacity of septic tank for 50 users at 0.08 m³ per user | 4.00 m³ | Class-slide PYQ (Q21), unverified. ✔ |
+| 61 | Cement for 1 m³ CC 1:5:10 with 40 mm aggregate | 0.095 m³ | Class-slide (teacher marked "JDO"; Q186), unverified. 1.52/16 = 0.095 ✔ |
+| 62 | Cement in m³ by thumb rule, CM 1:6 – 1 m³ | 0.166 m³ | JDO 22-Nov-2026 (443) per teacher, not verified. 1/6 ✔ |
+| 63 | Cement for 1 m³ CC 1:4:8 using 40 mm aggregate | 0.116 m³ | Class-slide PYQ (Q10), unverified. 1.52/13 = 0.117 ✔ (nearest) |
+| 64 | Dry materials for 1:2:4 CC (take dry 1.54 m³): cement bags, sand, aggregate | 6.34 bags; 0.44 m³; 0.88 m³ | Class-slide PYQ (Q17), unverified. 0.22 × 1440 / 50 = 6.34 ✔ |
+| 65 | Cement for 1 m³ CC 1:2:4 | 324 kg | Class-slide PYQ (Q75), unverified. 1.57/7 × 1440 = 323 ✔ (RCC factor); with 1.52 → 313, with 1.54 → 317 |
+| 66 | Cement by thumb rule, CM 1:3 – 1 m³ | 480 kg | Class-slide PYQ (Q74), unverified. 1440/3 ✔ |
+| 67 | Cement in kg by thumb rule, CM 1:6 – 1 m³ | 240 kg | Class-slide PYQ (Q195), unverified. 1440/6 ✔ |
+| 68 | Earnest Money Deposit is | Depositing 2% of contract value | Class-slide PYQ (Q194), unverified. Textbook value; TN tender rules to be checked in 10.13 |
+
+**Class problems (not PYQs, for practice):** SSC-JE (per teacher) 12 mm plaster 1:6 on 100 m² → cement 0.279 m³; 100 m² 4 cm floor 1:2:4 → cement 0.943 m³; 100 m³ PCC 1:4:8 → 11.69 / 46.77 / 93.54 m³; 20 m³ RCC 1:2:4 sand → class 8.8 m³ (⚠️ 8.97 with 1.57; 8.8 needs 1.54); 100 m³ PCC 1:2:4 cement → 21.7 ≈ 21 m³; 5,000 bricks in CM 1:2 → sand 2 m³. Workings in [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md).
+
+**Pattern (Classes 6–7):** JDO 2026 again asked units (m², m³), a bag count and two one-step numericals. Material questions are always "dry volume × parts ÷ total" or "thumb rule 1/n". Know 1.52 / 1.54 / 1.57 and pick the nearest option.
+
 ---
 
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
 
-Taught = covered in Classes 1–5 (Q24 and Q125 re-marked Taught on 2026-12-14). **Not yet taught** = topic not covered in class yet (attempt later).
+Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; Q25, Q26, Q154, Q156, Q175, Q176, Q177, Q178 re-marked on 2026-12-15). **Not yet taught** = topic not covered in class yet (attempt later).
 
 ## JDO 2023
 
@@ -112,8 +143,8 @@ Taught = covered in Classes 1–5 (Q24 and Q125 re-marked Taught on 2026-12-14).
 | 22 | Floor area includes the area of the balcony up to | 50% | Not yet taught (plinth/floor area rules) |
 | 23 | Detailed estimate: areas worked out to nearest | 0.01 m² | Taught (Class 4) |
 | 24 | Bricks for 1 m³ brickwork in CM 1:5 | 500 Nos | Taught (Class 5: 500 modular bricks per m³) |
-| 25 | Cement for mortar 1:2, thumb rule, 1 m³ | 0.5 m³ | Not yet taught (thumb rule: cement = 1 ÷ sand parts → 1/2) |
-| 26 | Lime mortar 1:1½: lime and sand in m³ | Lime 0.5, sand 1 | Not yet taught |
+| 25 | Cement for mortar 1:2, thumb rule, 1 m³ | 0.5 m³ | Taught (Class 7 thumb rule: 1/2) |
+| 26 | Lime mortar 1:1½: lime and sand in m³ | Lime 0.5, sand 1 | Taught (Class 7). ⚠️ Class method for 1:1½ gives lime 1/1.5 = **0.667**, sand 1; 0.5 : 1 is the 1:2 answer. No option has 0.667; check the official key |
 | 27 | Work done by a labour in one day (8 h), normal condition | Out-turn of the labour | Taught (Class 2) |
 | 28 | Detailed estimate: areas worked out to nearest | 0.01 m² | Taught (Class 4) |
 | 29 | Unit for white washing | m² | Taught (Class 4) |
@@ -138,10 +169,10 @@ Taught = covered in Classes 1–5 (Q24 and Q125 re-marked Taught on 2026-12-14).
 | 172 | Unit for silt clearance in channel | m³ | Taught by rule (volume → m³) |
 | 173 | Percentage added as contingencies in building works | 5% | Not yet taught (note: JDO 2023 key says range 2–5%) |
 | 174 | Unit for painting doors and windows | Sq.m | Taught (Class 4) |
-| 175 | Cement for mortar 1:4, thumb rule, 1 m³ | 0.25 m³ | Not yet taught (1/4) |
-| 176 | Dimension of traditional brick | 9" × 4½" × 3" | Unit 1 topic |
-| 177 | In valuation, "cost" indicates | Actual amount incurred to produce | Not yet taught (valuation) |
-| 178 | Cement for 1 m³ of CC 1:4:8 | 167 kg | Not yet taught. My check: dry volume ≈ 1.52 m³ → cement = 1.52 × 1/13 × 1440 kg/m³ ≈ 168 kg ✔ |
+| 175 | Cement for mortar 1:4, thumb rule, 1 m³ | 0.25 m³ | Taught (Class 7 thumb rule: 1/4) |
+| 176 | Dimension of traditional brick | 9" × 4½" × 3" | Taught (Class 5: traditional brick nominal size; repeated in Class 6) |
+| 177 | In valuation, "cost" indicates | Actual amount incurred to produce | Discussed in Class 6 PYQ revision (valuation theory comes later) |
+| 178 | Cement for 1 m³ of CC 1:4:8 | 167 kg | Taught (Class 7). My check: dry volume ≈ 1.52 m³ → cement = 1.52 × 1/13 × 1440 kg/m³ ≈ 168 kg ✔ |
 | 179 | Built-up covered area at floor level of basement | Plinth area | Not yet taught |
 | 180 | Unit for earth filling in excavation in foundation | m³ | Taught (Class 4) |
 
@@ -157,9 +188,9 @@ Taught = covered in Classes 1–5 (Q24 and Q125 re-marked Taught on 2026-12-14).
 | 151 | 1 m² = ___ sq.ft | 10.76 | Taught (F10.1 shortcut: 10.764) |
 | 152 | Cost of 3.6 m³ brickwork at ₹320/m³ | ₹1,152 | Taught (qty × rate): 3.6 × 320 = 1,152 ✔ |
 | 153 | Volume of earthwork for road embankment, area 50 m², length 100 m | 5000 m³ | Taught (area × length): 50 × 100 = 5,000 ✔ |
-| 154 | Sand for 1 m³ CC 1:1.5:3 (20 mm aggregate) | 0.428 m³ | Not yet taught (dry-volume factor; see Q156) |
+| 154 | Sand for 1 m³ CC 1:1.5:3 (20 mm aggregate) | 0.428 m³ | Taught (Class 7): RCC 20 mm, 1.57 × 1.5/5.5 = 0.428 ✔ |
 | 155 | Rent lawfully charged on a tenant | Standard rent | Not yet taught (valuation) |
-| 156 | Sand for 1 m³ CC 1:1.5:3 | 0.45 m³ | Not yet taught. ⚠️ Same mix as Q154 but a different key (0.428 vs 0.45): the two keys use different dry-volume factors (about 1.57 vs 1.65). Check the official key before trusting either. |
+| 156 | Sand for 1 m³ CC 1:1.5:3 | 0.45 m³ | Taught (Class 7). ⚠️ Same mix as Q154 but a different key: 0.45 = factor 1.65. Teacher worked it with 1.54, but 1.54 × 1.5/5.5 = **0.42**; 0.45 is just the nearest option (0.50 / 0.45 / 0.75 / 1.00). Check the official key. |
 | 157 | Value at end of utility period without being dismantled | Salvage value | Not yet taught (valuation) |
 | 158 | Foundation concrete measured in | m³ | Taught (Class 4) |
 | 159 | Degree of accuracy for areas | 0.01 m² | Taught (Class 4) |

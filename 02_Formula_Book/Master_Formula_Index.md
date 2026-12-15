@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-14_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-15_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -21,3 +21,8 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.11 Material quantity | F10.13 Thumb-rule steel = p% × V_concrete × 7850 | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |
 | 10 | 10.11 Material quantity | F10.14 1 cement bag = 50/1440 = 0.0347 m³ ≈ 35 L | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |
 | 10 | 10.11 Material quantity | F10.15 Bricks = V ÷ nominal brick volume (500 per m³) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-14 |
+| 10 | 10.11 Mortar & concrete | F10.16 Dry mortar for 1 m³ brickwork = (1 − 500 × 0.001539) × 1.3 ≈ 0.3 m³ | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
+| 10 | 10.11 Mortar & concrete | F10.17 Material = dry volume × parts ÷ total parts; kg = m³ × 1440 | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
+| 10 | 10.11 Mortar & concrete | F10.18 Dry concrete = wet × 1.52 (PCC) / 1.57 (RCC) / 1.54 (general) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
+| 10 | 10.11 Mortar & concrete | F10.19 Plaster/flooring dry volume per 100 m² (1.95, 3.0, 1.875, 0.975, 4.125, 6.6) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
+| 10 | 10.11 Mortar & concrete | F10.20 Thumb rule mortar 1:n → cement 1/n m³ (1440/n kg), sand 1 m³ | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
