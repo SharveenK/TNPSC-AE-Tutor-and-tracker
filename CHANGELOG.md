@@ -52,3 +52,12 @@
 - PYQ collection: class-slide questions #46–48 (unverified). JDO Q24 and Q125 (bricks per m³) re-marked Taught.
 - Daily log 2026-12-14, Class Links, PDF Index, syllabus tracker, unit README class table, revision tracker (C5 row, Day 1 due 2026-12-15), progress tracker class coverage, home page "Latest update".
 - Topic status unchanged: 10.11 Currently Learning.
+
+## 2026-12-15 (Estimating Classes 6 and 7)
+- Read in full: ESTIMATION CLASS 6 (48 slides) and CLASS 7 (36 slides). PDFs stay private (not committed).
+- New notes: `06_Estimating_Class_06.md` (PYQ revision: units, accuracy, quick numericals; mortar for 1 m³ brickwork 0.23 wet → 0.3 dry) and `07_Estimating_Class_07.md` (mortar by ratio, dry volume of concrete 1.52/1.57/1.54, plaster/flooring table, thumb rule, lime/surki mortar, EMD). Class 5 notes unchanged except a "Next" link.
+- Formula sheet: added F10.16–F10.20. Master Formula Index updated.
+- Important values: 11 new Unit 10 rows. Flags: RCC 1:2:4 20 m³ sand class answer 8.8 matches factor 1.54 not 1.57 (8.97); Q156 1.54 × 1.5/5.5 = 0.42 not 0.45; flooring rows labelled "per 1 Cu.m" but work per 100 m²; JDO 2023 Q26 key (lime 0.5 for 1:1½) conflicts with class method (0.667); tiles unit Nos (Class 4) vs Sq.m (Class 6 keys); EMD 2% is a textbook value.
+- PYQ collection: class-slide questions #49–68 (8 marked "JDO 2026" by the teacher, unverified). JDO Q25, Q26, Q154, Q156, Q175, Q176, Q177, Q178 re-marked Taught/discussed.
+- Daily log 2026-12-15, Class Links, PDF Index, syllabus tracker, unit README, revision tracker (C6, C7 rows; C5 Day 1 recall still pending), progress tracker class coverage, home page "Latest update".
+- Topic status unchanged: 10.11 Currently Learning.

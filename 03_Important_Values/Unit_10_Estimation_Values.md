@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-14_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-15_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -40,7 +40,20 @@ _Last Updated: 2026-12-14_ · [Important Values index](README.md) · [🏠 Home]
 | Wall thickness (modular): ½ brick 10, 1 brick 20, 1½ 30 … 3 brick 60 cm (actual 9, 19, 29 … 59 cm) | Class 5 PDF (textbook table) | Textbook value | "Multiples of 10" | Estimate and payment thickness | "Thickness of 1½ brick wall?" → 30 cm |
 | Traditional brick: nominal 9" × 4½" × 3" = **22.9 × 11.4 × 7.6 cm**; actual 9" × 4⅜" × 2¾" = 22.9 × 11.2 × 7.0 cm; wall in multiples of **11.4 cm** | Class 5 PDF (textbook; nominal marked TNPSC) | Textbook value (4⅜" works out to 11.1 cm) | "22.9-11.4-7.6" | Site/chamber bricks still used | "Nominal size of traditional brick in metric?" |
 | **500 modular bricks per m³** (nominal 0.002 m³ each) | Class 5 PDF PYQ | Yes (1/0.002) | "Half-thousand" | Brick quantity | "Bricks for 100 m³?" → 50,000 |
+| Dry mortar for **1 m³ brickwork = 0.3 m³** (wet 0.23 m³ + 30%) | Class 6 PDF (marked TNPSC) | Derived (1 − 500 × 0.001539 = 0.23; × 1.3); 30% is a classroom convention | "Brick box: 0.23 wet, 0.3 dry" | Cement/sand for brick masonry | "Dry mortar for 1 m³ brickwork?" → 0.3 m³ |
+| Dry volume of concrete: **PCC 1.52**, **RCC 1.57**, **general 1.54** m³ per m³ | Class 7 PDF | Classroom/textbook factors (books vary 1.52–1.57; some keys imply 1.65) – not IS-code values | "P-52, R-57, General-54" | Cement, sand, aggregate quantities | "Cement for 1 m³ CC 1:4:8 (40 mm)?" → 0.117 m³ ≈ 167 kg |
+| Plaster dry mortar per 100 m²: inner 12 mm **1.95**, outer 20 mm **3.0**, ceiling 12 mm **1.875**, ceiling 6 mm **0.975** m³ | Class 7 PDF (table) | Classroom/textbook values; I checked each = area × thickness × factor | "1.95 – 3 – 1.875 – 0.975" | Plaster material estimate | "Cement for 12 mm plaster 1:6 on 100 m²?" → 0.279 m³ |
+| Flooring concrete dry volume per **100 m²**: 25 mm **4.125**, 40 mm **6.6** m³ | Class 7 PDF (slide says "per 1 Cu.m" – label error) | Numbers check per 100 m² (× 1.65) | "25 → 4.125, 40 → 6.6" | Floor material estimate | "Cement for 100 m² 4 cm floor 1:2:4?" → 0.943 m³ |
+| Thumb rule, 1 m³ CM 1:n: sand **1 m³**, cement **1/n m³ = 1440/n kg** (1:2 720, 1:3 480, 1:4 360, 1:5 288, 1:6 240 kg) | Class 7 PDF; JDO 2023 Q25, JDO 2024 Q175 keys agree | Classroom rule (consistent with keys) | "1440 ÷ n" | Mortar material in one step | "Cement by thumb rule for CM 1:6?" → 0.166 m³ / 240 kg |
+| Lime mortar 1:1½ → lime **0.667**, sand 1 m³; 1:2 → lime 0.5, sand 1; surki 1:½:1 → 0.667 : 0.333 : 0.667 | Class 7 PDF | Class method; ⚠️ JDO 2023 Q26 key gives lime 0.5 for 1:1½ (conflict) | "Sand side = 1" | Lime/surki mortar materials | "Lime mortar 1:1½: lime and sand?" |
+| Surki = powdered burnt clay / broken brick; used in **weathering course** | Class 7 PDF | Classroom value | "Surki on the roof" | Terrace weathering course | "Surki is made from?" |
+| Labour cost for RCC 1:2:4 (incl. centering, shuttering, bending & binding) ≈ **25% of material cost** | Class 6 PDF (JDO 2026 per class) | Classroom/key value (same 25% as Class 2) | "Quarter for labour" | Quick rate check | "Labour as % of material cost for RCC?" → 25% |
+| 1 m³ = **35.31 cu.ft** (3.2808³) | Class 6 board (blank; I filled) | Yes (standard) | "35 cubic" | Unit conversion | "1 m³ = ? cu.ft" → 35.31 |
+| Septic tank capacity = users × per-user volume (class Q: 50 × 0.08 = 4 m³) | Class 6 PDF | Arithmetic only (per-user value given in question) | – | Sanitary estimate | "Capacity for 50 users @ 0.08 m³?" → 4 m³ |
+| Earnest Money Deposit = **2% of contract value** | Class 7 PDF (PYQ Q194) | Textbook value; TN tenders follow TN Transparency in Tenders Act 1998 / Rules 2000 – to verify when 10.13 is taught | "EMD two" | Tender documents | "EMD is?" → 2% of contract value |
 
 Class 2–4 values added 2026-12-13. JDO rows are from a coaching compilation of past papers (answer keys as printed, not checked against TNPSC's official keys).
 
 Class 5 values added 2026-12-14 (IS 456, IS 875 Part 1 and IS 1077 checks noted per row).
+
+Class 6–7 values added 2026-12-15 (classroom conventions flagged per row; arithmetic checked).

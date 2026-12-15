@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-14_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-15_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -184,4 +184,59 @@ For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]*
 - **Example (class PYQ):** 100 m³ → 500 × 100 = **50,000 Nos**.
 - **Trap:** use nominal size (with 10 mm mortar), not actual 19 × 9 × 9 cm.
 
-Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md)
+## 10.11 Mortar and concrete materials (Classes 6 and 7)
+
+### F10.16 Dry volume of mortar for brickwork
+
+**Wet mortar = 1 − N × V_actual brick** · **Dry mortar = wet × 1.3**
+
+| Symbol | Meaning | Value / unit |
+|---|---|---|
+| N | Bricks per m³ (nominal size) | 500 |
+| V_actual | Actual brick volume 0.19 × 0.09 × 0.09 | 0.001539 m³ |
+| 1.3 | Add 30% for bulking, voids, wastage (class rule) | – |
+
+- **Derivation:** 1 − 500 × 0.001539 = 0.2305 ≈ 0.23 m³ wet → 0.23 × 1.3 = 0.299 ≈ **0.3 m³ dry per m³ of brickwork**.
+- **Example (class):** 10 m³ brickwork, CM 1:4 → dry 3 m³ → cement 3 × 1/5 = 0.6 m³ = 864 kg = 17.28 ≈ 18 bags; sand 2.4 m³.
+- **Trap:** count bricks by nominal size, but brick volume by actual size.
+
+### F10.17 Material from mix ratio
+
+**Material = Dry volume × (its parts ÷ total parts)** · cement kg = m³ × 1440 · bags = kg ÷ 50
+
+- Total parts: 1:2 = 3, 1:4 = 5, 1:6 = 7, 1:2:4 = 7, 1:1.5:3 = 5.5, 1:4:8 = 13, 1:5:10 = 16.
+- **Example (class):** 100 m³ PCC 1:4:8 → 152 m³ dry → cement 11.69, sand 46.77, aggregate 93.54 m³.
+
+### F10.18 Dry volume of concrete
+
+**Dry volume = wet volume × k** · k = **1.52** (PCC, 40 mm) · **1.57** (RCC, 20 mm) · **1.54** (general)
+
+- Classroom/textbook factors, not IS-code values. If the question gives none, use 1.54 and pick the nearest option.
+- **Example (Q17):** 1 m³ CC 1:2:4 at 1.54 → cement 0.22 m³ = 316.8 kg = 6.34 bags; sand 0.44 m³; aggregate 0.88 m³.
+
+### F10.19 Plaster and flooring (dry volume per 100 m²)
+
+**Dry = 100 × t × factor**
+
+| Work (per 100 m²) | t | Dry volume |
+|---|---|---|
+| Inner plaster | 12 mm | 1.95 m³ |
+| Outer plaster | 20 mm | 3.0 m³ |
+| Ceiling plaster | 12 mm | 1.875 m³ |
+| Ceiling plaster | 6 mm | 0.975 m³ |
+| Flooring concrete | 25 mm | 4.125 m³ |
+| Flooring concrete | 40 mm | 6.6 m³ |
+
+- Class slide labels flooring rows "per 1 Cu.m"; the numbers only work per 100 m² (2.5 × 1.65 = 4.125; 4.0 × 1.65 = 6.6).
+- **Examples (class):** 12 mm plaster 1:6 on 100 m² → cement 1.95/7 = 0.279 m³; 40 mm floor 1:2:4 on 100 m² → cement 6.6/7 = 0.943 m³.
+
+### F10.20 Thumb rule for 1 m³ of mortar
+
+**CM 1 : n → sand = 1 m³, cement = 1/n m³ = 1440/n kg**
+
+- 1:2 → 720 kg · 1:3 → 480 · 1:4 → 360 · 1:5 → 288 · 1:6 → 240 kg.
+- Lime mortar 1 : x → lime = 1/x, sand = 1 m³ (1:1½ → 0.667 : 1; 1:2 → 0.5 : 1). Surki 1 : ½ : 1 → 0.667 : 0.333 : 0.667.
+- **Why:** cement (and lime) fill the voids of sand, so mortar volume ≈ sand volume.
+- **Trap:** thumb rule is per 1 m³ of **mortar**; F10.16 is per 1 m³ of **brickwork**.
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md)

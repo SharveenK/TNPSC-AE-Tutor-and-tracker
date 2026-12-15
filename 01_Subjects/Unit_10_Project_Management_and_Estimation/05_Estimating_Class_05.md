@@ -6,7 +6,7 @@ _Last Updated: 2026-12-14_ · [Unit 10](README.md) · [🏠 Home](../../README.m
 **Source:** class PDF "ESTIMATION CLASS 5" (17 slides, read in full on 2026-12-14; the PDF itself is private and not committed)
 **Syllabus topics:** 10.11 Types of estimates (material quantity calculation: steel thumb rules, steel weight, densities, cement bag, bricks)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 4](04_Estimating_Class_04.md)
+**Previous:** [Class 4](04_Estimating_Class_04.md) · **Next:** [Class 6](06_Estimating_Class_06.md)
 **Related:** [Formulas F10.12–F10.15](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1011-material-quantity-calculation-class-5) · [Important values](../../03_Important_Values/Unit_10_Estimation_Values.md) · [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#material-quantity-calculation-class-5)
 
 ---
@@ -205,3 +205,4 @@ Full labels in the [PYQ collection](../../11_PYQ_Collection/Unit_10_Estimation.m
 ## Change record
 
 - 2026-12-14: created from the full Class 5 PDF (17 slides incl. 3 PYQ slides). Flags: coarse aggregate 2300 and cement mortar 2320 kg/m³ differ from common bulk-density references; traditional brick 4⅜" = 11.1 cm vs textbook 11.2 cm; frog depth class 1–2 cm vs IS 1077 10 mm.
+- 2026-12-15: added "Next: Class 6" link only (content unchanged).
