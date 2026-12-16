@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-15_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -14,7 +14,8 @@ Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 
 | 10.11 (C5) | Material quantity calculation: steel thumb rule & D²/162, densities, cement bag, brick sizes, bricks per m³ – [Class 5](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) | 2026-12-14 | Due 2026-12-15 (not done yet) | 2026-12-17 | 2026-12-21 | 2027-01-13 | – (not tested yet) | 2026-12-15 (recall) |
 | 10.11 (C6) | PYQ revision (units, accuracy, quick numericals); mortar for 1 m³ brickwork (0.23 wet → 0.3 dry) – [Class 6](../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) | 2026-12-15 | Due 2026-12-16 | 2026-12-18 | 2026-12-22 | 2027-01-14 | – (not tested yet) | 2026-12-16 (recall) |
 | 10.11 (C7) | Mortar & concrete materials: dry volume 1.52/1.57/1.54, plaster/flooring table, thumb rule 1440/n, lime/surki mortar – [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) | 2026-12-15 | Due 2026-12-16 | 2026-12-18 | 2026-12-22 | 2027-01-14 | – (not tested yet) | 2026-12-16 (recall) + extra numerical practice |
+| 10.11 (C8) | Approximate estimate, plinth area (outer to outer, inclusions/exclusions), carpet area %, circulation % – [Class 8](../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) | 2026-12-16 | Due 2026-12-17 | 2026-12-19 | 2026-12-23 | 2027-01-15 | – (not tested yet) | 2026-12-17 (recall) |
 
-Classes 2–4 (2026-12-13), Class 5 (2026-12-14) and Classes 6–7 (2026-12-15) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.
+Classes 2–4 (2026-12-13), Class 5 (2026-12-14) Classes 6–7 (2026-12-15) and Class 8 (2026-12-16) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.
 
 Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 section (100%); Classes 2–4 = Sunday 2026-12-13 sections. MCQ tests are not counted as Day 1 recall (recall = without notes, in my own words). Class 3 is Moderate, so it gets extra numerical practice at each step. Weak points: [Classes 2–4 note](../04_Weak_Topic_Revision/Unit_10_Estimating_Classes_02-04_Weak_Points.md).

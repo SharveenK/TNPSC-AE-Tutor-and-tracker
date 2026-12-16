@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-15_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-16_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -128,19 +128,29 @@ Added 2026-12-15. Questions already in this file (JDO 2023–2025 compilation, C
 
 **Pattern (Classes 6–7):** JDO 2026 again asked units (m², m³), a bag count and two one-step numericals. Material questions are always "dry volume × parts ÷ total" or "thumb rule 1/n". Know 1.52 / 1.54 / 1.57 and pick the nearest option.
 
+## Class 8: approximate estimate, plinth area, carpet area
+
+Added 2026-12-16. Label: **[Class-slide question – year/source not verified]**. JDO questions already below are not repeated (Q121 and Q179 now Taught).
+
+| # | Question (short) | Answer | Label / my check |
+|---|---|---|---|
+| 69 | Square building, centre-line dimension of outer walls 14.7 m × 14.7 m, wall 30 cm: plinth area | 225 m² | Class-slide question (Q2), unverified. (14.7 + 0.3)² = 225 ✔; 216 = centre-line trap |
+
+**Pattern (Class 8):** teacher marked as TNPSC favourites: plinth area definition (built-up covered area, outer dimensions), plinth area = floor + wall area, carpet area % of plinth area. No verified AE PYQ for these yet.
+
 ---
 
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
 
-Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; Q25, Q26, Q154, Q156, Q175, Q176, Q177, Q178 re-marked on 2026-12-15). **Not yet taught** = topic not covered in class yet (attempt later).
+Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; Q25, Q26, Q154, Q156, Q175, Q176, Q177, Q178 re-marked on 2026-12-15; Q179 re-marked on 2026-12-16). **Not yet taught** = topic not covered in class yet (attempt later).
 
 ## JDO 2023
 
 | Paper Q | Question (short) | Key | Check / note |
 |---|---|---|---|
-| 22 | Floor area includes the area of the balcony up to | 50% | Not yet taught (plinth/floor area rules) |
+| 22 | Floor area includes the area of the balcony up to | 50% | Not yet taught. Class 8 covered plinth area (balcony excluded) but not this 50% floor-area rule |
 | 23 | Detailed estimate: areas worked out to nearest | 0.01 m² | Taught (Class 4) |
 | 24 | Bricks for 1 m³ brickwork in CM 1:5 | 500 Nos | Taught (Class 5: 500 modular bricks per m³) |
 | 25 | Cement for mortar 1:2, thumb rule, 1 m³ | 0.5 m³ | Taught (Class 7 thumb rule: 1/2) |
@@ -149,7 +159,7 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | 28 | Detailed estimate: areas worked out to nearest | 0.01 m² | Taught (Class 4) |
 | 29 | Unit for white washing | m² | Taught (Class 4) |
 | 30 | Most correct estimate | Detailed estimate | Taught (Class 1) |
-| 121 | Estimated cost on plinth area basis | Plinth area of building × plinth area rate of the locality (recent similar buildings) | Taught (F10.1) |
+| 121 | Estimated cost on plinth area basis | Plinth area of building × plinth area rate of the locality (recent similar buildings) | Taught (F10.1; Class 8 F10.21) |
 | 122 | Revised estimate gives | Revised quantities and rates of items of original estimate | Not yet taught |
 | 123 | Estimate with itemwise quantities, unit rates, expenditure | Detailed estimate | Taught (Class 1) |
 | 124 | Document with detailed description of all items with current rates | Schedule of rates | Taught (Class 1) |
@@ -173,7 +183,7 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | 176 | Dimension of traditional brick | 9" × 4½" × 3" | Taught (Class 5: traditional brick nominal size; repeated in Class 6) |
 | 177 | In valuation, "cost" indicates | Actual amount incurred to produce | Discussed in Class 6 PYQ revision (valuation theory comes later) |
 | 178 | Cement for 1 m³ of CC 1:4:8 | 167 kg | Taught (Class 7). My check: dry volume ≈ 1.52 m³ → cement = 1.52 × 1/13 × 1440 kg/m³ ≈ 168 kg ✔ |
-| 179 | Built-up covered area at floor level of basement | Plinth area | Not yet taught |
+| 179 | Built-up covered area at floor level of basement | Plinth area | Taught (Class 8: plinth area = built-up covered area at floor level) |
 | 180 | Unit for earth filling in excavation in foundation | m³ | Taught (Class 4) |
 
 ## JDO 2025

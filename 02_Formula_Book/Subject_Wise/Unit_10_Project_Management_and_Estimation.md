@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-15_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-16_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -239,4 +239,43 @@ For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]*
 - **Why:** cement (and lime) fill the voids of sand, so mortar volume ≈ sand volume.
 - **Trap:** thumb rule is per 1 m³ of **mortar**; F10.16 is per 1 m³ of **brickwork**.
 
-Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md)
+## 10.11 Approximate estimate: plinth area and carpet area (Class 8)
+
+### F10.21 Plinth area cost
+
+**Approximate cost = Plinth area × Plinth area rate** · **Plinth area rate = Cost ÷ Plinth area**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| Plinth area | Built-up covered area at floor level, outer face to outer face of walls (each storey separately) | m² |
+| Plinth area rate | Cost per m² from similar recent buildings in the same locality | ₹/m² |
+
+- **Conditions:** approximate/preliminary estimate only; rate depends on specification, storeys, location.
+- **Example (class):** 120 m² × ₹22,000 = ₹26,40,000.
+- **Not included:** courtyard, open terrace, uncovered balcony, sunshade, cantilever projection, open outside stair, shaft > 2 m². Internal staircase is included.
+
+### F10.22 Plinth, floor and wall area
+
+**Plinth area = Floor area + Wall area** · from centre-line dimensions: **outer side = centre-line + t** (t/2 each side), **inner side = centre-line − t**
+
+- **Example (class Q2):** centre line 14.7 m square, t = 0.3 m → plinth = 15.0² = **225 m²**; floor = 14.4² = **207.36 m²**; wall = 17.64 m² (= 4 × 14.7 × 0.3 ✔).
+- **Shortcut:** wall area = centre-line length × t.
+- **Trap:** 14.7² = 216 is the centre-line area, not plinth area.
+
+### F10.23 Carpet area cost
+
+**Carpet area = Plinth area − (Circulation area + Non-usable area)** (walls, circulation, service areas) · **Cost = Carpet area × Carpet area rate**
+
+- Carpet area ≈ **50–65%** of plinth area (residential, target 65%); **60–75%** (office/commercial, target 75%). Classroom/textbook values.
+- Excluded (textbook): walls, verandah, corridor, staircase, kitchen, store, bath, WC. RERA carpet area includes kitchen and toilets.
+- **Example (class):** 75 m² × ₹35,000 = ₹26,25,000.
+
+### F10.24 Circulation area
+
+**Horizontal circulation ≈ 10–15% of plinth area** (verandahs, passages, corridors, balconies, porches) · **Vertical circulation ≈ 4–5%** (staircases, lifts)
+
+- **Example (AI practice):** plinth 200 m², walls 30 m², circulation 12% + 5% = 34 m² → carpet = 136 m² (68%).
+
+Source: [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md)
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md)
