@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-15_
+_Last Updated: 2026-12-16_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,7 +19,12 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-15)
+## Latest update (2026-12-16)
+
+- Estimating Class 8 notes: [approximate estimate, plinth area and carpet area](01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) (plinth = outer to outer, plinth = floor + wall, carpet 50–65% / 60–75%, circulation 10–15% / 4–5%)
+- New formulas F10.21–F10.24 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 5 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 1 class question in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#class-8-approximate-estimate-plinth-area-carpet-area)
+
+### Earlier (2026-12-15)
 
 - Estimating Class 6 notes: [PYQ revision + mortar for brickwork](01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) (units, 0.01 accuracy, quick numericals, dry mortar 0.3 m³ per m³ brickwork)
 - Estimating Class 7 notes: [mortar and concrete materials](01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) (dry volume 1.52 / 1.57 / 1.54, plaster and flooring table, thumb rule 1440/n, lime and surki mortar)

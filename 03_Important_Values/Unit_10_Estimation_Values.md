@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-15_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-16_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -51,9 +51,16 @@ _Last Updated: 2026-12-15_ · [Important Values index](README.md) · [🏠 Home]
 | 1 m³ = **35.31 cu.ft** (3.2808³) | Class 6 board (blank; I filled) | Yes (standard) | "35 cubic" | Unit conversion | "1 m³ = ? cu.ft" → 35.31 |
 | Septic tank capacity = users × per-user volume (class Q: 50 × 0.08 = 4 m³) | Class 6 PDF | Arithmetic only (per-user value given in question) | – | Sanitary estimate | "Capacity for 50 users @ 0.08 m³?" → 4 m³ |
 | Earnest Money Deposit = **2% of contract value** | Class 7 PDF (PYQ Q194) | Textbook value; TN tenders follow TN Transparency in Tenders Act 1998 / Rules 2000 – to verify when 10.13 is taught | "EMD two" | Tender documents | "EMD is?" → 2% of contract value |
+| **Plinth area** = built-up covered area at floor level, **outer to outer** of walls; each storey separately | Class 8 PDF (marked TNPSC) | Yes (standard definition, same as IS 3861 idea) | "Plinth = outside tape" | Approximate estimate, building rules | "Built-up covered area at floor level?" → plinth area |
+| Not in plinth area: courtyard, open terrace, uncovered balcony, sunshade, cantilever projection, open outside stair, shaft/lift opening **> 2 m²**; internal staircase **included** | Class 8 PDF (board) | Consistent with IS 3861 exclusions in general; 2 m² limit kept as class value (clause not re-checked) | "Open, hanging, big hole → out" | Plinth area numericals | "Which is included in plinth area?" → staircase |
+| Carpet area = **50–65%** of plinth area (residential, target 65%); **60–75%** (office/commercial, target 75%) | Class 8 PDF (marked TNPSC) | Classroom/textbook value | "Home 50–65, Office 60–75" | Planning efficiency | "Carpet area of residential building is ___ of plinth area?" → 50–65% |
+| Horizontal circulation **10–15%**, vertical circulation **4–5%** of plinth area | Class 8 PDF | Classroom/textbook value | "Corridor long 10–15, stair box 4–5" | Carpet area calculation | "Area of lifts and staircases as % of plinth area?" → 4–5% |
+| Carpet area excludes walls, verandah, corridor, staircase, kitchen, store, bath, WC (textbook); **RERA** carpet area includes kitchen and toilets | Class 8 PDF | Textbook list; RERA note from slide | "Carpet = only rooms you live in" | Definitions MCQ | "Which is excluded from carpet area?" → corridor |
 
 Class 2–4 values added 2026-12-13. JDO rows are from a coaching compilation of past papers (answer keys as printed, not checked against TNPSC's official keys).
 
 Class 5 values added 2026-12-14 (IS 456, IS 875 Part 1 and IS 1077 checks noted per row).
 
 Class 6–7 values added 2026-12-15 (classroom conventions flagged per row; arithmetic checked).
+
+Class 8 values added 2026-12-16 (plinth/carpet/circulation; textbook percentages flagged).

@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-15_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -29,6 +29,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-13 | Estimating Classes 2, 3, 4 | 10.11 (main/sub estimate, rate analysis, lead, reports, methods of estimation, deductions, units, out-turn) | Currently Learning (no recall check yet) |
 | 2026-12-14 | Estimating Class 5 | 10.11 (material quantity calculation: steel, densities, cement bag, bricks) | Currently Learning (no recall check yet) |
 | 2026-12-15 | Estimating Classes 6, 7 | 10.11 (PYQ revision; mortar for brickwork, dry volume of concrete, plaster/flooring table, thumb rule, lime/surki mortar); 10.13 (EMD PYQ only) | Currently Learning (no recall check yet) |
+| 2026-12-16 | Estimating Class 8 | 10.11 (types of estimate list; approximate estimate; plinth area, carpet area, circulation area) | Currently Learning (no recall check yet) |
 
 ## Test score history
 

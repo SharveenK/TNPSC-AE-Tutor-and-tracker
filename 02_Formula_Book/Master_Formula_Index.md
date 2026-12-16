@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-15_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -26,3 +26,7 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.11 Mortar & concrete | F10.18 Dry concrete = wet × 1.52 (PCC) / 1.57 (RCC) / 1.54 (general) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
 | 10 | 10.11 Mortar & concrete | F10.19 Plaster/flooring dry volume per 100 m² (1.95, 3.0, 1.875, 0.975, 4.125, 6.6) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
 | 10 | 10.11 Mortar & concrete | F10.20 Thumb rule mortar 1:n → cement 1/n m³ (1440/n kg), sand 1 m³ | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-15 |
+| 10 | 10.11 Plinth & carpet area | F10.21 Approximate cost = plinth area × plinth area rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |
+| 10 | 10.11 Plinth & carpet area | F10.22 Plinth area = floor area + wall area (outer = centre line + t) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |
+| 10 | 10.11 Plinth & carpet area | F10.23 Carpet area = plinth − (circulation + non-usable); cost = carpet × carpet rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |
+| 10 | 10.11 Plinth & carpet area | F10.24 Circulation: horizontal 10–15%, vertical 4–5% of plinth area | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |

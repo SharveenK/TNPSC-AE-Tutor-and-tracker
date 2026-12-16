@@ -61,3 +61,12 @@
 - PYQ collection: class-slide questions #49–68 (8 marked "JDO 2026" by the teacher, unverified). JDO Q25, Q26, Q154, Q156, Q175, Q176, Q177, Q178 re-marked Taught/discussed.
 - Daily log 2026-12-15, Class Links, PDF Index, syllabus tracker, unit README, revision tracker (C6, C7 rows; C5 Day 1 recall still pending), progress tracker class coverage, home page "Latest update".
 - Topic status unchanged: 10.11 Currently Learning.
+
+## 2026-12-16 (Estimating Class 8)
+- Read in full: ESTIMATION CLASS 8 (14 pages). PDF stays private (not committed).
+- New notes: `08_Estimating_Class_08.md`: types of estimate list, approximate estimate, plinth area method (definition, inclusions/exclusions, plinth = floor + wall, centre-line problem), carpet area method (% of plinth area, RERA note), circulation area. Class 7 notes unchanged except a "Next" link.
+- Formula sheet: added F10.21–F10.24. Master Formula Index updated.
+- Important values: 5 new Unit 10 rows. Flags: 2 m² shaft limit kept as class value (IS 3861 checked only in general); carpet and circulation percentages are textbook values.
+- PYQ collection: class question #69 (unverified). JDO Q179 re-marked Taught; Q121 note updated; Q22 (balcony 50%) still not taught.
+- Daily log 2026-12-16, Class Links, PDF Index, syllabus tracker, unit README, revision tracker (C8 row, Day 1 due 2026-12-17), progress tracker class coverage, home page "Latest update". PDFs rebuild automatically after merge.
+- Topic status unchanged: 10.11 Currently Learning.

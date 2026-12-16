@@ -6,7 +6,7 @@ _Last Updated: 2026-12-15_ · [Unit 10](README.md) · [🏠 Home](../../README.m
 **Source:** class PDF "ESTIMATION CLASS 7" (36 slides, read in full on 2026-12-15; the PDF itself is private and not committed)
 **Syllabus topics:** 10.11 Types of estimates (material quantity: mortar for brickwork, dry volume of concrete, plaster and flooring table, thumb rule for mortar, lime and surki mortar); 10.13 (one PYQ: earnest money deposit)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 6](06_Estimating_Class_06.md)
+**Previous:** [Class 6](06_Estimating_Class_06.md) · **Next:** [Class 8](08_Estimating_Class_08.md)
 **Related:** [Formulas F10.16–F10.20](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1011-mortar-and-concrete-materials-classes-6-and-7) · [Important values](../../03_Important_Values/Unit_10_Estimation_Values.md) · [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#classes-6-and-7-pyq-revision-mortar-and-concrete-materials)
 
 ---
@@ -169,3 +169,4 @@ Mortar ratio doesn't change brick count: **500 Nos** (nominal 20 × 10 × 10 cm)
 ## Change record
 
 - 2026-12-15: created from the full Class 7 PDF (36 slides). Flags: RCC 1:2:4 20 m³ sand class answer 8.8 matches factor 1.54 not 1.57 (8.97); Q156 1.54 × 1.5/5.5 = 0.42 not 0.45 (0.45 = factor 1.65); flooring table label "1 Cu.m" should be "100 Sq.m"; JDO Q26 key lime 0.5 conflicts with class method 0.667 for 1:1½; EMD 2% is a textbook value; dry-volume factors are classroom conventions.
+- 2026-12-16: added "Next: Class 8" link only (content unchanged).

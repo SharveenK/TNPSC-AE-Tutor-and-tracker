@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-15_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -25,3 +25,4 @@ _Will be updated when shared._
 | 2026-12-14 | 10 | Estimating, Costing & Valuation – Class 5 (Er. S. Sathish, VGO IAS Academy): material quantity calculation – steel thumb rule & D²/162, densities, cement bag, brick sizes, bricks per m³ | [YouTube live](https://youtube.com/live/4KregfiGTNA?feature=share) | [Class 5 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) |
 | 2026-12-15 | 10 | Estimating, Costing & Valuation – Class 6 (Er. S. Sathish, VGO IAS Academy): PYQ revision (units, accuracy, quick numericals); mortar for 1 m³ brickwork | [YouTube live](https://youtube.com/live/M9TSFQEJ3Ok?feature=share) | [Class 6 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) |
 | 2026-12-15 | 10 | Estimating, Costing & Valuation – Class 7 (Er. S. Sathish, VGO IAS Academy): mortar & concrete materials, dry volume 1.52/1.57/1.54, plaster/flooring table, thumb rule, lime/surki mortar | [YouTube live](https://youtube.com/live/fMp9xqSB0Xg) | [Class 7 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) |
+| 2026-12-16 | 10 | Estimating, Costing & Valuation – Class 8 (Er. S. Sathish, VGO IAS Academy): types of estimate, approximate estimate, plinth area method, carpet area method, circulation area | [YouTube live](https://youtube.com/live/hAYcYX_PO9s?feature=share) | [Class 8 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) |
