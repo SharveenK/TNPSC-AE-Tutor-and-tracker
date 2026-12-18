@@ -84,3 +84,6 @@
 - Attempt 2 (re-test of the same paper after feedback, 2026-12-18, 33 min) added to the test page: 43/50 (86%). Attempt 1 kept as the official score.
 - Class tests index, progress tracker (score row, repeated-mistakes status, new dry-volume row) and weak-topic note (improvement row) updated.
 
+## 2026-12-18 (daily log)
+- Daily log: 2026-12-17 rest day (unwell, not a missed day); 2026-12-18 study day (self-revision of completed topics + Unit Test 1 attempts; 1 hour not stated; no class reported). Revision tracker note added; no steps ticked.
+
