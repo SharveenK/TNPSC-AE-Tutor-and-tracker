@@ -3,10 +3,11 @@
 _Last Updated: 2026-12-18_ · [Class tests](README.md) · [🏠 Home](../../README.md)
 
 **Source:** coaching class "Estimation and Building Valuation – Unit Test-1" (50 MCQs) with the class discussion key. These are **class test questions, not verified TNPSC PYQs**. The class question paper and discussion PDFs stay private (not published here). This page keeps only short topic labels, the key, my answers and the analysis.
-**Taken:** 2026-12-17 night on the tap-to-answer test page · Time: about **17 minutes** (page open time).
+**Attempt 1 (official):** planned for 2026-12-17 night but missed because I was sick; answers submitted 2026-12-18 08:20 IST on the tap-to-answer test page · Time: about **17 minutes** (page open time).
+**Attempt 2 (re-test):** 2026-12-18, answers submitted 23:35 IST · about **33 minutes**. Taken after attempt 1's feedback, which named the correct answers for Q1, Q8, Q9, Q16, Q24, Q31, Q43, Q50, so it is a retention check, not a fresh test. See [Attempt 2](#attempt-2-re-test-2026-12-18).
 **Scope covered:** Unit 10 Estimating Classes 1–7 material (units, accuracy, estimates, out-turn, material quantities, values, rate analysis, valuation basics).
 
-## Result
+## Result (attempt 1, official)
 
 | Total | Correct | Incorrect | Unanswered | Score | Accuracy | Band |
 |---|---|---|---|---|---|---|
@@ -117,3 +118,37 @@ _Last Updated: 2026-12-18_ · [Class tests](README.md) · [🏠 Home](../../READ
 ## Note
 
 17 minutes for 50 questions is about 20 seconds per question. Three of the nine mistakes are misreading slips on topics I already know, so slowing down on "NOT" and "all of the above" questions should give back about 3 marks. Weak-topic note: [Estimation Unit Test 1 weak points](../../04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_1_Weak_Points.md).
+
+## Attempt 2 (re-test, 2026-12-18)
+
+| Total | Correct | Incorrect | Unanswered | Score | Accuracy | Band |
+|---|---|---|---|---|---|---|
+| 50 | 43 | 7 | 0 | 43/50 | **86%** | Strong |
+
+44/50 (88%) if Q15 (class-taught 3/7) is accepted. Time about 33 minutes (twice as long as attempt 1; the misreading slips dropped).
+
+| Topic | Attempt 1 | Attempt 2 |
+|---|---|---|
+| Types of estimates & definitions | 10/10 | 10/10 |
+| Accuracy of measurement & booking | 5/5 | 5/5 |
+| Methods, soling | 2/2 | 2/2 |
+| Rate analysis & valuation | 2/2 | 2/2 |
+| Standard values | 5/7 | **7/7** |
+| Out-turn / task work | 3/5 | **5/5** |
+| Material quantities | 6/9 | 6/9 |
+| Units / mode of measurement | 6/10 | 6/10 |
+
+**Fixed:** Q1, Q8, Q24, Q31, Q43, Q49. **Newly wrong (right in attempt 1):** Q13, Q29.
+
+| # | Topic | Attempt 2 answer → key | Reason | Note |
+|---|---|---|---|---|
+| 4 | Brick item in m² | Broken glass coping → RB work (key) | Memory + ⚠️ source conflict | Coping is a running-metre item, same as edging. |
+| 9 | NOT in m² | Concrete jaffries → **R.C. chhajja** | Misreading – **repeated after correction** | Jaffri is m² (Class 4). Chhajja is RCC = m³. |
+| 13 | Cement for 100 m³ of 1:2:4 | 16 → **21 m³** | Formula confusion (new) | 100 × 1.54 = 154 dry ÷ 7 = 22 → nearest 21. |
+| 16 | Cement for 100 m² × 4 cm CC 1:2:4 | 0.94 → **0.90 m³** | Calculation – **repeated after correction** | 4 × 1.54 ÷ 7 = 0.88 → nearest 0.90. |
+| 29 | Iron hold fasts | Weight and number → **Number** | Memory (new) | Hold fasts are counted pieces → Nos. |
+| 50 | Electrical fittings | Points → **Each unit** | Conceptual – **repeated after correction** | Points = wiring/works; fittings = each. |
+| 15 | Cement for 10 m³ BW 1:6 | 3/7 → 3/5 (key) | ⚠️ Not counted: source conflict | Same as attempt 1. |
+
+**What this shows:** values and out-turn were fixed after one correction. But Q9, Q16 and Q50 were told to me and still came back wrong, so units of measurement (6/10 both times) and the dry-volume cement steps (Q13, Q16) need real practice, not just re-reading.
+
