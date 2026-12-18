@@ -7,6 +7,13 @@ _Last Updated: 2026-12-18_ · [Class tests](README.md) · [🏠 Home](../../READ
 **Attempt 2 (re-test):** 2026-12-18, answers submitted 23:35 IST · about **33 minutes**. Taken after attempt 1's feedback, which named the correct answers for Q1, Q8, Q9, Q16, Q24, Q31, Q43, Q50, so it is a retention check, not a fresh test. See [Attempt 2](#attempt-2-re-test-2026-12-18).
 **Scope covered:** Unit 10 Estimating Classes 1–7 material (units, accuracy, estimates, out-turn, material quantities, values, rate analysis, valuation basics).
 
+## Scores at a glance
+
+| Attempt | Date | Score | Accuracy | Band | Time | Note |
+|---|---|---|---|---|---|---|
+| 1 (official) | 2026-12-18 morning | 39/50 | 78% | Moderate | 17 min | First attempt |
+| **2 (re-test)** | 2026-12-18 night | **43/50** | **86%** | Strong | 33 min | Same paper, after feedback. [Details ↓](#attempt-2-re-test-2026-12-18) |
+
 ## Result (attempt 1, official)
 
 | Total | Correct | Incorrect | Unanswered | Score | Accuracy | Band |

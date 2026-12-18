@@ -21,7 +21,7 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 
 ## Latest update (2026-12-18)
 
-- Class test evaluated: [Estimation Unit Test 1](06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md): **39/50 (78%, Moderate)**. Estimates, accuracy and methods were 100%; units of measurement and out-turn were 60% (both repeated). [Weak points](04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_1_Weak_Points.md)
+- Class test evaluated: [Estimation Unit Test 1](06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md): attempt 1 (official) **39/50 (78%, Moderate)** · attempt 2 re-test **43/50 (86%, Strong)**, 33 min. Estimates, accuracy and methods were 100%; units of measurement and out-turn were 60% (both repeated). In the re-test, out-turn and values reached 100%, but units stayed at 6/10. [Weak points](04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_1_Weak_Points.md)
 - 4 source conflicts between the test key and the class notes are flagged in [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md) (bottom of the page)
 
 ### Earlier (2026-12-16)
