@@ -1,6 +1,6 @@
 # Weak Points – Estimation Unit Test 1 (class test)
 
-_Last Updated: 2026-12-18_ · [Weak topics](README.md) · Notes: [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md)
+_Last Updated: 2026-12-19_ · [Weak topics](README.md) · Notes: [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md)
 
 Source: [Estimation Unit Test 1, 2026-12-17](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (39/50, 78%, Moderate). Weakest areas: **units of measurement (60%)** and **out-turn (60%)**, and both are repeats from the Sunday test. History below is never deleted. Practice questions are AI model questions.
 
@@ -45,4 +45,5 @@ Source: [Estimation Unit Test 1, 2026-12-17](../06_Weekly_Tests/Class_Tests/2026
 ## Improvement after revision
 | Date | Check | Result |
 |---|---|---|
-| – | Next Saturday/Sunday test will re-test units (≥ 4 questions) and out-turn (≥ 3 questions) | pending |
+| 2026-12-18 | Re-test of the same paper (after feedback) | 43/50 (86%). Out-turn 5/5 ✅, values 7/7 ✅. Units still 6/10 ❌ (Q9 jaffri, Q50 points again; new Q29 hold fasts = Nos; Q4 coping). Cement steps ❌ (Q16 0.94, new Q13 16 m³). |
+| – | Next Saturday/Sunday test with **fresh** questions: units (≥ 4), out-turn (≥ 3), dry-volume cement (≥ 2) | pending |

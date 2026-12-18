@@ -79,3 +79,8 @@
 - Important values: source-conflict table added (arches 0.55 vs 0.44; RB work m³ vs m²; 10 m³ BW 1:6 cement 3/7 vs 3/5; 20 mm dry factor 1.57 vs 1.54). No existing value changed.
 - Home page: Class tests link and "Latest update".
 
+## 2026-12-19 (Estimation Unit Test 1 – attempt 2)
+- Attempt dates corrected: attempt 1 was taken 2026-12-18 (submitted 08:20 IST; 17 Dec missed due to illness), not 17 Dec night. Paper/file date kept as 17 Dec.
+- Attempt 2 (re-test of the same paper after feedback, 2026-12-18, 33 min) added to the test page: 43/50 (86%). Attempt 1 kept as the official score.
+- Class tests index, progress tracker (score row, repeated-mistakes status, new dry-volume row) and weak-topic note (improvement row) updated.
+

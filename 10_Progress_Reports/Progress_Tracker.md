@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-18_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -37,7 +37,8 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 |---|---|---|---|---|
 | 2026-12-12 | Saturday weekly (30 MCQs, Unit 10 Class 1) | 27/30 | 90% | 3 wrong: QS vs detailed estimate, Nos unit, decimal slip |
 | 2026-12-13 | [Sunday cumulative](../06_Weekly_Tests/Sunday/2026-12-13_Cumulative_Test.md) (50 MCQs, Unit 10 Classes 1–4) | 43/50 | 86% | Class 1 100%, Class 2 92%, Class 3 79% (Moderate), Class 4 80%. Decimal slip repeated; Saturday QS and Nos slips fixed |
-| 2026-12-17 | [Class test: Estimation Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (50 MCQs, class questions) | 39/50 | 78% | Estimates, accuracy, methods 100%; units 60% and out-turn 60% (both repeated); 3 misreading slips; 17 min. 41/50 (82%) if 2 source-conflict questions (Q15, Q49) accepted |
+| 2026-12-18 | [Class test: Estimation Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (50 MCQs, class questions) | 39/50 | 78% | Estimates, accuracy, methods 100%; units 60% and out-turn 60% (both repeated); 3 misreading slips; 17 min. 41/50 (82%) if 2 source-conflict questions (Q15, Q49) accepted |
+| 2026-12-18 | [Unit Test 1 re-test (attempt 2)](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md#attempt-2-re-test-2026-12-18) (same 50, after feedback) | 43/50 | 86% | Values and out-turn now 100%; units still 6/10; Q9, Q16, Q50 wrong again after correction; 33 min |
 
 ## Weekly reports
 
@@ -50,8 +51,9 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | Mistake | Seen | Status |
 |---|---|---|
 | Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33 | Improving: no slip in Unit Test 1 (2026-12-17, Q23/Q28 ✅) |
-| Units of measurement | Sun 2026-12-13 Q41; Unit Test 1 Q4, Q9, Q24, Q50 | Open: mark each option's unit before choosing |
-| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43 | Open: revise the Class 4 out-turn table |
-| Misreading NOT / all of the above | Unit Test 1 Q9, Q24 (also Q31 careless) | Open: slow down to about 30 min per 50 MCQs |
+| Units of measurement | Sun 2026-12-13 Q41; Unit Test 1 Q4, Q9, Q24, Q50; re-test Q4, Q9, Q29, Q50 | Open (still 6/10 on re-test): mark each option's unit before choosing |
+| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43 | Improving: 5/5 on re-test 2026-12-18 (needs a fresh-question check) |
+| Misreading NOT / all of the above | Unit Test 1 Q9, Q24 (also Q31 careless) | Improving: re-test took 33 min, only Q9 misread |
 
 Bands: Strong ≥80% · Moderate 60–79% · Weak <60%.
+| Dry-volume cement steps (wet × 1.54 ÷ parts) | Unit Test 1 Q16; re-test Q13, Q16 | Open |
