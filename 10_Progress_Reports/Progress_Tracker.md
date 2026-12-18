@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-18_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | 86% (latest test) |
+| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | 78% (latest test, class key) |
 
 ## Class coverage
 
@@ -37,6 +37,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 |---|---|---|---|---|
 | 2026-12-12 | Saturday weekly (30 MCQs, Unit 10 Class 1) | 27/30 | 90% | 3 wrong: QS vs detailed estimate, Nos unit, decimal slip |
 | 2026-12-13 | [Sunday cumulative](../06_Weekly_Tests/Sunday/2026-12-13_Cumulative_Test.md) (50 MCQs, Unit 10 Classes 1–4) | 43/50 | 86% | Class 1 100%, Class 2 92%, Class 3 79% (Moderate), Class 4 80%. Decimal slip repeated; Saturday QS and Nos slips fixed |
+| 2026-12-17 | [Class test: Estimation Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (50 MCQs, class questions) | 39/50 | 78% | Estimates, accuracy, methods 100%; units 60% and out-turn 60% (both repeated); 3 misreading slips; 17 min. 41/50 (82%) if 2 source-conflict questions (Q15, Q49) accepted |
 
 ## Weekly reports
 
@@ -48,6 +49,9 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 
 | Mistake | Seen | Status |
 |---|---|---|
-| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33 | Open: rough-estimate check before choosing |
+| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33 | Improving: no slip in Unit Test 1 (2026-12-17, Q23/Q28 ✅) |
+| Units of measurement | Sun 2026-12-13 Q41; Unit Test 1 Q4, Q9, Q24, Q50 | Open: mark each option's unit before choosing |
+| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43 | Open: revise the Class 4 out-turn table |
+| Misreading NOT / all of the above | Unit Test 1 Q9, Q24 (also Q31 careless) | Open: slow down to about 30 min per 50 MCQs |
 
 Bands: Strong ≥80% · Moderate 60–79% · Weak <60%.
