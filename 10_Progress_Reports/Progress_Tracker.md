@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | 78% (latest test, class key) |
+| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | 78% (Unit Test 1 official) · 86% (re-test) |
 
 ## Class coverage
 
