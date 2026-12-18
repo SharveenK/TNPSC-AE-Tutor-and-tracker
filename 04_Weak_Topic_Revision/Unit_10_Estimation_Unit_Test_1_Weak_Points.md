@@ -1,6 +1,6 @@
 # Weak Points – Estimation Unit Test 1 (class test)
 
-_Last Updated: 2026-12-19_ · [Weak topics](README.md) · Notes: [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md)
+_Last Updated: 2026-12-18_ · [Weak topics](README.md) · Notes: [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md)
 
 Source: [Estimation Unit Test 1, 2026-12-17](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (39/50, 78%, Moderate). Weakest areas: **units of measurement (60%)** and **out-turn (60%)**, and both are repeats from the Sunday test. History below is never deleted. Practice questions are AI model questions.
 

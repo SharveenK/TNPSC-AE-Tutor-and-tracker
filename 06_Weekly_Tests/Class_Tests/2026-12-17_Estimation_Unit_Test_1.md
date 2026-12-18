@@ -1,6 +1,6 @@
 # Estimation Unit Test 1 (class test) – 2026-12-17
 
-_Last Updated: 2026-12-19_ · [Class tests](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-18_ · [Class tests](README.md) · [🏠 Home](../../README.md)
 
 **Source:** coaching class "Estimation and Building Valuation – Unit Test-1" (50 MCQs) with the class discussion key. These are **class test questions, not verified TNPSC PYQs**. The class question paper and discussion PDFs stay private (not published here). This page keeps only short topic labels, the key, my answers and the analysis.
 **Attempt 1 (official):** planned for 2026-12-17 night but missed because I was sick; answers submitted 2026-12-18 08:20 IST on the tap-to-answer test page · Time: about **17 minutes** (page open time).
