@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-16_
+_Last Updated: 2026-12-18_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,7 +19,12 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-16)
+## Latest update (2026-12-18)
+
+- Class test evaluated: [Estimation Unit Test 1](06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md): **39/50 (78%, Moderate)**. Estimates, accuracy and methods were 100%; units of measurement and out-turn were 60% (both repeated). [Weak points](04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_1_Weak_Points.md)
+- 4 source conflicts between the test key and the class notes are flagged in [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md) (bottom of the page)
+
+### Earlier (2026-12-16)
 
 - Estimating Class 8 notes: [approximate estimate, plinth area and carpet area](01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) (plinth = outer to outer, plinth = floor + wall, carpet 50–65% / 60–75%, circulation 10–15% / 4–5%)
 - New formulas F10.21–F10.24 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 5 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 1 class question in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#class-8-approximate-estimate-plinth-area-carpet-area)
@@ -50,7 +55,7 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 - [Important Values](03_Important_Values/README.md)
 - [Weak Topic Revision](04_Weak_Topic_Revision/README.md)
 - [Daily Study Log](05_Daily_Study_Log/README.md)
-- Tests: [Saturday](06_Weekly_Tests/Saturday/README.md) · [Sunday](06_Weekly_Tests/Sunday/README.md) · [Recovery](07_Recovery_Tests/README.md) · [Mock](08_Mock_Tests/README.md)
+- Tests: [Saturday](06_Weekly_Tests/Saturday/README.md) · [Sunday](06_Weekly_Tests/Sunday/README.md) · [Class tests](06_Weekly_Tests/Class_Tests/README.md) · [Recovery](07_Recovery_Tests/README.md) · [Mock](08_Mock_Tests/README.md)
 - Class references: [Class Links](09_Class_References/Class_Links.md) · [PDF Index](09_Class_References/PDF_Index.md)
 - [Progress Tracker](10_Progress_Reports/Progress_Tracker.md)
 - [PYQ Collection](11_PYQ_Collection/README.md)
@@ -66,7 +71,7 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 03_Important_Values/    values, constants, IS code provisions
 04_Weak_Topic_Revision/ notes made from real test mistakes
 05_Daily_Study_Log/     dated study log
-06_Weekly_Tests/        Saturday/ and Sunday/
+06_Weekly_Tests/        Saturday/, Sunday/ and Class_Tests/
 07_Recovery_Tests/      only for genuinely missed study days
 08_Mock_Tests/          full-length + diagnostic tests
 09_Class_References/    Class_Links.md, PDF_Index.md

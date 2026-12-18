@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-16_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-18_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -64,3 +64,15 @@ Class 5 values added 2026-12-14 (IS 456, IS 875 Part 1 and IS 1077 checks noted 
 Class 6–7 values added 2026-12-15 (classroom conventions flagged per row; arithmetic checked).
 
 Class 8 values added 2026-12-16 (plinth/carpet/circulation; textbook percentages flagged).
+
+## ⚠️ Source conflicts found in Estimation Unit Test 1 (2026-12-17)
+
+The class test key differs from the class notes on these values. Nothing above is changed; ask the teacher which value to follow. See [Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md).
+
+| Value | Class notes | Unit Test 1 key |
+|---|---|---|
+| Out-turn, BW in CM/LM in arches | 0.55 m³ (Class 4) | 0.44 m³ |
+| Unit of reinforced brick work | m³ (Class 4) | m² (Q4), but m³ in Q2's explanation |
+| Cement for 10 m³ BW in CM 1:6 | 3/7 m³ (Class 7: 0.3 is dry) | 3/5 m³ (0.3 treated as wet × 1.3) |
+| Dry volume for 1 m³ wet concrete, 20 mm | 1.57 (RCC, Class 7); 1.54 general | 1.54 |
+

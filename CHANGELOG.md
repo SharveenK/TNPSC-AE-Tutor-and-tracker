@@ -70,3 +70,12 @@
 - PYQ collection: class question #69 (unverified). JDO Q179 re-marked Taught; Q121 note updated; Q22 (balcony 50%) still not taught.
 - Daily log 2026-12-16, Class Links, PDF Index, syllabus tracker, unit README, revision tracker (C8 row, Day 1 due 2026-12-17), progress tracker class coverage, home page "Latest update". PDFs rebuild automatically after merge.
 - Topic status unchanged: 10.11 Currently Learning.
+
+## 2026-12-18 (Estimation Unit Test 1 – class test)
+- Class test taken 2026-12-17 on a private tap-to-answer page (50 MCQs from the coaching's Unit Test-1; key from the class discussion PDF). Class PDFs stay private (not committed); the repo keeps only short topic labels, key, my answers and analysis.
+- New: `06_Weekly_Tests/Class_Tests/` (README + `2026-12-17_Estimation_Unit_Test_1.md`). Result 39/50 (78%, Moderate); 41/50 if Q15/Q49 (class-taught values) are accepted.
+- New weak-topic note `Unit_10_Estimation_Unit_Test_1_Weak_Points.md`: units of measurement (repeated), out-turn (repeated), bar sizes, approximation, reading speed. Weak-topic index updated.
+- Progress tracker: score history row, Unit 10 latest accuracy, repeated-mistakes table (decimal slip improving; units, out-turn, misreading open). Revision tracker: Class 4 moved to Moderate.
+- Important values: source-conflict table added (arches 0.55 vs 0.44; RB work m³ vs m²; 10 m³ BW 1:6 cement 3/7 vs 3/5; 20 mm dry factor 1.57 vs 1.54). No existing value changed.
+- Home page: Class tests link and "Latest update".
+
