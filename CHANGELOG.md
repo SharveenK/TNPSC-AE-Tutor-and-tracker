@@ -107,3 +107,6 @@
 ## 2026-12-20 (Saturday weekly test – 19 Dec)
 - New: `06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md`: 50 fresh MCQs on Estimating Classes 2–11 (this week's classes), all questions with options, key, my answers and labels (AI / classroom value / IS check; no verified PYQs). Score **45/50 (90%, Strong)**; numericals 18/22. Q5 (skirting) flagged as a flawed stem (my wording), not counted as a weak point.
 - New weak-topic note `Unit_10_Saturday_Test_2026-12-19_Weak_Points.md` (arches out-turn repeated, decimal slip repeated, cement vs sand share, material/labour % split). Updated: Saturday index, weak-topic index, progress tracker (score history, repeated mistakes, Unit 10 accuracy), revision tracker note (no step ticked: MCQs are not Day 1 recall), daily log (19 Dec), home page.
+
+## 2026-12-20 (test-writing rule)
+- Added my rule to the Saturday, Sunday and Recovery test indexes: no method hints in question stems (no "thumb rule", "class value", formula or method names). The 19 Dec test had such hints in several questions (e.g. Q2, Q3, Q10, Q19, Q36, Q43, Q44, Q47).
