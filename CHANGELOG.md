@@ -100,3 +100,6 @@
 - PYQ collection: new section "Classes 9 to 11" (#69–#82); JDO Q122, Q128, Q147, Q170, Q173 marked Taught with notes.
 - Flags: Class 9 PYQ 189 stem says ₹150/m² but the class answer needs ₹1,500/m²; Class 9 slide typo (labour → material); Class 10 Q4 has no depreciation data; "sub-estimate" label on the 20% services split differs from the Class 2 definition; revised estimate and contingency values differ from JDO keys.
 - 10.15 Building valuation: Not Started → Currently Learning. Syllabus tracker, unit page, progress tracker, revision tracker (3 new rows, Day 1 recall due 2026-12-20), class links, PDF index, daily log (2026-12-19) and home page updated.
+
+## 2026-12-19 (daily log update)
+- 19 Dec log: 1 hour independent study completed, no doubts (reported just after midnight IST). Understanding still to be checked by recall.
