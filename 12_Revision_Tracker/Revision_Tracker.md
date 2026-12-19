@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -28,3 +28,5 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 **2026-12-18:** self-revision of all completed Unit 10 topics reported (reading; not counted as a recall step) + Unit Test 1 re-test 43/50 (MCQ practice; 46/50 with the teacher-corrected key, rescored 2026-12-19). No step ticked; Day 1 recall without notes still pending for every row. 2026-12-17 was a rest day (unwell).
 
 **2026-12-19:** Classes 9–11 learned (Day 0). Three new rows added (C9, C10 under 10.11; C11 under 10.15 Building valuation, newly started). Day 1 recall for all three due 2026-12-20. Earlier rows: Day 1 recall without notes still pending; nothing ticked.
+
+**2026-12-19 Saturday weekly test (45/50, 90%, taken 2026-12-20 01:26 IST):** counts as MCQ practice, not as Day 1 recall, so no step is ticked. Section results for later band setting: Classes 2–4 retest 67% (Moderate: arches out-turn and decimal slip repeated), Class 5 100%, Classes 6–7 88%, Class 8 100%, Class 9 86%, Class 10 100%, Class 11 100%. Class 4 stays Moderate with extra out-turn practice at its Day 7 step (2026-12-20).
