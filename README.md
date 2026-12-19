@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-18_
+_Last Updated: 2026-12-19_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,10 +19,15 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-18)
+## Latest update (2026-12-19)
+
+- Estimation Unit Test 1 **key rechecked against the teacher's handwritten corrections** in the discussion PDF: 7 answers changed (Q4, Q15, Q16, Q29, Q43, Q49, Q50). Rescored: attempt 1 **41/50 (82%, Strong)**, re-test **46/50 (92%, Strong)** (were 39/50 and 43/50). All 4 earlier source conflicts are settled in favour of the class notes. [Test page](06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md#teacher-corrections-printed-key--teachers-answer)
+
+### Earlier (2026-12-18)
+
 
 - Class test evaluated: [Estimation Unit Test 1](06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md): attempt 1 (official) **39/50 (78%, Moderate)** · attempt 2 re-test **43/50 (86%, Strong)**, 33 min. Estimates, accuracy and methods were 100%; units of measurement and out-turn were 60% (both repeated). In the re-test, out-turn and values reached 100%, but units stayed at 6/10. [Weak points](04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_1_Weak_Points.md)
-- 4 source conflicts between the test key and the class notes are flagged in [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md) (bottom of the page)
+- 4 source conflicts between the test key and the class notes were flagged in [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md) (bottom of the page); settled on 2026-12-19 by the teacher's corrections
 
 ### Earlier (2026-12-16)
 

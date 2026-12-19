@@ -1,6 +1,6 @@
 # Estimating, Costing & Valuation – Class 4
 
-_Last Updated: 2026-12-13_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-19_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-13 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/V6PbUaqUQQ0?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 4" (45 slides, read in full on 2026-12-13; the PDF itself is private and not committed)
@@ -119,7 +119,7 @@ Principle: **mm** for minute dimensions, **cm** for small, **m** for big, **km**
 | Bitumen | **Tonne** |
 | Lime | kg |
 | Paint | Litre |
-| Hold fasts | Nos or kg |
+| Hold fasts | Nos or kg (✏️ Unit Test 1 Q29 teacher correction: "weight and number") |
 | Piece work, job work | Nos |
 
 > **Tiles trap (teacher's board note "2026"):** **Tiles** (supply, as material) → **Nos**; **tile flooring / tile work** → **m²**. Question la "tile flooring" nu irundha m².
@@ -216,7 +216,7 @@ See [F10.10](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_E
 | Quantity of wood for shutters of doors and windows | m² |
 | Unit for half brick wall | Square metre |
 | Quantity of DPC | m² |
-| Unit for electrical fittings | Slide key: **Points** (but class list says electrical **works** = points, electrical **fittings** = Nos; options had both. Trust the stem: "works/wiring" → points, "fittings" → Nos is the textbook split; slide key marks Points. Flag for teacher.) |
+| Unit for electrical fittings | Slide key: **Points** (but class list says electrical **works** = points, electrical **fittings** = Nos; options had both. Trust the stem: "works/wiring" → points, "fittings" → Nos is the textbook split; slide key marks Points. Flag for teacher.) ✏️ 2026-12-19: teacher also corrected Unit Test 1 Q50 to **Points**, so follow Points in tests. |
 | Unit for reinforced brick work | Cu.m |
 | Out-turn of BW in CM/LM in arches per person per day | 0.55 m³ (teacher's note on slide: TNPSC AE 2018, 2019, 2025; not verified) |
 | Unit in MKS for steel works using RSJ | Quintal (see ⚠️ above) |
@@ -228,7 +228,7 @@ See [F10.10](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_E
 - Half brick wall **m²**, but one brick wall **m³**.
 - Chajja **m³** but jolly **m²** (both concrete, different shape).
 - Tiles (Nos) vs tile flooring (m²).
-- Electrical works → points; fittings → Nos (check the stem word).
+- Electrical works → points; fittings → Nos (class list). ✏️ But the teacher's keys (Class 4 slide, Unit Test 1 Q50 correction) say electrical **fittings → points**; in tests follow the teacher.
 - Lead (horizontal 30 m) vs lift (vertical 1.5 m).
 - Bitumen tonne, lime kg, paint litre: material units are different from work units.
 
