@@ -110,3 +110,4 @@
 
 ## 2026-12-20 (test-writing rule)
 - Added my rule to the Saturday, Sunday and Recovery test indexes: no method hints in question stems (no "thumb rule", "class value", formula or method names). The 19 Dec test had such hints in several questions (e.g. Q2, Q3, Q10, Q19, Q36, Q43, Q44, Q47).
+- Rule extended: hints move behind a **Clue** button on the test page (shown only on tap); clue-used questions are marked in the copied answers and reported separately.
