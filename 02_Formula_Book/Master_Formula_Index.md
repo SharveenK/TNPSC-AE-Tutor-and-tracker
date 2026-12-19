@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -30,3 +30,13 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.11 Plinth & carpet area | F10.22 Plinth area = floor area + wall area (outer = centre line + t) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |
 | 10 | 10.11 Plinth & carpet area | F10.23 Carpet area = plinth − (circulation + non-usable); cost = carpet × carpet rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |
 | 10 | 10.11 Plinth & carpet area | F10.24 Circulation: horizontal 10–15%, vertical 4–5% of plinth area | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-16 |
+| 10 | 10.11 Approximate methods | F10.25 Service unit: cost = units × cost per unit | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.11 Approximate methods | F10.26 Cubical content = plinth area × H; flat H1+H2+H3, pitched H1+H2/2 | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.11 Approximate methods | F10.27 Typical bay: cost = bays × cost of one bay | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.11 Approximate methods | F10.28 Cost index: present = old × (1 + rise%); material/labour split | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.11 Provisions | F10.29 Total = building cost × (1 + Σ%): services 8/8/4, contingencies 3–5, WCE 1.5–2, T&P 1–1.5, centage 10–15 | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.11 FSI | F10.30 FSI = total floor area ÷ plot area | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.15 Valuation | F10.31 Net income = gross income − outgoings | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.15 Valuation | F10.32 Year's purchase = 100 / i | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.15 Valuation | F10.33 Capitalized value = net income × Y.P. | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.15 Valuation | F10.34 Capital cost = land + construction | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |

@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-16_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -26,3 +26,6 @@ _Will be updated when shared._
 | 2026-12-15 | 10 | Estimating, Costing & Valuation – Class 6 (Er. S. Sathish, VGO IAS Academy): PYQ revision (units, accuracy, quick numericals); mortar for 1 m³ brickwork | [YouTube live](https://youtube.com/live/M9TSFQEJ3Ok?feature=share) | [Class 6 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) |
 | 2026-12-15 | 10 | Estimating, Costing & Valuation – Class 7 (Er. S. Sathish, VGO IAS Academy): mortar & concrete materials, dry volume 1.52/1.57/1.54, plaster/flooring table, thumb rule, lime/surki mortar | [YouTube live](https://youtube.com/live/fMp9xqSB0Xg) | [Class 7 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) |
 | 2026-12-16 | 10 | Estimating, Costing & Valuation – Class 8 (Er. S. Sathish, VGO IAS Academy): types of estimate, approximate estimate, plinth area method, carpet area method, circulation area | [YouTube live](https://youtube.com/live/hAYcYX_PO9s?feature=share) | [Class 8 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) |
+| 2026-12-19 | 10 | Estimating, Costing & Valuation – Class 9 (Er. S. Sathish, VGO IAS Academy): approximate estimate numericals, unit basis, cubical content method | [YouTube live](https://youtube.com/live/oXa_sZZkO0E?feature=share) | [Class 9 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) |
+| 2026-12-19 | 10 | Estimating, Costing & Valuation – Class 10 (Er. S. Sathish, VGO IAS Academy): service unit, typical bay, cost index; revised / supplementary / sub / annual repair estimates; percentage provisions; FSI; 20 practice MCQs | [YouTube live](https://youtube.com/live/8Nd6MOHStyQ?feature=share) | [Class 10 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) |
+| 2026-12-19 | 10 | Estimating, Costing & Valuation – Class 11 (Er. S. Sathish, VGO IAS Academy): valuation part 1 – purpose, methods, capitalized value, year's purchase, outgoings | [YouTube live](https://youtube.com/live/B7DNm1gv7_Q?feature=share) | [Class 11 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) |

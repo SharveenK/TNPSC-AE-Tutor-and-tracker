@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-16_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-19_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -276,6 +276,103 @@ For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]*
 
 - **Example (AI practice):** plinth 200 m², walls 30 m², circulation 12% + 5% = 34 m² → carpet = 136 m² (68%).
 
-Source: [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md)
+Source: [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
 
-Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md)
+## 10.11 Approximate methods part 2 and provisions (Classes 9 and 10)
+
+### F10.25 Service unit (unit rate) method
+
+**Cost = Number of units × Cost per unit** · Cost per unit = Old cost ÷ Old units
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| Unit | Student, bed, classroom, seat, tenement, litre (tank), km (road) | Nos / L / km |
+| Cost per unit | From a similar completed work | ₹/unit |
+
+- **Example (class):** hostel 200 students ₹10,20,000 → ₹5,100/student → 120 students = **₹6,12,000**. Tank 100 m³ (1,00,000 L) ₹5,75,000 → ₹5.75/L → 2,50,000 L = **₹14,37,500**.
+- **Use:** quick approximate estimate for administrative sanction.
+
+### F10.26 Cubical content (cube rate) method
+
+**Cubical content = Plinth area × H** (m³) · **Cost = Cubical content × Cube rate** (₹/m³)
+**Flat roof: H = H1 + H2 + H3** (floor level → top of roof, each storey) · **Pitched roof: H = H1 + H2/2**
+
+- L and B = external dimensions at floor level. Foundation, plinth and **parapet are not counted**.
+- **Why H2/2:** roof triangle has half the volume of the rectangle around it.
+- **Example (class Q11):** 200 m² × (2 × 3.2 m) = 1,280 m³ × ₹5,500 = **₹70,40,000**. Reverse (Q12): 42,00,000 ÷ (15 × 10 × 4) = **₹7,000/m³**.
+- **Class tag:** most accurate of the approximate methods.
+
+### F10.27 Typical bay method
+
+**Cost = Number of bays × Cost of one bay** · No. of bays = Length ÷ bay length
+
+- For industrial sheds, cycle sheds, steel truss buildings (repeating frames).
+- **Example (class):** 6 bays ₹8,18,400 → ₹1,36,400/bay × 8 = **₹10,91,200**. Q14: 48 m ÷ 4 m = 12 bays × ₹1,75,000 = **₹21,00,000**.
+
+### F10.28 Cost index and rate adjustment
+
+**Present cost = Old cost × (1 + rise%/100)** · Material/labour split: **New rate = M% × R × (1 ± m) + L% × R × (1 ± l)**
+
+- **Example (cost index):** ₹50,00,000 × 1.08 = **₹54,00,000**.
+- **Example (Class 9):** ₹3,750/m², 60% material +10%, 40% labour −15% → 2,475 + 1,275 = ₹3,750/m² × 110 m² = **₹4,12,500**.
+- **Mistake:** applying both % changes to the full rate.
+
+### F10.29 Percentage provisions on building cost
+
+**Total = Building cost × (1 + Σ provisions%)** (each % on the same base, not compounded)
+
+| Provision | % of estimated cost (textbook/class) |
+|---|---|
+| Water supply & sanitary works | 8% |
+| Electrification | 8% |
+| Fans / electrical fittings | 4% |
+| Contingencies | 3–5% |
+| Work-charged establishment | 1.5–2% |
+| Tools & plants | 1–1.5% |
+| Centage (departmental) charges | 10–15% |
+
+- **Example (Class 9):** 2000 m² × ₹3,800 = ₹76,00,000 × 1.22 (15% electrical + 7% other) = **₹92,72,000**. Class 10 Q20: ₹20,00,000 × 1.07 (5% contingencies + 2% WCE) = **₹21,40,000**.
+
+### F10.30 Floor space index (FSI / FAR)
+
+**FSI = Total floor area of all floors ÷ Plot area**
+
+- **Example (class):** 500 m² ÷ 250 m² = **2**. Max floor area = FSI × plot area.
+- Set by bye-laws / NBC (technical specification side).
+
+Sources: [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md)
+
+## 10.15 Valuation (Class 11)
+
+### F10.31 Net income
+
+**Net income = Gross income − Outgoings** · Gross income = Net income + Outgoings
+
+- Outgoings: taxes, repairs (1–1.5% of total cost), management & collection charges, sinking fund.
+- **Example (board):** G.I ₹5,00,000 − outgoings ₹1,00,000 = **₹4,00,000**.
+
+### F10.32 Year's purchase (no sinking fund)
+
+**Y.P. = 100 / i** (i = rate of interest, %)
+
+- **Derivation:** capital P giving ₹1 a year: 1 = P × 1 × i / 100 → P = 100/i.
+- **Examples (class):** 5% → 20; 10% → 10; 20% → 5.
+- **Condition:** perpetual income, sinking fund ignored (sinking-fund form comes later).
+
+### F10.33 Capitalized value
+
+**Capitalized value = Net income × Y.P. = N.I × 100 / i**
+
+- **Example (class):** N.I ₹1,000, i = 5% → 1,000 × 20 = **₹20,000**.
+- Same formula for the profit method (net profit × Y.P.) and rental method (net rent × Y.P.).
+- **Mistake:** using gross income.
+
+### F10.34 Capital cost
+
+**Capital cost = Cost of land + Cost of construction**
+
+- **Example (board):** ₹10 L + ₹40 L = **₹50 L**. Not the same as capitalized value.
+
+Source: [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)

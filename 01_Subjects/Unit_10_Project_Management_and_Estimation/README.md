@@ -1,6 +1,6 @@
 # Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-16_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-19_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
 
 Tanglish teaching notes, one file per class, in class order:
 
@@ -14,6 +14,9 @@ Tanglish teaching notes, one file per class, in class order:
 | 6 | 2026-12-15 | PYQ revision (units, accuracy 0.01, quick numericals, JDO 2026 questions); cement mortar for 1 m³ brickwork (wet 0.23 → dry 0.3 m³) | [Class 6](06_Estimating_Class_06.md) |
 | 7 | 2026-12-15 | Mortar and concrete materials: brickwork mortar by ratio, dry volume PCC 1.52 / RCC 1.57 / general 1.54, plaster and flooring table, thumb rule for mortar, lime and surki mortar | [Class 7](07_Estimating_Class_07.md) |
 | 8 | 2026-12-16 | Types of estimate (list); approximate estimate; plinth area method (outer to outer, inclusions/exclusions, plinth = floor + wall); carpet area method (50–65% / 60–75%); circulation area (10–15% / 4–5%) | [Class 8](08_Estimating_Class_08.md) |
+| 9 | 2026-12-19 | Approximate estimate numericals (carpet area rate, courtyard deduction, % additions, material/labour rate change); unit basis (per student/bed/bay); cubical content method (H1+H2+H3, H1+H2/2) | [Class 9](09_Estimating_Class_09.md) |
+| 10 | 2026-12-19 | Service unit, typical bay, cost index methods; detailed, revised (5% / 10%), supplementary, S&R (95%), sub-estimate, annual repair estimates; provisions (8/8/4%, contingencies 3–5%, WCE 1.5–2%, T&P 1–1.5%, centage 10–15%); FSI; 20 practice MCQs | [Class 10](10_Estimating_Class_10.md) |
+| 11 | 2026-12-19 | Valuation part 1: definition, purpose, rental / development / profit methods, capitalized value = N.I × Y.P., Y.P. = 100/i, capital cost, gross/net income, outgoings | [Class 11](11_Estimating_Class_11.md) |
 
 Practice: [PYQ collection](../../11_PYQ_Collection/Unit_10_Estimation.md) (class-slide PYQs + JDO 2023–2025 questions).
 
@@ -41,10 +44,10 @@ Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md
 | 10.08 | PERT | – | – | – | Not Started |
 | 10.09 | Methods of project management | – | – | – | Not Started |
 | 10.10 | Resource planning and management | – | – | – | Not Started |
-| 10.11 | Types of estimates | [Class 1](01_Estimating_Class_01.md) · [Class 2](02_Estimating_Class_02.md) · [Class 3](03_Estimating_Class_03.md) · [Class 4](04_Estimating_Class_04.md) · [Class 5](05_Estimating_Class_05.md) · [Class 6](06_Estimating_Class_06.md) · [Class 7](07_Estimating_Class_07.md) · [Class 8](08_Estimating_Class_08.md) | [F10.1–F10.24](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
+| 10.11 | Types of estimates | [Class 1](01_Estimating_Class_01.md) · [Class 2](02_Estimating_Class_02.md) · [Class 3](03_Estimating_Class_03.md) · [Class 4](04_Estimating_Class_04.md) · [Class 5](05_Estimating_Class_05.md) · [Class 6](06_Estimating_Class_06.md) · [Class 7](07_Estimating_Class_07.md) · [Class 8](08_Estimating_Class_08.md) · [Class 9](09_Estimating_Class_09.md) · [Class 10](10_Estimating_Class_10.md) | [F10.1–F10.30](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.12 | Technical specifications | [Class 1](01_Estimating_Class_01.md) | – | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.13 | Tender documents | – | – | – | Not Started |
 | 10.14 | e-tender | – | – | – | Not Started |
-| 10.15 | Building valuation | [Class 1 (definition only)](01_Estimating_Class_01.md#5-valuation) | – | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Not Started |
+| 10.15 | Building valuation | [Class 1 (definition)](01_Estimating_Class_01.md#5-valuation) · [Class 11](11_Estimating_Class_11.md) | [F10.31–F10.34](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-11) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.16 | Law relating to contracts | – | – | – | Not Started |
 | 10.17 | Arbitration | – | – | – | Not Started |
