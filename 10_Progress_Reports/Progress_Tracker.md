@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 15 | 2 | 0 | 0 | 0 | 0 | 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
+| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
 
 ## Class coverage
 
@@ -30,6 +30,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-14 | Estimating Class 5 | 10.11 (material quantity calculation: steel, densities, cement bag, bricks) | Currently Learning (no recall check yet) |
 | 2026-12-15 | Estimating Classes 6, 7 | 10.11 (PYQ revision; mortar for brickwork, dry volume of concrete, plaster/flooring table, thumb rule, lime/surki mortar); 10.13 (EMD PYQ only) | Currently Learning (no recall check yet) |
 | 2026-12-16 | Estimating Class 8 | 10.11 (types of estimate list; approximate estimate; plinth area, carpet area, circulation area) | Currently Learning (no recall check yet) |
+| 2026-12-19 | Estimating Classes 9, 10, 11 | 10.11 (approximate estimate numericals, cubical content, service unit, typical bay, cost index; revised / supplementary / sub / annual repair estimates; percentage provisions; FSI); 10.15 (valuation part 1) | 10.11 Currently Learning; 10.15 Not Started → Currently Learning (no recall check yet) |
 
 ## Test score history
 

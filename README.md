@@ -21,6 +21,12 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 
 ## Latest update (2026-12-19)
 
+- Estimating Classes 9–11 notes: [Class 9: approximate estimate numericals + cubical content](01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10: service unit, typical bay, revised/supplementary estimates, percentage provisions, FSI + 20 practice MCQs](01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11: valuation part 1 (Y.P. = 100/i, C.V = N.I × Y.P.)](01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
+- New formulas F10.25–F10.34 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 20 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 14 more class questions in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#classes-9-to-11-approximate-methods-other-estimates-valuation)
+- 10.15 Building valuation started (Currently Learning)
+
+### Earlier (2026-12-19, Unit Test 1 key)
+
 - Estimation Unit Test 1 **key rechecked against the teacher's handwritten corrections** in the discussion PDF: 7 answers changed (Q4, Q15, Q16, Q29, Q43, Q49, Q50). Rescored: attempt 1 **41/50 (82%, Strong)**, re-test **46/50 (92%, Strong)** (were 39/50 and 43/50). All 4 earlier source conflicts are settled in favour of the class notes. [Test page](06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md#teacher-corrections-printed-key--teachers-answer)
 
 ### Earlier (2026-12-18)

@@ -140,6 +140,32 @@ Added 2026-12-16. Label: **[Class-slide question – year/source not verified]**
 
 ---
 
+## Classes 9 to 11: approximate methods, other estimates, valuation
+
+Added 2026-12-19. Label: **[Class-slide PYQ – year/source not verified]** unless noted. Where the teacher wrote an exam/year beside a question, it is given as "per teacher"; I have not checked those against official TNPSC papers.
+
+| # | Question (short) | Answer (class key) | Label / my check |
+|---|---|---|---|
+| 69 | Floor area ratio and plot coverage help to determine | Approximate cost of the building | Class-slide PYQ (Q193); teacher wrote "FSI/FAR → 2026" (per teacher, unverified) |
+| 70 | Building ₹7,00,000 on freehold land 100 m² (rate ₹150/m² printed); net return at 6% on construction, 4% on land | ₹48,000 | Class-slide PYQ (Q189). ⚠️ With ₹150/m² printed: 42,000 + 600 = **₹42,600** (not an option). Class answer uses ₹1,500/m² (land ₹1,50,000 → 6,000). Likely a printing slip; check the official key |
+| 71 | Rough cost, 1st class building, plinth 500 m², ₹6,000/m², + 20% for public health & electric services | ₹36 lakh | Class-slide PYQ (Q89). 30 L × 1.2 ✔ |
+| 72 | Plinth area method, cubical content method, cost index method, bay method are types of | Approximate estimate | Class-slide PYQ (Q90); teacher marked "AE-TNPSC" (per teacher, unverified) |
+| 73 | Correct statements on revised estimate: I > 5% over sanctioned estimate; II "less than 10%" over admin sanction; III material deviation | I and III | Class-slide PYQ (Q98); teacher marked "AE 2019 Aug-10" (per teacher, unverified). II is wrong because the rule is **more than** 10% |
+| 74 | Revised estimate when original estimate is likely to exceed by more than | 5% | Class-slide PYQ (Q190). 10% = admin sanction rule |
+| 75 | In a detailed estimate, provision for contingencies is usually | 3 to 5% | Class-slide PYQ (Q47) |
+| 76 | In a detailed estimate, provision for water supply and sanitary works | 8% | Class-slide PYQ (Q145) |
+| 77 | For sanitary & water supply works and for electrification, % of building cost each | 8% | Class-slide PYQ (Q94) |
+| 78 | For one m³ of brick masonry, modular bricks needed | 500 to 550 | Class-slide PYQ (Q10). Class 5: 500 per m³ ✔ |
+| 79 | Cost of brickwork, wall 4 m × 3 m × 30 cm, ₹320/m³ | ₹1,152 | Class question (Class 10 Q1); same numbers as JDO 2025 Q152 ✔ |
+| 80 | Plinth area: GF 220 m² + FF 200 m² on a 25 m × 30 m plot | 420 m² | Class question (Class 10 Q2) ✔ |
+| 81 | Value: single storey, built-up 150 m², courtyard 25 m², ₹5,000/m² | ₹6,25,000 | Class question (Class 10 Q3) ✔ |
+| 82 | Present value: plinth 150 m², ₹2,500/m², straight-line depreciation | ₹3,75,000 | Class question (Class 10 Q4). ⚠️ No age/life given, so no depreciation applied |
+
+**Class practice sets (not PYQs):** Class 9: carpet area rate ₹1,538.46/sq.ft; 550 m² × 1,200 = ₹6,60,000; 2000 m² × 3,800 × 1.22 = ₹92,72,000; 130 m² × 1,250 = ₹1,62,500; material/labour example ₹4,12,500. Class 10: 20-question set (plinth, carpet, cubical, bay, service unit, detailed, provisions) with all answers re-checked, in [Class 10 §11](../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md). Class 11: Y.P. at 5% / 10% / 20% = 20 / 10 / 5; N.I ₹1,000 @ 5% → C.V ₹20,000.
+
+**Pattern (Classes 9–11):** percentage values (8/8/4, contingencies 3–5, revised 5/10) are one-line TNPSC questions. Numericals are "area × rate", reverse (find area or rate), or "convert carpet → plinth first". Valuation starts with definitions, Y.P. = 100/i and C.V = N.I × Y.P.
+
+
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
@@ -160,13 +186,13 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | 29 | Unit for white washing | m² | Taught (Class 4) |
 | 30 | Most correct estimate | Detailed estimate | Taught (Class 1) |
 | 121 | Estimated cost on plinth area basis | Plinth area of building × plinth area rate of the locality (recent similar buildings) | Taught (F10.1; Class 8 F10.21) |
-| 122 | Revised estimate gives | Revised quantities and rates of items of original estimate | Not yet taught |
+| 122 | Revised estimate gives | Revised quantities and rates of items of original estimate | Taught (Class 10: revised estimate is a detailed estimate) |
 | 123 | Estimate with itemwise quantities, unit rates, expenditure | Detailed estimate | Taught (Class 1) |
 | 124 | Document with detailed description of all items with current rates | Schedule of rates | Taught (Class 1) |
 | 125 | Standard modular bricks for 1 m³ of masonry | 500 | Taught (Class 5) |
 | 126 | Actual size of standard modular brick | 19 × 9 × 9 cm | Taught (Class 4 dimension unit; size itself from Unit 1) |
 | 127 | Procedure by which quantities of items are worked out | Taking off quantities | Taught (Class 1) |
-| 128 | Contingencies for petty/unforeseen items vary from | 2% to 5% | Not yet taught |
+| 128 | Contingencies for petty/unforeseen items vary from | 2% to 5% | Taught (Class 10). ⚠️ Class value **3–5%**; check the official key |
 | 129 | Principal unit for piece work, job work | nos | Taught (Class 4) |
 | 130 | Unit for tile flooring | Sq.m | Taught (Class 4) |
 
@@ -174,10 +200,10 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 
 | Paper Q | Question (short) | Key | Check / note |
 |---|---|---|---|
-| 170 | Original estimate exceeded by more than 10% → ___ prepared | Revised estimate | Not yet taught |
+| 170 | Original estimate exceeded by more than 10% → ___ prepared | Revised estimate | Taught (Class 10). Answer ✔, but class rule: 5% over sanctioned estimate, 10% over admin sanction |
 | 171 | Fair price of an existing building/property | Valuation | Taught (Class 1, definition) |
 | 172 | Unit for silt clearance in channel | m³ | Taught by rule (volume → m³) |
-| 173 | Percentage added as contingencies in building works | 5% | Not yet taught (note: JDO 2023 key says range 2–5%) |
+| 173 | Percentage added as contingencies in building works | 5% | Taught (Class 10: 3–5%; 5% is inside the range). JDO 2023 key says 2–5% |
 | 174 | Unit for painting doors and windows | Sq.m | Taught (Class 4) |
 | 175 | Cement for mortar 1:4, thumb rule, 1 m³ | 0.25 m³ | Taught (Class 7 thumb rule: 1/4) |
 | 176 | Dimension of traditional brick | 9" × 4½" × 3" | Taught (Class 5: traditional brick nominal size; repeated in Class 6) |
@@ -191,7 +217,7 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | Paper Q | Question (short) | Key | Check / note |
 |---|---|---|---|
 | 146 | CMDA Form 'A' is used for | Sub division or layout of land | Not yet taught (planning rules) |
-| 147 | Approx. cost of sanitary arrangements in estimated building cost | 4 to 5% | Not yet taught |
+| 147 | Approx. cost of sanitary arrangements in estimated building cost | 4 to 5% | Taught (Class 10 board: water supply arrangements 4–5%; water supply & sanitary **works** = 8%) |
 | 148 | Fair price of existing building/property | Valuation | Taught (Class 1) |
 | 149 | Old building bought for ₹22,000, life 15 years; sinking fund instalment at 4% compound interest | ₹1,100 | Not yet taught (valuation). My check: I = S·i / [(1+i)ⁿ − 1] = 22,000 × 0.04 / (1.04¹⁵ − 1) = 880 / 0.8009 ≈ ₹1,099 ✔ |
 | 150 | Special repair estimate is prepared for | Renovation of a structure | Not yet taught |
