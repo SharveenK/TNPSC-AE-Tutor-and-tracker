@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-19_
+_Last Updated: 2026-12-20_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,7 +19,11 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-19)
+## Latest update (2026-12-20, Saturday test)
+
+- [Saturday weekly test, 19 Dec](06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md): 50 MCQs on Estimating Classes 2–11, **45/50 (90%, Strong)**. Classes 5, 8, 10, 11 all correct; Classes 2–4 retest 6/9 (67%). Repeated slips: out-turn in arches (0.55) and the L × B × D decimal. [Weak points](04_Weak_Topic_Revision/Unit_10_Saturday_Test_2026-12-19_Weak_Points.md)
+
+### Earlier (2026-12-19)
 
 - Estimating Classes 9–11 notes: [Class 9: approximate estimate numericals + cubical content](01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10: service unit, typical bay, revised/supplementary estimates, percentage provisions, FSI + 20 practice MCQs](01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11: valuation part 1 (Y.P. = 100/i, C.V = N.I × Y.P.)](01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
 - New formulas F10.25–F10.34 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 20 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 14 more class questions in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#classes-9-to-11-approximate-methods-other-estimates-valuation)

@@ -103,3 +103,7 @@
 
 ## 2026-12-19 (daily log update)
 - 19 Dec log: 1 hour independent study completed, no doubts (reported just after midnight IST). Understanding still to be checked by recall.
+
+## 2026-12-20 (Saturday weekly test – 19 Dec)
+- New: `06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md`: 50 fresh MCQs on Estimating Classes 2–11 (this week's classes), all questions with options, key, my answers and labels (AI / classroom value / IS check; no verified PYQs). Score **45/50 (90%, Strong)**; numericals 18/22. Q5 (skirting) flagged as a flawed stem (my wording), not counted as a weak point.
+- New weak-topic note `Unit_10_Saturday_Test_2026-12-19_Weak_Points.md` (arches out-turn repeated, decimal slip repeated, cement vs sand share, material/labour % split). Updated: Saturday index, weak-topic index, progress tracker (score history, repeated mistakes, Unit 10 accuracy), revision tracker note (no step ticked: MCQs are not Day 1 recall), daily log (19 Dec), home page.

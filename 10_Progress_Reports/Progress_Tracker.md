@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
+| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
 
 ## Class coverage
 
@@ -40,6 +40,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-13 | [Sunday cumulative](../06_Weekly_Tests/Sunday/2026-12-13_Cumulative_Test.md) (50 MCQs, Unit 10 Classes 1–4) | 43/50 | 86% | Class 1 100%, Class 2 92%, Class 3 79% (Moderate), Class 4 80%. Decimal slip repeated; Saturday QS and Nos slips fixed |
 | 2026-12-18 | [Class test: Estimation Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (50 MCQs, class questions) | 41/50 | 82% | Teacher-corrected key (2026-12-19; printed key gave 39/50, 78%). Estimates, accuracy, methods 100%; units 60% and out-turn 60% (both repeated); materials 89%; 3 misreading slips; 17 min |
 | 2026-12-18 | [Unit Test 1 re-test (attempt 2)](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md#mistakes--attempt-2-4) (same 50, after feedback) | 46/50 | 92% | Teacher-corrected key (printed key gave 43/50, 86%). Values 100%, units 9/10, out-turn 4/5; wrong: Q9 (again), Q13, Q43 and Q49 (learnt the printed key from feedback); 33 min |
+| 2026-12-19 | [Saturday weekly](../06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md) (50 MCQs, Unit 10 Classes 2–11) | 45/50 | 90% | Classes 5, 8, 10, 11 100%; Classes 6–7 88%; Class 9 86%; Classes 2–4 retest 67% (Moderate). Numericals 18/22 (82%). Repeated: arches out-turn, decimal slip. Taken 2026-12-20 01:26 IST, ~73 min page time |
 
 ## Weekly reports
 
@@ -51,10 +52,10 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 
 | Mistake | Seen | Status |
 |---|---|---|
-| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33 | Improving: no slip in Unit Test 1 (2026-12-17, Q23/Q28 ✅) |
-| Units of measurement | Sun 2026-12-13 Q41; Unit Test 1 Q4, Q9, Q24, Q29; re-test Q9 (teacher-corrected key, 2026-12-19) | Improving (6/10 → 9/10 on re-test); Q9 "NOT in m²" wrong twice: mark each option's unit before choosing |
-| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43; re-test Q43 | Open: 4/5 on re-test with the teacher-corrected key (arches = 0.55 brick, 0.44 stone) |
+| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33, Sat 2026-12-19 Q9 | ⚠️ Open again: 17.28 for 1.728 on 2026-12-19 (Q11, Q15 ✅). Do a rough check before tapping |
+| Units of measurement | Sun 2026-12-13 Q41; Unit Test 1 Q4, Q9, Q24, Q29; re-test Q9 (teacher-corrected key, 2026-12-19) | Improving (6/10 → 9/10 on re-test); "NOT in m²" ✅ on 2026-12-19 (Q4), half brick/honeycomb ✅ (Q6) |
+| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43; re-test Q43; Sat 2026-12-19 Q2 | ⚠️ Open: arches missed again on 2026-12-19 (used 1.00). Superstructure and hard soil ✅. Arches = 0.55 brick, 0.44 stone |
 | Misreading NOT / all of the above | Unit Test 1 Q9, Q24 (also Q31 careless) | Improving: re-test took 33 min, only Q9 misread |
 
 Bands: Strong ≥80% · Moderate 60–79% · Weak <60%.
-| Dry-volume cement steps (wet × dry factor ÷ parts) | Unit Test 1 Q16; re-test Q13 (Q16 ✅ with the teacher's 0.94) | Open |
+| Dry-volume cement steps (wet × dry factor ÷ parts) | Unit Test 1 Q16; re-test Q13 (Q16 ✅ with the teacher's 0.94); Sat 2026-12-19 Q17, Q20, Q22 ✅, Q18 ❌ (picked cement share for sand) | Improving: method right; read which material is asked |
