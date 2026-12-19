@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-16_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-19_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -81,7 +81,7 @@ Same label as above: **[Class-slide PYQ – year/source not verified]** unless s
 | 38 | Unit for earthwork in hard soil | Cu.m | Class-slide PYQ, unverified |
 | 39 | Unit of dimension for brick (metric) | cm | Class-slide PYQ, unverified |
 | 40 | Quantity of DPC worked out in | m² | Class-slide PYQ, unverified |
-| 41 | Unit for electrical fittings | Points (slide key; class list says fittings = Nos, works = points) | Class-slide PYQ, unverified, **key doubtful** |
+| 41 | Unit for electrical fittings | Points (slide key; class list says fittings = Nos, works = points) | Class-slide PYQ, unverified, **key doubtful**. ✏️ Teacher also corrected Unit Test 1 Q50 to Points (2026-12-19) |
 | 42 | Unit for reinforced brick work | Cu.m | Class-slide PYQ, unverified |
 | 43 | Out-turn of BW in CM/LM in arches per person per day | 0.55 m³ | Class-slide PYQ; teacher's note "TNPSC AE 2018, 2019, 2025", not verified |
 | 44 | Unit in MKS for steel works using RSJ | Quintal (slide key; class list says kg) | Class-slide PYQ, unverified, **conflict** |

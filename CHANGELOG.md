@@ -87,3 +87,8 @@
 ## 2026-12-18 (daily log)
 - Daily log: 2026-12-17 rest day (unwell, not a missed day); 2026-12-18 study day (self-revision of completed topics + Unit Test 1 attempts; 1 hour not stated; no class reported). Revision tracker note added; no steps ticked.
 
+
+## 2026-12-19 (Unit Test 1 key – teacher's corrections)
+- Rechecked all 50 questions of the class discussion PDF (54 pages, teacher's handwritten marks). The teacher crossed out the printed answer and circled another on 7 questions: Q4 (A → B broken glass coping), Q15 (D → C 3/7 m³), Q16 (A → B 0.94 m³), Q29 (B → C weight and number), Q43 (B → C 0.55 m³), Q49 (B → C 1.57 m³), Q50 (D → C points). The other 43 printed answers stand.
+- Teacher's answers now used as the key. Rescored from my real submitted answers: attempt 1 39/50 → **41/50 (82%, Strong)**; attempt 2 43/50 → **46/50 (92%, Strong)**. Test page rebuilt (new corrections table, per-attempt topic stats and mistakes); the original analysis is kept unchanged in a collapsed "Original record" section.
+- The 4 source conflicts flagged on 2026-12-18 (Q4, Q15, Q43, Q49) are settled in favour of the class notes. Updated: weak-topic note (✏️ marks, old text kept struck through), important values (conflict table + hold fasts row), Class 4 notes (hold fasts, electrical fittings), PYQ #41 note, progress tracker, class-test index, weak-topic index, daily log, revision tracker note, home page.

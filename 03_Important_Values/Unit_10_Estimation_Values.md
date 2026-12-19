@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-18_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-19_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ _Last Updated: 2026-12-18_ · [Important Values index](README.md) · [🏠 Home]
 | Units: frame m³, shutter m²; chajja m³, jolly m²; half brick wall m²; DPC m²; electrical works points; bitumen tonne; paint litre; tiles Nos, tile flooring m² | Class 4 PDF | Classroom values (IS 1200 check pending) | 3D-2D-1D-count-weight | Wrong unit = wrong bill | "Unit for door shutters?" → m² |
 | RSJ steel works unit: class list **kg**; class-slide PYQ key **quintal** (1 q = 100 kg) | Class 4 PDF (conflict) | Conflict, not resolved | Pick option given | Steel quantities | "Unit in MKS for RSJ steel works?" |
 | Plaster thickness: inner 12 mm, outer 20 mm, ceiling 6 / 12 mm, nominal one coat 12 mm | Class 4 PDF | Classroom value | 12-20-6 | Plaster quantity → mortar quantity | "Thickness of outer plaster?" → 20 mm |
-| Hold fasts: door **6 Nos (3 pairs)**, window **4 Nos (2 pairs)** | Class 4 PDF | Classroom value | Door 6, window 4 | Frame fixing | "Hold fasts for a door?" → 6 |
+| Hold fasts: door **6 Nos (3 pairs)**, window **4 Nos (2 pairs)**; specified in **weight and number** | Class 4 PDF ("Nos or kg"); Unit Test 1 Q29 teacher correction | Classroom value / teacher correction (no code check) | Door 6, window 4; "weight/No's" | Frame fixing | "Hold fasts are specified in?" → weight and number |
 | Out-turn: excavation rock 1, hard 2, ordinary 3 m³; sand filling 4 m³; disposal of earth 2.83 m³; BW superstructure 1 m³, footing 1.25 m³, arches 0.55 m³; plastering 8 m²; white washing 200 m² | Class 4 PDF | Classroom values (textbook tables vary) | 1-2-3-4; 1 / 1.25 / 0.55 | Labour quantity and cost | "Out-turn of BW in arches?" → 0.55 m³ |
 | Standard **lead 30 m**, **lift 1.5 m** (earthwork) | Class 4 PDF | Classroom value | "30 across, 1.5 up" | Extra lead/lift paid separately | "Standard lead for earthwork?" → 30 m |
 | Contingencies **2–5%** (JDO 2023 key); **5%** (JDO 2024 key); sanitary arrangements **4–5%** (JDO 2025 key) | JDO question compilation (answer keys as printed) | Not taught yet; source compilation only | "Petty 2–5" | Added in abstract estimate | "Contingencies in building works?" |
@@ -67,12 +67,14 @@ Class 8 values added 2026-12-16 (plinth/carpet/circulation; textbook percentages
 
 ## ⚠️ Source conflicts found in Estimation Unit Test 1 (2026-12-17)
 
-The class test key differs from the class notes on these values. Nothing above is changed; ask the teacher which value to follow. See [Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md).
+The class test's printed key differed from the class notes on these values. ✏️ **Settled 2026-12-19:** the teacher's handwritten corrections in the discussion PDF side with the class notes on all four (last column). Nothing above is changed. See [Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md).
 
-| Value | Class notes | Unit Test 1 key |
-|---|---|---|
-| Out-turn, BW in CM/LM in arches | 0.55 m³ (Class 4) | 0.44 m³ |
-| Unit of reinforced brick work | m³ (Class 4) | m² (Q4), but m³ in Q2's explanation |
-| Cement for 10 m³ BW in CM 1:6 | 3/7 m³ (Class 7: 0.3 is dry) | 3/5 m³ (0.3 treated as wet × 1.3) |
-| Dry volume for 1 m³ wet concrete, 20 mm | 1.57 (RCC, Class 7); 1.54 general | 1.54 |
+| Value | Class notes | Unit Test 1 printed key | Teacher's correction |
+|---|---|---|---|
+| Out-turn, BW in CM/LM in arches | 0.55 m³ (Class 4) | 0.44 m³ | **0.55 m³** (0.44 = stone in arches) |
+| Unit of reinforced brick work | m³ (Class 4) | m² (Q4), but m³ in Q2's explanation | **m³**; the m² item is broken glass coping |
+| Cement for 10 m³ BW in CM 1:6 | 3/7 m³ (Class 7: 0.3 is dry) | 3/5 m³ (0.3 treated as wet × 1.3) | **3/7 m³** |
+| Dry volume for 1 m³ wet concrete, 20 mm | 1.57 (RCC, Class 7); 1.54 general | 1.54 | **1.57** |
+
+Other teacher corrections in the same PDF: cement for 100 m² × 4 cm CC 1:2:4 floor = **0.94 m³** (teacher's dry volume 6.6 m³ ÷ 7; printed 0.90); hold fasts = **weight and number** (printed: number); electrical fittings = **points** (printed: each unit; Class 4 list says Nos, Class 4 slide key says points).
 

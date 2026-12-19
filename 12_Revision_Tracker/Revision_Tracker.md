@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-18_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -22,4 +22,4 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 
 **2026-12-17 class test (Estimation Unit Test 1, 78%):** units of measurement 60% and out-turn 60% (Class 4 material, both repeated mistakes) → Class 4 is moved to **Moderate** and gets extra practice at its Day 7 step (2026-12-20). Material quantities (Classes 5–7) 67% by key (89% if the 2 source-conflict questions are accepted). An MCQ test is not counted as Day 1 recall. [Weak points](../04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_1_Weak_Points.md).
 
-**2026-12-18:** self-revision of all completed Unit 10 topics reported (reading; not counted as a recall step) + Unit Test 1 re-test 43/50 (MCQ practice). No step ticked; Day 1 recall without notes still pending for every row. 2026-12-17 was a rest day (unwell).
+**2026-12-18:** self-revision of all completed Unit 10 topics reported (reading; not counted as a recall step) + Unit Test 1 re-test 43/50 (MCQ practice; 46/50 with the teacher-corrected key, rescored 2026-12-19). No step ticked; Day 1 recall without notes still pending for every row. 2026-12-17 was a rest day (unwell).
