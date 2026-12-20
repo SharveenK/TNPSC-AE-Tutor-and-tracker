@@ -19,7 +19,12 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-20, Saturday test)
+## Latest update (2026-12-20, Estimating Class 12)
+
+- [Class 12: valuation part 2 (value terms)](01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md): cost vs price vs value, gross/net income, outgoings, rentable value (6–10% + 2%), market vs book value, **salvage vs scrap (10%)**, sinking fund, obsolescence, land not depreciated
+- New formulas F10.35–F10.40 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-12); 12 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 9 practice questions in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#class-12-valuation-terms)
+
+### Earlier (2026-12-20, Saturday test)
 
 - [Saturday weekly test, 19 Dec](06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md): 50 MCQs on Estimating Classes 2–11, **45/50 (90%, Strong)**. Classes 5, 8, 10, 11 all correct; Classes 2–4 retest 6/9 (67%). Repeated slips: out-turn in arches (0.55) and the L × B × D decimal. [Weak points](04_Weak_Topic_Revision/Unit_10_Saturday_Test_2026-12-19_Weak_Points.md)
 

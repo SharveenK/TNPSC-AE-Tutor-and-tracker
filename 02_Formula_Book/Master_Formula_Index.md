@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-19_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -40,3 +40,9 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.15 Valuation | F10.32 Year's purchase = 100 / i | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
 | 10 | 10.15 Valuation | F10.33 Capitalized value = net income × Y.P. | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
 | 10 | 10.15 Valuation | F10.34 Capital cost = land + construction | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-19 |
+| 10 | 10.15 Valuation | F10.35 Gross income = monthly rent × 12 (= N.I + outgoings) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
+| 10 | 10.15 Valuation | F10.36 Annual rent = 6–10% (+2% owner's risk) × capital cost + outgoings | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
+| 10 | 10.15 Valuation | F10.37 Book value = original cost − depreciation to date | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
+| 10 | 10.15 Valuation | F10.38 Salvage / scrap value ≈ 10% of original cost | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
+| 10 | 10.15 Valuation | F10.39 Annual depreciation = (C − S) / n | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
+| 10 | 10.15 Valuation | F10.40 Sinking fund = original cost − salvage value | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
