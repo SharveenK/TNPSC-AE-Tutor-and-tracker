@@ -42,4 +42,4 @@ My stem said "skirting (dado strip at the bottom of a wall)". Dado/dadoing = **m
 | Date | Check | Result |
 |---|---|---|
 | 2026-12-19 | This test | Out-turn 2/3 (arches ❌), decimal 2/3 (Q9 ❌), units 3/4 (Q5 flawed) |
-| – | Sunday cumulative test 2026-12-20: fresh arches out-turn + L × B × D + ratio-share questions | pending |
+| 2026-12-20 | [Sunday cumulative test](../06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md): arches out-turn Q15 ✅, foundation Q16 ✅, L × B × D Q11 ✅ Q12 ✅, cement/sand share Q28 ✅ Q29 ✅, material/labour split Q39 ❌ (repeated) | Arches, decimal and ratio share fixed; material/labour split still open ([note](Unit_10_Sunday_Test_2026-12-20_Weak_Points.md)) |

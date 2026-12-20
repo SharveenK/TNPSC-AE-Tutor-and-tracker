@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
+| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 95% (Sunday 2026-12-20, Classes 1–12) · 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
 
 ## Class coverage
 
@@ -42,6 +42,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-18 | [Class test: Estimation Unit Test 1](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md) (50 MCQs, class questions) | 41/50 | 82% | Teacher-corrected key (2026-12-19; printed key gave 39/50, 78%). Estimates, accuracy, methods 100%; units 60% and out-turn 60% (both repeated); materials 89%; 3 misreading slips; 17 min |
 | 2026-12-18 | [Unit Test 1 re-test (attempt 2)](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md#mistakes--attempt-2-4) (same 50, after feedback) | 46/50 | 92% | Teacher-corrected key (printed key gave 43/50, 86%). Values 100%, units 9/10, out-turn 4/5; wrong: Q9 (again), Q13, Q43 and Q49 (learnt the printed key from feedback); 33 min |
 | 2026-12-19 | [Saturday weekly](../06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md) (50 MCQs, Unit 10 Classes 2–11) | 45/50 | 90% | Classes 5, 8, 10, 11 100%; Classes 6–7 88%; Class 9 86%; Classes 2–4 retest 67% (Moderate). Numericals 18/22 (82%). Repeated: arches out-turn, decimal slip. Taken 2026-12-20 01:26 IST, ~73 min page time |
+| 2026-12-20 | [Sunday cumulative](../06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md) (60 MCQs, Unit 10 Classes 1–12, Clue button) | 57/60 | 95% | 5 clues used, all correct (52/55 without clue). All sections Strong (C2 80%, C9 80%, C12 83%, rest 100%). Numericals 35/36. Wrong: lead 8 km vs 30 m (repeated), material/labour split (repeated), outgoings (income tax). Arches, decimal, cement/sand share fixed. ~162 min page time |
 
 ## Weekly reports
 
@@ -53,10 +54,12 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 
 | Mistake | Seen | Status |
 |---|---|---|
-| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33, Sat 2026-12-19 Q9 | ⚠️ Open again: 17.28 for 1.728 on 2026-12-19 (Q11, Q15 ✅). Do a rough check before tapping |
+| Decimal slip in L × B × D volume | Sat 2026-12-12 Q19, Sun 2026-12-13 Q33, Sat 2026-12-19 Q9 | ⚠️ Open again: 17.28 for 1.728 on 2026-12-19 (Q11, Q15 ✅). Do a rough check before tapping. **2026-12-20 Sunday: Q11 ✅ Q12 ✅ (improving)** |
 | Units of measurement | Sun 2026-12-13 Q41; Unit Test 1 Q4, Q9, Q24, Q29; re-test Q9 (teacher-corrected key, 2026-12-19) | Improving (6/10 → 9/10 on re-test); "NOT in m²" ✅ on 2026-12-19 (Q4), half brick/honeycomb ✅ (Q6) |
-| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43; re-test Q43; Sat 2026-12-19 Q2 | ⚠️ Open: arches missed again on 2026-12-19 (used 1.00). Superstructure and hard soil ✅. Arches = 0.55 brick, 0.44 stone |
+| Out-turn values | Sun 2026-12-13 Q45; Unit Test 1 Q1, Q43; re-test Q43; Sat 2026-12-19 Q2 | ⚠️ Open: arches missed again on 2026-12-19 (used 1.00). Superstructure and hard soil ✅. Arches = 0.55 brick, 0.44 stone. **2026-12-20 Sunday: arches, foundation, ordinary soil all ✅ without clue (improving)** |
 | Misreading NOT / all of the above | Unit Test 1 Q9, Q24 (also Q31 careless) | Improving: re-test took 33 min, only Q9 misread |
 
 Bands: Strong ≥80% · Moderate 60–79% · Weak <60%.
-| Dry-volume cement steps (wet × dry factor ÷ parts) | Unit Test 1 Q16; re-test Q13 (Q16 ✅ with the teacher's 0.94); Sat 2026-12-19 Q17, Q20, Q22 ✅, Q18 ❌ (picked cement share for sand) | Improving: method right; read which material is asked |
+| Dry-volume cement steps (wet × dry factor ÷ parts) | Unit Test 1 Q16; re-test Q13 (Q16 ✅ with the teacher's 0.94); Sat 2026-12-19 Q17, Q20, Q22 ✅, Q18 ❌ (picked cement share for sand) | Improving: method right; read which material is asked. 2026-12-20 Sunday: cement Q28 ✅, sand Q29 ✅ |
+| Lead statement 8 km vs earthwork lead 30 m | Sun 2026-12-13 Q17 (30 km); Sun 2026-12-20 Q5 (30 m) | ⚠️ Open (2nd miss): soil on site → 30 m; material from outside → 8 km |
+| Material/labour % split | Sat 2026-12-19 Q33; Sun 2026-12-20 Q39 (averaged the two %) | ⚠️ Open (2nd miss): apply each % to its own share, then add |

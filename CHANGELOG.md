@@ -119,3 +119,7 @@
 - PYQ collection: new section "Class 12" (#83–#91, AI model questions and class examples, labelled); JDO Q157 re-marked Taught, Q149 partly taught.
 - Flags: "capital value = land + construction" (teacher) vs "capital cost" (Class 11); repairs 1–1.5% vs 5–10% of gross rent, unclear "2% of G.R" note; slide 18 salvage definition conflicts with the VGO definition (VGO used); slides 13 and 19 missing from the PDF.
 - Unit page, syllabus tracker, progress tracker, revision tracker (new C12 row, Day 1 recall due 2026-12-21), class links, PDF index, daily log (2026-12-20) and home page updated.
+
+## 2026-12-20 (Sunday cumulative test)
+- New: `06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md`: 60 fresh MCQs on all completed topics (Estimating Classes 1–12), with options, key, my answers, working, clue text and labels (AI / classroom value / IS 1200; no verified PYQs). First test with the Clue button. Score **57/60 (95%, Strong)**; 5 clues used, all correct; numericals 35/36.
+- New weak-topic note `Unit_10_Sunday_Test_2026-12-20_Weak_Points.md` (lead 8 km vs 30 m repeated, material/labour split repeated, outgoings). Updated: Sunday index, weak-topic index, Saturday 19 Dec weak note (improvement row), progress tracker (score history, Unit 10 accuracy, repeated mistakes), revision tracker note (no step ticked), daily log (20 Dec), home page.
