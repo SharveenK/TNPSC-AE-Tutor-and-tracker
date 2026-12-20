@@ -9,3 +9,4 @@ All completed topics to date, across all units.
 | Date | Questions | Score | Accuracy | File |
 |---|---|---|---|---|
 | 2026-12-13 | 50 (Unit 10 Estimating Classes 1–4) | 43/50 | 86% (Strong) | [Test](2026-12-13_Cumulative_Test.md) |
+| 2026-12-20 | 60 (Unit 10 Estimating Classes 1–12), Clue button | 57/60 (5 clues, all correct; 52/55 without clue) | 95% (Strong) | [Test](2026-12-20_Cumulative_Test.md) |

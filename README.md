@@ -19,7 +19,11 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-20, Estimating Class 12)
+## Latest update (2026-12-20, Sunday test)
+
+- [Sunday cumulative test, 20 Dec](06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md): 60 MCQs on Estimating Classes 1–12, **57/60 (95%, Strong)**; first test with the Clue button (5 clues, all correct). Arches out-turn, decimal and cement/sand share fixed. Still open: lead 8 km vs 30 m, material/labour split, outgoings. [Weak points](04_Weak_Topic_Revision/Unit_10_Sunday_Test_2026-12-20_Weak_Points.md)
+
+### Earlier (2026-12-20, Estimating Class 12)
 
 - [Class 12: valuation part 2 (value terms)](01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md): cost vs price vs value, gross/net income, outgoings, rentable value (6–10% + 2%), market vs book value, **salvage vs scrap (10%)**, sinking fund, obsolescence, land not depreciated
 - New formulas F10.35–F10.40 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-12); 12 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md); 9 practice questions in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#class-12-valuation-terms)

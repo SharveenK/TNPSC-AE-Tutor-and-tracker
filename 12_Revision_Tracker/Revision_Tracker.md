@@ -32,4 +32,6 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 
 **2026-12-19 Saturday weekly test (45/50, 90%, taken 2026-12-20 01:26 IST):** counts as MCQ practice, not as Day 1 recall, so no step is ticked. Section results for later band setting: Classes 2–4 retest 67% (Moderate: arches out-turn and decimal slip repeated), Class 5 100%, Classes 6–7 88%, Class 8 100%, Class 9 86%, Class 10 100%, Class 11 100%. Class 4 stays Moderate with extra out-turn practice at its Day 7 step (2026-12-20).
 
+**2026-12-20 Sunday cumulative test (57/60, 95%, 5 clues, taken 11:51 PM IST):** MCQ practice, not Day 1 recall, so no step is ticked. Every class section Strong (C2 80%, C9 80%, C12 83%, others 100%). Class 4 out-turn 3/3 and Class 3 numericals 6/6, so Class 3 and Class 4 can move from Moderate to Strong once a Day 1 recall without notes confirms it. Extra practice kept for: lead 8 km vs 30 m (C2/C4), material/labour split (C9), outgoings (C11/C12). [Weak points](../04_Weak_Topic_Revision/Unit_10_Sunday_Test_2026-12-20_Weak_Points.md).
+
 **2026-12-20:** Class 12 learned (Day 0); new row C12 under 10.15. Day 1 recall due 2026-12-21. Day 1 recall for C9–C11 is due today; nothing ticked yet.
