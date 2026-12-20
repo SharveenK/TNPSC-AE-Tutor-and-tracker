@@ -111,3 +111,11 @@
 ## 2026-12-20 (test-writing rule)
 - Added my rule to the Saturday, Sunday and Recovery test indexes: no method hints in question stems (no "thumb rule", "class value", formula or method names). The 19 Dec test had such hints in several questions (e.g. Q2, Q3, Q10, Q19, Q36, Q43, Q44, Q47).
 - Rule extended: hints move behind a **Clue** button on the test page (shown only on tap); clue-used questions are marked in the copied answers and reported separately.
+
+## 2026-12-20 (Estimating Class 12)
+- Class 12 PDF read in full (27 pages; PDF private, not committed). New Tanglish notes `12_Estimating_Class_12.md` in Unit 10 (valuation part 2: value terms).
+- Formula book: F10.35–F10.40 (gross income, rent from capital cost, book value, salvage/scrap 10%, annual depreciation (C − S)/n, sinking fund amount); master index rows added.
+- Important values: 12 new Unit 10 rows (land not depreciated, cost/price/value, salvage vs scrap, sinking fund, obsolescence, rent 6–10% + 2%, net income 60–75%, repairs bases, outgoing exclusions, book vs market value).
+- PYQ collection: new section "Class 12" (#83–#91, AI model questions and class examples, labelled); JDO Q157 re-marked Taught, Q149 partly taught.
+- Flags: "capital value = land + construction" (teacher) vs "capital cost" (Class 11); repairs 1–1.5% vs 5–10% of gross rent, unclear "2% of G.R" note; slide 18 salvage definition conflicts with the VGO definition (VGO used); slides 13 and 19 missing from the PDF.
+- Unit page, syllabus tracker, progress tracker, revision tracker (new C12 row, Day 1 recall due 2026-12-21), class links, PDF index, daily log (2026-12-20) and home page updated.

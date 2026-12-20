@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-19_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-20_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -276,7 +276,7 @@ For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]*
 
 - **Example (AI practice):** plinth 200 m², walls 30 m², circulation 12% + 5% = 34 m² → carpet = 136 m² (68%).
 
-Source: [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
+Source: [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) · [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md)
 
 ## 10.11 Approximate methods part 2 and provisions (Classes 9 and 10)
 
@@ -375,4 +375,54 @@ Sources: [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/0
 
 Source: [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
 
-Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md)
+## 10.15 Valuation (Class 12)
+
+### F10.35 Gross income
+
+**Gross annual income = Monthly rent × 12 (+ other incomes: garage, shops, hoardings)** · also **G.I = N.I + Outgoings**
+
+- **Symbols:** G.I = gross income (₹/year), before any outgoings. Allow vacancy loss of 1–2 months if asked.
+- **Example (slide):** ₹8,000/month × 12 = **₹96,000/yr**. Board: 10 families × ₹10,000 = ₹1,00,000/month → **₹12,00,000/yr**.
+- **Typical split:** outgoings 25–40% of G.I → **net income ≈ 60–75% of G.I**.
+
+### F10.36 Rent from capital cost (rentable value)
+
+**Annual rent = (% return × capital cost) + outgoings** · **Monthly rent = annual rent ÷ 12**
+
+- **Return:** usually **6–10%** of cost of land + building; **+2% for owner's risk** (class, TNPSC marked).
+- **Example (board):** land 10 L + construction 40 L + misc 10 L = ₹60 L; 6% → ₹3,60,000/yr → **₹30,000/month** (no outgoings given).
+- **Mistake:** forgetting ÷ 12, or adding land twice.
+
+### F10.37 Book value
+
+**Book value = Original cost − Total depreciation up to date**
+
+- **Example (slide):** ₹10,00,000 − ₹3,00,000 = **₹7,00,000**. Board: ₹1,00,000 − (₹5,000 × 5 yrs) = **₹75,000**.
+- Accounting value (accountant); land rise not reflected; **land is not depreciated**.
+
+### F10.38 Salvage / scrap value (class average)
+
+**Salvage value ≈ Scrap value ≈ 10% of original cost**
+
+- Salvage = end of useful life **without dismantling**; scrap = **with dismantling** (materials).
+- **Example (board):** machine ₹1,00,000 → S.V = **₹10,000**.
+- If a numerical gives sale of recovered materials and dismantling cost: value = sale value − dismantling cost (slide: 3,50,000 − 40,000 = ₹3,10,000).
+
+### F10.39 Depreciation (total and annual, straight-line idea)
+
+**Total depreciation D = Original cost − Salvage value** · **Annual depreciation = (C − S) / n**
+
+- **Symbols:** C = original cost, S = salvage (scrap) value, n = useful life (years).
+- **Example (board):** (1,00,000 − 10,000) / 10 = **₹9,000/year**.
+- Full depreciation methods (straight line, sinking fund, constant %, quantity survey) come in a later class.
+
+### F10.40 Sinking fund (amount to accumulate)
+
+**Sinking fund = Original cost − Salvage value**
+
+- **Example (board):** 1,00,000 − 10,000 = ₹90,000; at end of life 90,000 + salvage 10,000 = ₹1,00,000 → new machine.
+- Annual instalment I = S·i / [(1+i)ⁿ − 1] is **not taught yet** (JDO 2025 Q149).
+
+Source: [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md)
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) · [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md)

@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-19_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-20_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -76,6 +76,18 @@ _Last Updated: 2026-12-19_ · [Important Values index](README.md) · [🏠 Home]
 | **Y.P. = 100 / i** (5% → 20); **C.V = N.I × Y.P.** | Class 11 PDF (teacher: SSC-JE, RRB, TNPSC JDO/AE 2019, 2022, 2024) | Standard (no sinking fund) | "100 over i" | Valuation numericals | "Y.P. at 5%?" → 20 |
 | Outgoings: taxes, **repairs 1–1.5% of total cost**, management & collection, sinking fund | Class 11 PDF (TNPSC/SSC-JE marked) | Textbook; a board note "≈2%" is unclear | "T-R-M-S" | Net income | "Annual repairs as outgoing?" → 1–1.5% |
 | Gross income: outgoings **not deducted**; net income = gross − outgoings | Class 11 PDF | Standard | – | Definitions | "Total receipts without deducting outgoings?" → gross income |
+| **Land is not depreciated** (only building / machinery) | Class 12 board | Standard valuation principle | "Land never gets old" | Depreciation numericals use building cost only | "Which property component is not depreciated?" → land |
+| Cost = actual spending (past); price = amount paid in a deal; value = estimated worth today | Class 12 PDF | Standard | "Cost past, Price deal, Value estimate" | Definition MCQ | "Amount actually paid in a transaction is?" → price |
+| **Salvage value** = value at end of utility period **without being dismantled**; **scrap value** = **with dismantling** (materials sold) | Class 12 PDF (VGO slides; teacher: TNPSC 2021, 2026 AE, JDO); JDO 2025 Q157 key agrees | Textbook definition. ⚠️ One typed slide (18) defines salvage as recovered materials after dismantling: ignore for TNPSC | "SCrap = Smashed Components; SAlvage = SAme piece standing" | Most repeated valuation definition | "Value at end of utility period without being dismantled?" → salvage value |
+| Salvage / scrap value ≈ **10% of original cost** (some books 5–10%) | Class 12 PDF (board options 5/10/20/50/70 → 10) | Class average, not a code value | "Ten percent leftover" | Depreciation numericals | "Average salvage value is taken as?" → 10% |
+| **Sinking fund** = gradual accumulation of regular periodic payments for replacement / reconstruction at end of useful life; amount = **original cost − salvage value** | Class 12 PDF (TNPSC marked) | Standard definition | "Sink money slowly, rebuild later" | Outgoing item + replacement | "Fund gradually accumulated by periodic deposits for replacement?" → sinking fund |
+| **Obsolescence** = out of date though physically sound (fashion, design, technology, bye-laws) = functional decay; **depreciation** = wear & tear = physical decay | Class 12 PDF | Standard | "Old fashion, not old body" | Theory MCQ | "Loss of value due to change in fashion?" → obsolescence |
+| Rent = **6–10% of capital cost** (land + building) as return; **+2% for owner's risk** | Class 12 PDF + board (TNPSC marked) | Textbook / class value | "6 to 10, plus 2 for risk" | Rent fixation numericals | "Annual rent is fixed as what % of capital cost?" → 6–10% |
+| Outgoings **25–40%** of gross income → net income **60–75%** of gross income | Class 12 PDF + board | Textbook range | "Keep 60–75" | Quick check in valuation numericals | "Net income is usually what % of gross income?" |
+| Annual repairs: **1–1.5%** (teacher, TNPSC; of building cost) vs **5–10% of gross rent** (slide); unclear board note "2% of G.R" | Class 11–12 PDFs | Textbook values on different bases | "Cost → 1–1.5; Rent → 5–10" | Read the base in the stem | "Annual repairs as outgoing?" → 1–1.5% |
+| Management / collection charges ≈ **5%**; vacancy allowance **1–2 months**' rent | Class 12 PDF | Textbook | – | Gross → net income | "Vacancy allowance is usually?" |
+| Outgoings **exclude income tax and mortgage interest** | Class 12 PDF | Standard | "Owner's personal, not property's" | Trap option | "Which is not an outgoing?" → income tax |
+| Book value = cost − depreciation (accountant; land rise not reflected); market value = willing buyer & seller, comparison of recent sales (valuer) | Class 12 PDF | Standard | "Book = accountant, Market = valuer" | Definition MCQ | "Value shown in account books after depreciation?" → book value |
 
 Class 2–4 values added 2026-12-13. JDO rows are from a coaching compilation of past papers (answer keys as printed, not checked against TNPSC's official keys).
 
@@ -86,6 +98,8 @@ Class 6–7 values added 2026-12-15 (classroom conventions flagged per row; arit
 Class 8 values added 2026-12-16 (plinth/carpet/circulation; textbook percentages flagged).
 
 Class 9–11 values added 2026-12-19 (approximate methods, after-sanction estimates, percentage provisions, FSI, valuation basics). Percentages are textbook values shown on the class slides, not IS code values; JDO key differences noted per row.
+
+Class 12 values added 2026-12-20 (valuation terms: salvage/scrap, sinking fund, obsolescence, book/market value, rent %, outgoings %). Class averages, not code values; source conflicts flagged per row.
 
 ## ⚠️ Source conflicts found in Estimation Unit Test 1 (2026-12-17)
 

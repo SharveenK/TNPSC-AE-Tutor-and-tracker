@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-19_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-20_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -166,6 +166,24 @@ Added 2026-12-19. Label: **[Class-slide PYQ – year/source not verified]** unle
 **Pattern (Classes 9–11):** percentage values (8/8/4, contingencies 3–5, revised 5/10) are one-line TNPSC questions. Numericals are "area × rate", reverse (find area or rate), or "convert carpet → plinth first". Valuation starts with definitions, Y.P. = 100/i and C.V = N.I × Y.P.
 
 
+## Class 12: valuation terms
+
+Added 2026-12-20. The Class 12 PDF has no printed PYQ list; the teacher marked topics "TNPSC" and wrote "TNPSC 2021, 2026 AE, JDO" beside salvage value (per teacher, unverified). The questions below are **[AI model questions – not PYQs]** built on the class content, for practice. Cover the Answer column and try first.
+
+| # | Question (short) | Answer | Label / check |
+|---|---|---|---|
+| 83 | Value of a property at the end of its utility period without being dismantled | Salvage value | AI model Q (matches JDO 2025 Q157 below, compilation) |
+| 84 | Average salvage value as % of original cost (5 / 10 / 20 / 50) | 10% | AI model Q; teacher circled options 5, 10, 20, 50, 70 on the board |
+| 85 | Gradual accumulation of regular periodic payment for replacement of a building | Sinking fund | AI model Q (TNPSC marked topic) |
+| 86 | Property sound but out of date due to change in fashion/design | Obsolescence | AI model Q |
+| 87 | Which is not an outgoing: property tax / repairs / income tax / insurance | Income tax | AI model Q |
+| 88 | Machine ₹1,00,000, life 10 yrs, salvage 10%: annual depreciation | ₹9,000 | Class board example ✔ (90,000 / 10) |
+| 89 | Capital cost ₹60 L, return 6%: monthly rent | ₹30,000 | Class board example ✔ (3.6 L / 12) |
+| 90 | G.I ₹1,20,000, outgoings ₹36,000: net income | ₹84,000 | Class slide example ✔ |
+| 91 | Book value: cost ₹10 L, depreciation so far ₹3 L | ₹7 L | Class slide example ✔ |
+
+**Pattern (Class 12):** one-line definitions (salvage vs scrap, sinking fund, obsolescence, market vs book value) and "which is not an outgoing" traps; short numericals: rent from capital cost, net income, book value, (C − S)/n.
+
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
@@ -219,7 +237,7 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | 146 | CMDA Form 'A' is used for | Sub division or layout of land | Not yet taught (planning rules) |
 | 147 | Approx. cost of sanitary arrangements in estimated building cost | 4 to 5% | Taught (Class 10 board: water supply arrangements 4–5%; water supply & sanitary **works** = 8%) |
 | 148 | Fair price of existing building/property | Valuation | Taught (Class 1) |
-| 149 | Old building bought for ₹22,000, life 15 years; sinking fund instalment at 4% compound interest | ₹1,100 | Not yet taught (valuation). My check: I = S·i / [(1+i)ⁿ − 1] = 22,000 × 0.04 / (1.04¹⁵ − 1) = 880 / 0.8009 ≈ ₹1,099 ✔ |
+| 149 | Old building bought for ₹22,000, life 15 years; sinking fund instalment at 4% compound interest | ₹1,100 | Partly taught: sinking fund definition in Class 12; instalment formula not taught yet. My check: I = S·i / [(1+i)ⁿ − 1] = 22,000 × 0.04 / (1.04¹⁵ − 1) = 880 / 0.8009 ≈ ₹1,099 ✔ |
 | 150 | Special repair estimate is prepared for | Renovation of a structure | Not yet taught |
 | 151 | 1 m² = ___ sq.ft | 10.76 | Taught (F10.1 shortcut: 10.764) |
 | 152 | Cost of 3.6 m³ brickwork at ₹320/m³ | ₹1,152 | Taught (qty × rate): 3.6 × 320 = 1,152 ✔ |
@@ -227,7 +245,7 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | 154 | Sand for 1 m³ CC 1:1.5:3 (20 mm aggregate) | 0.428 m³ | Taught (Class 7): RCC 20 mm, 1.57 × 1.5/5.5 = 0.428 ✔ |
 | 155 | Rent lawfully charged on a tenant | Standard rent | Not yet taught (valuation) |
 | 156 | Sand for 1 m³ CC 1:1.5:3 | 0.45 m³ | Taught (Class 7). ⚠️ Same mix as Q154 but a different key: 0.45 = factor 1.65. Teacher worked it with 1.54, but 1.54 × 1.5/5.5 = **0.42**; 0.45 is just the nearest option (0.50 / 0.45 / 0.75 / 1.00). Check the official key. |
-| 157 | Value at end of utility period without being dismantled | Salvage value | Not yet taught (valuation) |
+| 157 | Value at end of utility period without being dismantled | Salvage value | **Taught** (Class 12, re-marked 2026-12-20) ✔ matches the VGO definition |
 | 158 | Foundation concrete measured in | m³ | Taught (Class 4) |
 | 159 | Degree of accuracy for areas | 0.01 m² | Taught (Class 4) |
 | 160 | Area measured correct to the nearest | 0.01 sq.m | Taught (Class 4) |

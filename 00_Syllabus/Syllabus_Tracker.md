@@ -1,6 +1,6 @@
 # TNPSC AE Civil (Code 398, Degree Standard) – Syllabus Tracker
 
-_Last Updated: 2026-12-19_
+_Last Updated: 2026-12-20_
 
 Source: official TNPSC syllabus PDF "Civil Engineering (Degree Standard), Code 398" uploaded by me on 2026-12-11. Topics below are split from the official unit text; wording is kept close to the PDF.
 
@@ -294,6 +294,6 @@ Folder: [`01_Subjects/Unit_10_Project_Management_and_Estimation`](../01_Subjects
 | 10.12 | Technical specifications | 2026-12-12 (Class 1, intro) | Currently Learning | 2026-12-12 |
 | 10.13 | Tender documents | – | Not Started | – |
 | 10.14 | e-tender | – | Not Started | – |
-| 10.15 | Building valuation | 2026-12-12 (definition only); 2026-12-19 (Class 11: purpose, methods, capitalized value, year's purchase, outgoings) | Currently Learning | 2026-12-19 |
+| 10.15 | Building valuation | 2026-12-12 (definition only); 2026-12-19 (Class 11: purpose, methods, capitalized value, year's purchase, outgoings); 2026-12-20 (Class 12: value terms – market/book value, salvage/scrap, sinking fund, obsolescence, rentable value) | Currently Learning | 2026-12-20 |
 | 10.16 | Law relating to contracts | – | Not Started | – |
 | 10.17 | Arbitration | – | Not Started | – |
