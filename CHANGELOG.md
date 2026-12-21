@@ -128,3 +128,6 @@
 - Class test paper (50 MCQs) turned into a private tap-to-answer page; class question paper and discussion PDF stay private (not committed).
 - New: `06_Weekly_Tests/Class_Tests/2026-12-21_Estimation_Unit_Test_2.md`: short topic labels, class key, my answers, topic-wise accuracy, mistakes and teacher's notes. Key checked against the teacher's ink on all 50 pages: no printed answer was changed; in Q8 and Q25 the teacher ticked both the one-face and both-face plaster answers. Score **45/50 (90%, Strong)** by the printed key (46/50 if Q8 one face is accepted).
 - New weak-topic note `Unit_10_Estimation_Unit_Test_2_Weak_Points.md` (capitalized vs rental value, FAR → approximate cost, plaster one side with a door, abstract vs specification, plaster faces convention). Updated: class tests index, weak-topic index, progress tracker (score history, Unit 10 accuracy), daily log (21 Dec), home page.
+
+## 2026-12-22
+- Daily log 2026-12-21: class attended (revision of a finished Estimation topic, name pending, plus Unit Test 2), 1 hour done, no doubts, no PDF.
