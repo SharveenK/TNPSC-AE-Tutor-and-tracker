@@ -123,3 +123,8 @@
 ## 2026-12-20 (Sunday cumulative test)
 - New: `06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md`: 60 fresh MCQs on all completed topics (Estimating Classes 1–12), with options, key, my answers, working, clue text and labels (AI / classroom value / IS 1200; no verified PYQs). First test with the Clue button. Score **57/60 (95%, Strong)**; 5 clues used, all correct; numericals 35/36.
 - New weak-topic note `Unit_10_Sunday_Test_2026-12-20_Weak_Points.md` (lead 8 km vs 30 m repeated, material/labour split repeated, outgoings). Updated: Sunday index, weak-topic index, Saturday 19 Dec weak note (improvement row), progress tracker (score history, Unit 10 accuracy, repeated mistakes), revision tracker note (no step ticked), daily log (20 Dec), home page.
+
+## 2026-12-21 (Estimation Unit Test 2 – class test)
+- Class test paper (50 MCQs) turned into a private tap-to-answer page; class question paper and discussion PDF stay private (not committed).
+- New: `06_Weekly_Tests/Class_Tests/2026-12-21_Estimation_Unit_Test_2.md`: short topic labels, class key, my answers, topic-wise accuracy, mistakes and teacher's notes. Key checked against the teacher's ink on all 50 pages: no printed answer was changed; in Q8 and Q25 the teacher ticked both the one-face and both-face plaster answers. Score **45/50 (90%, Strong)** by the printed key (46/50 if Q8 one face is accepted).
+- New weak-topic note `Unit_10_Estimation_Unit_Test_2_Weak_Points.md` (capitalized vs rental value, FAR → approximate cost, plaster one side with a door, abstract vs specification, plaster faces convention). Updated: class tests index, weak-topic index, progress tracker (score history, Unit 10 accuracy), daily log (21 Dec), home page.

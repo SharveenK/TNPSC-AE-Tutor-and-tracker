@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-21_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 95% (Sunday 2026-12-20, Classes 1–12) · 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
+| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 90% (Unit Test 2, 2026-12-21) · 95% (Sunday 2026-12-20, Classes 1–12) · 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
 
 ## Class coverage
 
@@ -43,6 +43,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-18 | [Unit Test 1 re-test (attempt 2)](../06_Weekly_Tests/Class_Tests/2026-12-17_Estimation_Unit_Test_1.md#mistakes--attempt-2-4) (same 50, after feedback) | 46/50 | 92% | Teacher-corrected key (printed key gave 43/50, 86%). Values 100%, units 9/10, out-turn 4/5; wrong: Q9 (again), Q13, Q43 and Q49 (learnt the printed key from feedback); 33 min |
 | 2026-12-19 | [Saturday weekly](../06_Weekly_Tests/Saturday/2026-12-19_Weekly_Test.md) (50 MCQs, Unit 10 Classes 2–11) | 45/50 | 90% | Classes 5, 8, 10, 11 100%; Classes 6–7 88%; Class 9 86%; Classes 2–4 retest 67% (Moderate). Numericals 18/22 (82%). Repeated: arches out-turn, decimal slip. Taken 2026-12-20 01:26 IST, ~73 min page time |
 | 2026-12-20 | [Sunday cumulative](../06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md) (60 MCQs, Unit 10 Classes 1–12, Clue button) | 57/60 | 95% | 5 clues used, all correct (52/55 without clue). All sections Strong (C2 80%, C9 80%, C12 83%, rest 100%). Numericals 35/36. Wrong: lead 8 km vs 30 m (repeated), material/labour split (repeated), outgoings (income tax). Arches, decimal, cement/sand share fixed. ~162 min page time |
+| 2026-12-21 | [Class test: Estimation Unit Test 2](../06_Weekly_Tests/Class_Tests/2026-12-21_Estimation_Unit_Test_2.md) (50 MCQs, class questions) | 45/50 | 90% | Printed key (46/50 if Q8 one face is accepted; teacher ticked both). Valuation 17/18, estimates 11/12, areas 6/7, quantities 8/10, units 3/3; numericals 19/21. Wrong: CV vs rental value, FAR → approximate cost, plaster one side with door, abstract vs specification. ~117 min page time |
 
 ## Weekly reports
 
