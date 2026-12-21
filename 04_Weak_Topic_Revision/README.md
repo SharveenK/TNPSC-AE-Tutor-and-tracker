@@ -1,6 +1,6 @@
 # Weak Topic Revision Notes
 
-_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-21_ · [🏠 Home](../README.md)
 
 Created only from real test performance. Each note: concept re-explained from basics, why my answer was wrong, correct approach, formulas/values, similar practice questions, previous mistakes, improvement after revision. Old mistakes are never deleted.
 
@@ -11,3 +11,4 @@ Created only from real test performance. Each note: concept re-explained from ba
 | 10.11 | Estimation Unit Test 1 (class test): units of measurement **repeated** (NOT / all-the-above / works vs fittings), out-turn **repeated** (foundation 1.25, arches), bar sizes, approximation, reading speed | 2026-12-17 | Memory, misreading, conceptual | 82% (41/50, teacher-corrected key; printed key 78%); units 60%, out-turn 60%; re-test 92% | [Note](Unit_10_Estimation_Unit_Test_1_Weak_Points.md) |
 | 10.11 | Saturday test 19 Dec: out-turn in arches **repeated** (0.55), decimal slip **repeated** (1.728 vs 17.28), cement vs sand share, material/labour % split | 2026-12-19 | Memory (repeat), calculation (repeat), misreading, formula | 90% (45/50) | [Note](Unit_10_Saturday_Test_2026-12-19_Weak_Points.md) |
 | 10.11/10.15 | Sunday test 20 Dec: lead 8 km vs 30 m **repeated**, material/labour split **repeated**, outgoings (income tax not an outgoing; sinking fund is) | 2026-12-20 | Formula/value confusion (repeat), memory | 95% (57/60) | [Note](Unit_10_Sunday_Test_2026-12-20_Weak_Points.md) |
+| 10.11/10.15 | Estimation Unit Test 2 (class test): capitalized value vs rental value, FAR → approximate cost, plaster one side with door (half deduction), abstract vs specification, plaster faces convention | 2026-12-21 | Conceptual, rule mix-up, memory | 90% (45/50) | [Note](Unit_10_Estimation_Unit_Test_2_Weak_Points.md) |

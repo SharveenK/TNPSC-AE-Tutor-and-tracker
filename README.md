@@ -19,7 +19,11 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-20, Sunday test)
+## Latest update (2026-12-21, Unit Test 2)
+
+- [Class test: Estimation Unit Test 2](06_Weekly_Tests/Class_Tests/2026-12-21_Estimation_Unit_Test_2.md): 50 class MCQs on approximate estimates, areas, % provisions, valuation and quantities, **45/50 (90%, Strong)** by the class key (46/50 if one-face plaster in Q8 is accepted; the teacher ticked both). Valuation 17/18. Wrong: capitalized vs rental value, FAR → approximate cost, plaster one side with a door, abstract vs specification. [Weak points](04_Weak_Topic_Revision/Unit_10_Estimation_Unit_Test_2_Weak_Points.md)
+
+### Earlier (2026-12-20, Sunday test)
 
 - [Sunday cumulative test, 20 Dec](06_Weekly_Tests/Sunday/2026-12-20_Cumulative_Test.md): 60 MCQs on Estimating Classes 1–12, **57/60 (95%, Strong)**; first test with the Clue button (5 clues, all correct). Arches out-turn, decimal and cement/sand share fixed. Still open: lead 8 km vs 30 m, material/labour split, outgoings. [Weak points](04_Weak_Topic_Revision/Unit_10_Sunday_Test_2026-12-20_Weak_Points.md)
 
