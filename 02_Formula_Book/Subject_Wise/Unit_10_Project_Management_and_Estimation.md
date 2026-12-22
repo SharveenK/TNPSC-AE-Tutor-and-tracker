@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-20_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-22_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -406,7 +406,7 @@ Source: [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/1
 
 - Salvage = end of useful life **without dismantling**; scrap = **with dismantling** (materials).
 - **Example (board):** machine ₹1,00,000 → S.V = **₹10,000**.
-- If a numerical gives sale of recovered materials and dismantling cost: value = sale value − dismantling cost (slide: 3,50,000 − 40,000 = ₹3,10,000).
+- If a numerical gives sale of recovered materials and dismantling cost: value = sale value − dismantling cost (slide: 3,50,000 − 40,000 = ₹3,10,000). TNPSC (2026 JDO, per teacher) calls this **scrap value**; the slide (SSC-JE/RRB style) calls it salvage.
 
 ### F10.39 Depreciation (total and annual, straight-line idea)
 
@@ -414,15 +414,88 @@ Source: [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/1
 
 - **Symbols:** C = original cost, S = salvage (scrap) value, n = useful life (years).
 - **Example (board):** (1,00,000 − 10,000) / 10 = **₹9,000/year**.
-- Full depreciation methods (straight line, sinking fund, constant %, quantity survey) come in a later class.
+- Full depreciation methods: F10.42–F10.45 (Class 13).
 
 ### F10.40 Sinking fund (amount to accumulate)
 
 **Sinking fund = Original cost − Salvage value**
 
 - **Example (board):** 1,00,000 − 10,000 = ₹90,000; at end of life 90,000 + salvage 10,000 = ₹1,00,000 → new machine.
-- Annual instalment I = S·i / [(1+i)ⁿ − 1] is **not taught yet** (JDO 2025 Q149).
+- Annual instalment I = S·i / [(1+i)ⁿ − 1] → F10.41 (taught in Class 13; JDO 2025 Q149).
 
 Source: [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md)
 
-Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) · [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md)
+## 10.15 Valuation (Classes 13 and 14)
+
+### F10.41 Annual instalment (annuity / annual sinking fund) ⭐
+
+**I = S·i / [(1 + i)ⁿ − 1]** · **Sinking fund coefficient I_c = i / [(1 + i)ⁿ − 1]**
+
+- **Symbols:** I = yearly deposit (₹/yr); S = sinking fund = C − salvage (₹); i = compound interest rate (decimal); n = life (years).
+- **Condition:** equal deposits at the **end** of each year. Salvage not given → 10% of cost (class assumption).
+- **Derivation:** S = I[1 + (1+i) + … + (1+i)ⁿ⁻¹] = I[(1+i)ⁿ − 1]/i.
+- **Example (board):** C ₹50,000, n = 10, i = 8%: S = 45,000; I = 3,600/1.1589 = **₹3,106.33/yr**.
+- **Use:** yearly saving to replace a machine or building. **Shortcut:** I must be less than S/n.
+
+### F10.42 Straight line: value after t years ⭐
+
+**Annual depreciation D = (C − S)/n** · **Depreciation in t years = D·t** · **Depreciated (present) value = C − D·t**
+
+- **Symbols:** C = original cost, S = scrap/salvage value (₹), n = life, t = age (years).
+- **Condition:** equal loss every year; land excluded.
+- **Example (paper question):** ₹60,000, n = 50, scrap 10%, t = 30: D = 1,080; value = 60,000 − 32,400 = **₹27,600**.
+- **Mistake:** giving D·t (lost) when the stem asks depreciated value (left).
+
+### F10.43 Constant percentage (declining balance) ⭐
+
+**p = 1 − (S/C)^(1/n)** (× 100 for %) · **Book value after t years = C(1 − p)ᵗ**
+
+- **Symbols:** p = annual rate of depreciation on the **book value at the start of the year**. (The board writes D and calls it total depreciation; it is the yearly rate.)
+- **Condition:** S must be more than 0.
+- **Derivation:** C(1 − p)ⁿ = S.
+- **Example (class MCQ):** ₹1,00,000 at 10%, 2 years: 1,00,000 × 0.9² = **₹81,000**.
+- **Use:** vehicles, machinery that lose value fast at first.
+
+### F10.44 Sinking fund method of depreciation
+
+**Depreciation up to t years = I·[(1 + i)ᵗ − 1]/i** · **Book value = C − that amount**
+
+- **Symbols:** I from F10.41. Depreciation in a year = annual sinking fund + that year's interest on the fund.
+- **Example (my working):** C ₹50,000, S ₹5,000, n = 10, i = 8%, t = 5: fund = 3,106.33 × 5.8666 = 18,224 → book value **₹31,776**.
+- Only the instalment formula is on the class slide; this t-year form is the standard extension.
+
+### F10.45 Sum of years' digits
+
+**Rate for a year = remaining life at start of that year / (1 + 2 + … + n)** · **Sum = n(n + 1)/2** · Depreciation = rate × (C − S)
+
+- **Example (my working):** n = 10 → sum = 55; first year of (C − S) = 45,000: 10/55 × 45,000 = **₹8,182**; last year 1/55 → ₹818.
+- Higher loss in early years.
+
+### F10.46 Present value of a perpetual annuity
+
+**P = A × 100/i** (A = yearly payment, i in %)
+
+- **Example (class MCQ):** ₹10,000/yr at 5% → 10,000 × 20 = **₹2,00,000**. Same as C.V = N.I × Y.P.
+
+### F10.47 Land and building (cost) method
+
+**Property value = Land value (market rate) + Building cost at present rates − Depreciation of building**
+
+- **Example (AI practice):** land ₹20 L; building at present rates ₹30 L, depreciation ₹10 L → **₹40 L**. Never depreciate the land.
+
+### F10.48 Mortgage loan
+
+**Loan = 50–70% of valuation** · **= ½ to ⅔ of capitalized value** (textbook/class values)
+
+- **Example (AI practice):** C.V ₹12 L → loan ₹6 L to ₹8 L.
+
+### F10.49 Gross rent when outgoings are a % of gross rent
+
+**Gross rent = Net income / (1 − outgoing fraction)** · **Monthly rent = Gross rent ÷ 12**
+
+- **Example (slide):** ₹25 L at 6% net = 1,50,000; outgoings 20% of gross → 1,50,000/0.80 = 1,87,500 → **₹15,625/month**.
+- **Mistake:** multiplying by 1.20.
+
+Source: [Class 13](../../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) · [Class 14](../../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md)
+
+Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) · [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md) · [Class 13](../../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) · [Class 14](../../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md)

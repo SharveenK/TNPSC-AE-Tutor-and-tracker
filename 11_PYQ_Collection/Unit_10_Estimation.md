@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-20_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-22_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -184,6 +184,44 @@ Added 2026-12-20. The Class 12 PDF has no printed PYQ list; the teacher marked t
 
 **Pattern (Class 12):** one-line definitions (salvage vs scrap, sinking fund, obsolescence, market vs book value) and "which is not an outgoing" traps; short numericals: rent from capital cost, net income, book value, (C − S)/n.
 
+## Classes 13 and 14: valuation methods, depreciation, question paper discussion
+
+Added 2026-12-22. Label: **[Class-slide PYQ – year/source not verified]** unless noted. Q numbers are the printed paper numbers. Class 14 discussed 36 paper questions; 13 of them are already in the JDO tables below (JDO 2023: Q22, 121, 122, 128; JDO 2024: Q170, 171, 173, 179; JDO 2025: Q147, 148, 150, 155, 157), so only the other 23 are listed here, plus 4 board questions.
+
+| # | Question (short) | Answer (class key) | Label / my check |
+|---|---|---|---|
+| 92 | Machine ₹50,000, life 10 yrs, salvage ₹10,000: depreciated cost after 5 yrs, straight line | ₹30,000 | Class 13 board; teacher wrote "Aug-10-2019, May-20-2018" (per teacher, unverified). 50,000 − 20,000 ✔ |
+| 93 | Machine ₹10,000, life 10 yrs, salvage ₹1,000: depreciated value after 5 yrs, straight line | ₹5,500 | Class 14 board Q1 ✔ |
+| 94 | Annual depreciation: ₹10,000, scrap ₹1,000, life 30 yrs | ₹300 | Class 14 board Q2 ✔ |
+| 95 | Pump ₹3,000, annual depreciation ₹200, life 10 yrs: value after 5 yrs | ₹2,000 | Class 14 board Q3, not solved on the board; my working 3,000 − 1,000 |
+| 96 | Ratio of total built-up area to plot area | Floor space index | Teacher wrote "2026 Nov 22, JDO 443" (unverified) ✔ Class 10 |
+| 97 | Value of dismantled material less the cost of dismantling | Scrap value | Teacher: 2026 JDO (unverified). ⚠️ Class 14 slide Problem 9 calls it salvage; use scrap for TNPSC |
+| 98 | Distress value: property fetches ___ value than market value | Lower | Q90 ✔ |
+| 99 | Approximate cost of water supply arrangements | 4 to 5% of estimated building cost | Q88; matches Class 10 board ✔ |
+| 100 | Value of property (without being dismantled) at end of useful life | Salvage value | Teacher: 2026 (unverified) ✔ |
+| 101 | Rent Act is not applicable to | Government premises | Q11; key as shown, not checked against the Act |
+| 102 | Which is not a valuation method: development / straight line / land and building / rental | Straight line method | Q12 ✔ (depreciation method) |
+| 103 | Annual repairs is ___ of total cost of construction | 1% to 1.5% | Teacher: 2026 (unverified) ✔ Class 11 |
+| 104 | Revised estimate is prepared when there is | Changes in quantity of materials and rate | Q4; key as shown |
+| 105 | Cost on account of material for a building | 65% to 70% of whole building cost | Q11; thumb value |
+| 106 | Floor area ratio means | Floor area of building / land area | Teacher: 2026 (unverified) ✔ |
+| 107 | At the end of the utility period, book value will be | Scrap value | Q90 ✔ Class 13 definition |
+| 108 | Date-wise number and trade categories of workers for manpower planning | Direct labour forecast | Q88; key as shown (project management topic, not yet taught) |
+| 109 | Method used for valuation of land and building combined | Development method | Q83. ⚠️ Standard notes treat "land and building method" separately; it was not an option. Check the official key |
+| 110 | Value recorded in the municipality register to fix municipal tax | Assessed value | Q81 ✔ |
+| 111 | Annual depreciation D, with cost c, scrap s, life n | (c − s)/n | Q196 ✔ |
+| 112 | Residential building: liveable area as % of plinth area (target 65%) | 50% to 65% | Q194 ✔ Class 8 |
+| 113 | Provision for work-charged establishment in detailed estimate | 1.5%–2% of estimated cost | Q193 ✔ Class 10 |
+| 114 | Method of valuation for underdeveloped properties | Development method | Q192 ✔ Class 11 |
+| 115 | Revised estimate is prepared when original estimate exceeds | 10% | Q96. ⚠️ #74 above has 5%; both depend on the wording |
+| 116 | Mortgage value of a property for mortgage purposes | 1/2 to 2/3 of capitalized value | Q93 ✔ Class 14 |
+| 117 | Building built 30 yrs ago at ₹60,000, life 50 yrs, scrap 10%: present value, straight line | ₹27,600 | Q91: 60,000 − 30 × 1,080 ✔ |
+| 118 | Value of the property at the end of the useful life period | Salvage value | Q91 (scrap and junk also in options; "dismantled" not mentioned) |
+
+**Class practice set (not PYQs):** 30 valuation MCQs in Class 14 (29 in the PDF, Q23 missing); topics and numbers in [Class 14 §8](../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md).
+
+**Pattern (Classes 13–14):** scrap vs salvage appears again and again with small wording changes. Straight-line numericals ask either annual depreciation, value lost or value left. Definitions (mortgage, distress, assessed, standard rent) are one-liners.
+
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
@@ -194,7 +232,7 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 
 | Paper Q | Question (short) | Key | Check / note |
 |---|---|---|---|
-| 22 | Floor area includes the area of the balcony up to | 50% | Not yet taught. Class 8 covered plinth area (balcony excluded) but not this 50% floor-area rule |
+| 22 | Floor area includes the area of the balcony up to | 50% | Discussed in Class 14 (key 50%). Class 8 covered plinth area (balcony excluded) but not this 50% floor-area rule |
 | 23 | Detailed estimate: areas worked out to nearest | 0.01 m² | Taught (Class 4) |
 | 24 | Bricks for 1 m³ brickwork in CM 1:5 | 500 Nos | Taught (Class 5: 500 modular bricks per m³) |
 | 25 | Cement for mortar 1:2, thumb rule, 1 m³ | 0.5 m³ | Taught (Class 7 thumb rule: 1/2) |
@@ -237,13 +275,13 @@ Taught = covered in Classes 1–7 (Q24 and Q125 re-marked Taught on 2026-12-14; 
 | 146 | CMDA Form 'A' is used for | Sub division or layout of land | Not yet taught (planning rules) |
 | 147 | Approx. cost of sanitary arrangements in estimated building cost | 4 to 5% | Taught (Class 10 board: water supply arrangements 4–5%; water supply & sanitary **works** = 8%) |
 | 148 | Fair price of existing building/property | Valuation | Taught (Class 1) |
-| 149 | Old building bought for ₹22,000, life 15 years; sinking fund instalment at 4% compound interest | ₹1,100 | Partly taught: sinking fund definition in Class 12; instalment formula not taught yet. My check: I = S·i / [(1+i)ⁿ − 1] = 22,000 × 0.04 / (1.04¹⁵ − 1) = 880 / 0.8009 ≈ ₹1,099 ✔ |
-| 150 | Special repair estimate is prepared for | Renovation of a structure | Not yet taught |
+| 149 | Old building bought for ₹22,000, life 15 years; sinking fund instalment at 4% compound interest | ₹1,100 | **Taught** (Class 13, re-marked 2026-12-22). My check: I = S·i / [(1+i)ⁿ − 1] = 22,000 × 0.04 / (1.04¹⁵ − 1) = 880 / 0.8009 ≈ ₹1,099 ✔ (the key takes the full ₹22,000, no salvage deducted) |
+| 150 | Special repair estimate is prepared for | Renovation of a structure | **Taught** (Class 14 discussion, re-marked 2026-12-22) |
 | 151 | 1 m² = ___ sq.ft | 10.76 | Taught (F10.1 shortcut: 10.764) |
 | 152 | Cost of 3.6 m³ brickwork at ₹320/m³ | ₹1,152 | Taught (qty × rate): 3.6 × 320 = 1,152 ✔ |
 | 153 | Volume of earthwork for road embankment, area 50 m², length 100 m | 5000 m³ | Taught (area × length): 50 × 100 = 5,000 ✔ |
 | 154 | Sand for 1 m³ CC 1:1.5:3 (20 mm aggregate) | 0.428 m³ | Taught (Class 7): RCC 20 mm, 1.57 × 1.5/5.5 = 0.428 ✔ |
-| 155 | Rent lawfully charged on a tenant | Standard rent | Not yet taught (valuation) |
+| 155 | Rent lawfully charged on a tenant | Standard rent | **Taught** (Class 14 discussion, re-marked 2026-12-22) |
 | 156 | Sand for 1 m³ CC 1:1.5:3 | 0.45 m³ | Taught (Class 7). ⚠️ Same mix as Q154 but a different key: 0.45 = factor 1.65. Teacher worked it with 1.54, but 1.54 × 1.5/5.5 = **0.42**; 0.45 is just the nearest option (0.50 / 0.45 / 0.75 / 1.00). Check the official key. |
 | 157 | Value at end of utility period without being dismantled | Salvage value | **Taught** (Class 12, re-marked 2026-12-20) ✔ matches the VGO definition |
 | 158 | Foundation concrete measured in | m³ | Taught (Class 4) |
