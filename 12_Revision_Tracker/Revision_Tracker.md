@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-22_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -19,6 +19,8 @@ Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 
 | 10.11 (C10) | Service unit, typical bay, cost index; revised / supplementary / S&R / sub / annual repair estimates; provisions 8/8/4, contingencies 3–5, WCE, T&P, centage; FSI – [Class 10](../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) | 2026-12-19 | Due 2026-12-20 | 2026-12-22 | 2026-12-26 | 2027-01-18 | – (not tested yet) | 2026-12-20 (recall) + % values drill |
 | 10.15 (C11) | Valuation part 1: purpose, rental / development / profit methods, C.V = N.I × Y.P., Y.P. = 100/i, capital cost, outgoings – [Class 11](../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) | 2026-12-19 | Due 2026-12-20 | 2026-12-22 | 2026-12-26 | 2027-01-18 | – (not tested yet) | 2026-12-20 (recall) |
 | 10.15 (C12) | Valuation part 2: cost/price/value, gross/net income (60–75%), outgoings, rent 6–10% (+2%), market & book value, salvage vs scrap (10%), sinking fund, obsolescence – [Class 12](../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md) | 2026-12-20 | Due 2026-12-21 | 2026-12-23 | 2026-12-27 | 2027-01-19 | – (not tested yet) | 2026-12-21 (recall) |
+| 10.15 (C13) | Valuation part 3: annuity types, I = S·i/[(1+i)ⁿ − 1], five valuation methods, depreciation methods (straight line, constant %, sinking fund, sum of digits) – [Class 13](../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) | 2026-12-22 | Due 2026-12-23 | 2026-12-25 | 2026-12-29 | 2027-01-21 | – (not tested yet) | 2026-12-23 (recall) |
+| 10.15 (C14) | Valuation part 4: straight-line numericals, scrap vs salvage, mortgage, lease, easement, paper-question facts – [Class 14](../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md) | 2026-12-22 | Due 2026-12-23 | 2026-12-25 | 2026-12-29 | 2027-01-21 | – (not tested yet) | 2026-12-23 (recall) |
 
 Classes 2–4 (2026-12-13), Class 5 (2026-12-14) Classes 6–7 (2026-12-15) and Class 8 (2026-12-16) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.
 
@@ -35,3 +37,5 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 **2026-12-20 Sunday cumulative test (57/60, 95%, 5 clues, taken 11:51 PM IST):** MCQ practice, not Day 1 recall, so no step is ticked. Every class section Strong (C2 80%, C9 80%, C12 83%, others 100%). Class 4 out-turn 3/3 and Class 3 numericals 6/6, so Class 3 and Class 4 can move from Moderate to Strong once a Day 1 recall without notes confirms it. Extra practice kept for: lead 8 km vs 30 m (C2/C4), material/labour split (C9), outgoings (C11/C12). [Weak points](../04_Weak_Topic_Revision/Unit_10_Sunday_Test_2026-12-20_Weak_Points.md).
 
 **2026-12-20:** Class 12 learned (Day 0); new row C12 under 10.15. Day 1 recall due 2026-12-21. Day 1 recall for C9–C11 is due today; nothing ticked yet.
+
+**2026-12-22:** Classes 13–14 learned (Day 0); new rows C13, C14 under 10.15. Day 1 recall for both due 2026-12-23. Also due 2026-12-22: C9–C11 Day 3 practice, C6–C7 Day 7; C12 Day 1 recall was due 2026-12-21. Nothing ticked: 1 hour of study was reported, but no recall was checked.

@@ -131,3 +131,11 @@
 
 ## 2026-12-22
 - Daily log 2026-12-21: class attended (revision of a finished Estimation topic, name pending, plus Unit Test 2), 1 hour done, no doubts, no PDF.
+
+## 2026-12-22 (Estimating Classes 13 and 14)
+- Class 13 (30 pages) and Class 14 (80 pages) PDFs read in full (private, not committed). New Tanglish notes `13_Estimating_Class_13.md` and `14_Estimating_Class_14.md` in Unit 10.
+- Formula book: F10.41–F10.49 (annual instalment, straight line after t years, constant %, sinking fund method, sum of digits, perpetual annuity, cost method, mortgage loan, gross rent from net); F10.38–F10.40 cross-references updated.
+- Important values: 12 new rows. The unclear "2%" repairs note of Classes 11–12 is cleared: 1–1.5%, not more than 2% (old text kept, clarification added).
+- PYQ collection: #92–#118 (23 paper questions + 4 board questions, unverified); JDO 2025 Q149, Q150, Q155 re-marked Taught.
+- Flags: "sale of materials − dismantling cost" is salvage on slide Problem 9 but scrap in the 2026 JDO question (scrap used for TNPSC); board calls the constant % rate "total depreciation"; development method key for land + building combined; revised estimate 5% vs 10%.
+- Class links, PDF index, daily log (22 Dec), syllabus, progress and revision trackers (C13, C14 rows), unit page and home page updated.

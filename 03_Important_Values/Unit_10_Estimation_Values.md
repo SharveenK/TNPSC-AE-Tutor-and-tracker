@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-20_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-22_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -74,7 +74,7 @@ _Last Updated: 2026-12-20_ · [Important Values index](README.md) · [🏠 Home]
 | Purposes of valuation: buy/sell, taxation, rent fixation, loan security, insurance/betterment | Class 11 PDF | Textbook | "B-T-R-S-I" | Theory | "Which is not a purpose of valuation?" |
 | Rental method only when **rent is known**; development method for **land divided into plots** / renovation; profit method for **hotels, cinemas, theatres** | Class 11 PDF (teacher: development method AE 2022, AE 2019) | Textbook; PYQ years per teacher, not verified | "Rent-Plot-Profit" | Method choice | "Valuation of a cinema hall is done by?" → profit method |
 | **Y.P. = 100 / i** (5% → 20); **C.V = N.I × Y.P.** | Class 11 PDF (teacher: SSC-JE, RRB, TNPSC JDO/AE 2019, 2022, 2024) | Standard (no sinking fund) | "100 over i" | Valuation numericals | "Y.P. at 5%?" → 20 |
-| Outgoings: taxes, **repairs 1–1.5% of total cost**, management & collection, sinking fund | Class 11 PDF (TNPSC/SSC-JE marked) | Textbook; a board note "≈2%" is unclear | "T-R-M-S" | Net income | "Annual repairs as outgoing?" → 1–1.5% |
+| Outgoings: taxes, **repairs 1–1.5% of total cost**, management & collection, sinking fund | Class 11 PDF (TNPSC/SSC-JE marked) | Textbook; the board's 2% note = "not more than 2%" (cleared in Class 14) | "T-R-M-S" | Net income | "Annual repairs as outgoing?" → 1–1.5% |
 | Gross income: outgoings **not deducted**; net income = gross − outgoings | Class 11 PDF | Standard | – | Definitions | "Total receipts without deducting outgoings?" → gross income |
 | **Land is not depreciated** (only building / machinery) | Class 12 board | Standard valuation principle | "Land never gets old" | Depreciation numericals use building cost only | "Which property component is not depreciated?" → land |
 | Cost = actual spending (past); price = amount paid in a deal; value = estimated worth today | Class 12 PDF | Standard | "Cost past, Price deal, Value estimate" | Definition MCQ | "Amount actually paid in a transaction is?" → price |
@@ -84,10 +84,22 @@ _Last Updated: 2026-12-20_ · [Important Values index](README.md) · [🏠 Home]
 | **Obsolescence** = out of date though physically sound (fashion, design, technology, bye-laws) = functional decay; **depreciation** = wear & tear = physical decay | Class 12 PDF | Standard | "Old fashion, not old body" | Theory MCQ | "Loss of value due to change in fashion?" → obsolescence |
 | Rent = **6–10% of capital cost** (land + building) as return; **+2% for owner's risk** | Class 12 PDF + board (TNPSC marked) | Textbook / class value | "6 to 10, plus 2 for risk" | Rent fixation numericals | "Annual rent is fixed as what % of capital cost?" → 6–10% |
 | Outgoings **25–40%** of gross income → net income **60–75%** of gross income | Class 12 PDF + board | Textbook range | "Keep 60–75" | Quick check in valuation numericals | "Net income is usually what % of gross income?" |
-| Annual repairs: **1–1.5%** (teacher, TNPSC; of building cost) vs **5–10% of gross rent** (slide); unclear board note "2% of G.R" | Class 11–12 PDFs | Textbook values on different bases | "Cost → 1–1.5; Rent → 5–10" | Read the base in the stem | "Annual repairs as outgoing?" → 1–1.5% |
+| Annual repairs: **1–1.5%** (teacher, TNPSC; of building cost) vs **5–10% of gross rent** (slide); board 2% note = upper limit (Class 14) | Class 11–12 PDFs | Textbook values on different bases | "Cost → 1–1.5; Rent → 5–10" | Read the base in the stem | "Annual repairs as outgoing?" → 1–1.5% |
 | Management / collection charges ≈ **5%**; vacancy allowance **1–2 months**' rent | Class 12 PDF | Textbook | – | Gross → net income | "Vacancy allowance is usually?" |
 | Outgoings **exclude income tax and mortgage interest** | Class 12 PDF | Standard | "Owner's personal, not property's" | Trap option | "Which is not an outgoing?" → income tax |
 | Book value = cost − depreciation (accountant; land rise not reflected); market value = willing buyer & seller, comparison of recent sales (valuer) | Class 12 PDF | Standard | "Book = accountant, Market = valuer" | Definition MCQ | "Value shown in account books after depreciation?" → book value |
+| Annual repairs **1–1.5% of construction cost, not more than 2%** | Class 14 PDF + 2026 paper question (per teacher) | Textbook value; clears the earlier unclear 2% notes | "One to one-half, two is the roof" | Outgoings | "Annual repairs is __ of total cost of construction?" → 1% to 1.5% |
+| **Dismantled material − cost of dismantling = scrap value** (TNPSC); some SSC/RRB-style slides call it salvage | Class 14 PDF (2026 JDO, per teacher) | Key as shown, not checked with the official key | "Dismantled → scrap" | Repeated definition | "Value of dismantled material less cost of dismantling?" → scrap value |
+| Book value at end of utility period = **scrap value** | Class 13–14 PDFs | Standard | "Book ends in scrap" | Definition MCQ | "At the end of utility period, book value will be?" → scrap value |
+| Annuity: **certain** = definite years (end of period); **due** = beginning; **deferred** = starts later; **perpetual** = indefinite | Class 13 PDF (TNPSC, SSC, RRB marked) | Standard | "Due = Day one" | Definition MCQ | "Annuity paid at the beginning of each period?" → annuity due |
+| Interest rate for capitalising: residential **4–6%**, commercial **6–8%**, industrial **8–10%** | Class 13 PDF | Class / textbook range, not a code value | "4-6-8-10 ladder: home, shop, factory" | Y.P. selection | "Which has the lowest rate?" → residential |
+| Mortgage loan **50–70% of valuation** or **½ to ⅔ of capitalized value** | Class 14 PDF; paper Q93 key | Textbook value | "Half to two-thirds" | Bank loan | "Mortgage value is taken as?" → ½ to ⅔ of capitalized value |
+| Mortgag**or** / less**or** = owner; mortgag**ee** / less**ee** = other party | Class 14 PDF | Standard | "OR = owneR" | Definition MCQ | "Person who advances the loan?" → mortgagee |
+| Lease: building **99 or 999 yrs**; occupational **35–40 yrs**; life = owner's life | Class 14 PDF | Class values, not checked in another source | "99 to build, 40 to occupy" | Definition MCQ | "Period of building lease?" → 99 or 999 years |
+| Easement: **dominant** owner enjoys, **servient** owner's property is used | Class 14 PDF | Standard | "SERVient SERVes" | Definition MCQ | "Owner over whose property easement is enjoyed?" → servient owner |
+| **Distress value** is **lower** than market value; **assessed value** = in municipal register for tax; **standard rent** = lawfully chargeable rent | Class 14 paper questions | Keys as shown | "Distress = discount" | One-line MCQs | "Distress value vs market value?" → lower |
+| Straight line = **equal** yearly loss; constant % = fixed % of **reducing book value** | Class 13–14 PDFs | Standard | "Line is straight, percentage melts" | Depreciation theory | "Constant % is applied on?" → book value at start of the year |
+| Material cost **65–70%** of building cost; labour ≈ 25%; contractor's profit 10% | Class 14 paper question + board | Thumb values (do not add to 100) | "Two-thirds material" | Estimates | "Cost on account of material?" → 65% to 70% |
 
 Class 2–4 values added 2026-12-13. JDO rows are from a coaching compilation of past papers (answer keys as printed, not checked against TNPSC's official keys).
 
@@ -100,6 +112,8 @@ Class 8 values added 2026-12-16 (plinth/carpet/circulation; textbook percentages
 Class 9–11 values added 2026-12-19 (approximate methods, after-sanction estimates, percentage provisions, FSI, valuation basics). Percentages are textbook values shown on the class slides, not IS code values; JDO key differences noted per row.
 
 Class 12 values added 2026-12-20 (valuation terms: salvage/scrap, sinking fund, obsolescence, book/market value, rent %, outgoings %). Class averages, not code values; source conflicts flagged per row.
+
+Class 13–14 values added 2026-12-22 (annuity, depreciation, mortgage, lease, easement, paper-question facts). None are IS code values.
 
 ## ⚠️ Source conflicts found in Estimation Unit Test 1 (2026-12-17)
 

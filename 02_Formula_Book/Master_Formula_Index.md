@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-20_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-22_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -46,3 +46,12 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.15 Valuation | F10.38 Salvage / scrap value ≈ 10% of original cost | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
 | 10 | 10.15 Valuation | F10.39 Annual depreciation = (C − S) / n | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
 | 10 | 10.15 Valuation | F10.40 Sinking fund = original cost − salvage value | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-20 |
+| 10 | 10.15 Valuation | F10.41 Annual instalment I = S·i / [(1+i)ⁿ − 1]; coefficient i / [(1+i)ⁿ − 1] | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.42 Straight line: present value = C − t(C − S)/n | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.43 Constant %: p = 1 − (S/C)^(1/n); value = C(1 − p)ᵗ | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.44 Sinking fund method: depreciation to t = I[(1+i)ᵗ − 1]/i | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.45 Sum of years' digits: remaining life / [n(n+1)/2] | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.46 Perpetual annuity: P = A × 100/i | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.47 Property value = land + depreciated building | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.48 Mortgage loan = 50–70% of valuation (½ to ⅔ of C.V) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.15 Valuation | F10.49 Gross rent = net income / (1 − outgoing fraction) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |

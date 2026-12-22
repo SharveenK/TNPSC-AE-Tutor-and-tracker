@@ -1,6 +1,6 @@
 # Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-20_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-22_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
 
 Tanglish teaching notes, one file per class, in class order:
 
@@ -18,6 +18,8 @@ Tanglish teaching notes, one file per class, in class order:
 | 10 | 2026-12-19 | Service unit, typical bay, cost index methods; detailed, revised (5% / 10%), supplementary, S&R (95%), sub-estimate, annual repair estimates; provisions (8/8/4%, contingencies 3–5%, WCE 1.5–2%, T&P 1–1.5%, centage 10–15%); FSI; 20 practice MCQs | [Class 10](10_Estimating_Class_10.md) |
 | 11 | 2026-12-19 | Valuation part 1: definition, purpose, rental / development / profit methods, capitalized value = N.I × Y.P., Y.P. = 100/i, capital cost, gross/net income, outgoings | [Class 11](11_Estimating_Class_11.md) |
 | 12 | 2026-12-20 | Valuation part 2 (terms): cost/price/value, capital & capitalized value, gross income, outgoings, net income (60–75%), rentable value (6–10% + 2%), market value, book value, salvage vs scrap (10%), sinking fund, obsolescence; land not depreciated | [Class 12](12_Estimating_Class_12.md) |
+| 13 | 2026-12-22 | Valuation part 3: sinking fund, annuity and 4 types, annual instalment I = S·i/[(1+i)ⁿ − 1], five methods of valuation, cost method steps, interest rates, depreciation causes and methods (straight line, constant %, sinking fund, quantity survey, sum of digits), solved problems | [Class 13](13_Estimating_Class_13.md) |
+| 14 | 2026-12-22 | Valuation part 4: straight-line numericals, scrap vs salvage settled, rateable value, mortgage (50–70%), lease types, easement; question discussion (30-MCQ set + 36 paper questions) | [Class 14](14_Estimating_Class_14.md) |
 
 Practice: [PYQ collection](../../11_PYQ_Collection/Unit_10_Estimation.md) (class-slide PYQs + JDO 2023–2025 questions).
 
@@ -49,6 +51,6 @@ Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md
 | 10.12 | Technical specifications | [Class 1](01_Estimating_Class_01.md) | – | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.13 | Tender documents | – | – | – | Not Started |
 | 10.14 | e-tender | – | – | – | Not Started |
-| 10.15 | Building valuation | [Class 1 (definition)](01_Estimating_Class_01.md#5-valuation) · [Class 11](11_Estimating_Class_11.md) · [Class 12](12_Estimating_Class_12.md) | [F10.31–F10.40](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-11) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
+| 10.15 | Building valuation | [Class 1 (definition)](01_Estimating_Class_01.md#5-valuation) · [Class 11](11_Estimating_Class_11.md) · [Class 12](12_Estimating_Class_12.md) · [Class 13](13_Estimating_Class_13.md) · [Class 14](14_Estimating_Class_14.md) | [F10.31–F10.49](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-11) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.16 | Law relating to contracts | – | – | – | Not Started |
 | 10.17 | Arbitration | – | – | – | Not Started |

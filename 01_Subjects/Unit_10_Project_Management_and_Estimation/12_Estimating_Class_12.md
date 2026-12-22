@@ -1,12 +1,12 @@
 # Estimating, Costing & Valuation – Class 12 (Valuation – Part 2: Value Terms)
 
-_Last Updated: 2026-12-20_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-22_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-20 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/_QVfx3AI09k?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 12" (27 pages, read in full on 2026-12-20; the PDF itself is private and not committed)
 **Syllabus topics:** 10.15 Building valuation (value vs cost vs price; capital value, capitalized value, gross income, outgoings, net income, rentable value, year's purchase, market value, book value, salvage value, scrap value, sinking fund, obsolescence)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 11 – valuation part 1](11_Estimating_Class_11.md)
+**Previous:** [Class 11 – valuation part 1](11_Estimating_Class_11.md) · **Next:** [Class 13](13_Estimating_Class_13.md)
 **Related:** [Formulas F10.35–F10.40](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-12) · [Important values](../../03_Important_Values/Unit_10_Estimation_Values.md) · [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#class-12-valuation-terms)
 
 ---
@@ -99,7 +99,7 @@ Expenses the owner must meet to **keep the property fit and earning**:
 **Annual repairs – which %?**
 - Slide (typed): about **5 to 10% of gross rent**.
 - Teacher (red, marked ✱TNPSC): **Annual repair → 1% – 1.5%** (same as Class 11: 1–1.5% of total cost of building).
-- There is also a blue note "2% of G.R" with an arrow from the 1–1.5% box; the scan does not make clear whether it is an alternative or crossed out.
+- There is also a blue note "2% of G.R" with an arrow from the 1–1.5% box; the scan does not make clear whether it is an alternative or crossed out. ✏️ **Cleared 2026-12-22:** in [Class 14](14_Estimating_Class_14.md#3-rentable-value--rateable-value) the teacher writes 1–1.5% with "≯ 2%" = **not more than 2%**.
 - **For TNPSC:** choose **1–1.5% (of building cost)** when the option is a small %; if options are "% of gross rent", 5–10% is the slide value. The **base** (cost vs rent) decides the number, so read the stem.
 
 ## 7. Net income (slide 10)
@@ -185,6 +185,8 @@ Board options circled: (5, 10, 20, 50, 70) → answer **10%**.
 Scrap slide example ✔: building ₹10,00,000, scrap at 10% = ₹1,00,000 → depreciable amount ₹9,00,000. "Scrap value is used in all depreciation formulae."
 
 > ⚠️ **Source conflict (slide 18, typed):** it defines salvage value as the value of materials **recovered when a structure is dismantled**, at any stage = sale value of recovered materials − cost of dismantling (₹3,50,000 − ₹40,000 = ₹3,10,000 ✔, e.g. for road widening). That is the opposite of the VGO definition above. The teacher's handwritten pages, the VGO slides and the JDO 2025 Q157 key (compilation) all use **salvage = without being dismantled**, so **use the VGO definition in TNPSC**. Keep "sale of materials − dismantling cost" only as the formula if a numerical gives those two numbers.
+>
+> ✏️ **2026-12-22:** a 2026 JDO question shown in [Class 14](14_Estimating_Class_14.md#2-salvage-vs-scrap-settle-the-confusion-) keys "dismantled material less cost of dismantling" as **scrap value**, so for TNPSC that formula gives **scrap**.
 
 ## 13. Sinking fund ⭐ (slide 21 + board page, TNPSC marked)
 
@@ -196,7 +198,7 @@ Scrap slide example ✔: building ₹10,00,000, scrap at 10% = ₹1,00,000 → d
 
 Board sketch 1,00,000 → 30,000 → 40,000 (deposits building up) is not clear enough to read as a worked problem; treat it as the idea of the fund growing each year.
 
-> Annual instalment with compound interest, I = S·i / [(1+i)ⁿ − 1], is **not taught yet** (JDO 2025 Q149 uses it). Will add properly when the annuity/sinking-fund class comes.
+> Annual instalment with compound interest, I = S·i / [(1+i)ⁿ − 1], is **not taught yet** (JDO 2025 Q149 uses it). Will add properly when the annuity/sinking-fund class comes. ✏️ Taught on 2026-12-22: [Class 13 §3](13_Estimating_Class_13.md).
 
 ## 14. Obsolescence (slide 20)
 
@@ -252,4 +254,5 @@ Board sketch 1,00,000 → 30,000 → 40,000 (deposits building up) is not clear 
 
 ## Change record
 
+- 2026-12-22: 2% repairs note, scrap vs salvage formula name and instalment formula cleared from Classes 13–14.
 - 2026-12-20: created from the full Class 12 PDF (27 pages: valuation recap, purpose, cost/price/value, capital and capitalized value, gross income, outgoings, net income, rentable value with board example, Y.P., market value, book value, market vs book table, salvage vs scrap with board examples, sinking fund, obsolescence). Flags: "capital value = land + construction" (teacher) vs Class 11 "capital cost"; repairs 5–10% of gross rent (slide) vs 1–1.5% (teacher, TNPSC) and an unclear "2% of G.R" note; slide 18's dismantled-materials definition of salvage value conflicts with the VGO definition (VGO used); cement price figure on the board unclear; slides 13 and 19 missing from the PDF; PYQ years (TNPSC 2021, 2026 AE, JDO) are the teacher's notes, not verified.

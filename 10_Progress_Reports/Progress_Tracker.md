@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-21_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-22_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -32,6 +32,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-16 | Estimating Class 8 | 10.11 (types of estimate list; approximate estimate; plinth area, carpet area, circulation area) | Currently Learning (no recall check yet) |
 | 2026-12-19 | Estimating Classes 9, 10, 11 | 10.11 (approximate estimate numericals, cubical content, service unit, typical bay, cost index; revised / supplementary / sub / annual repair estimates; percentage provisions; FSI); 10.15 (valuation part 1) | 10.11 Currently Learning; 10.15 Not Started → Currently Learning (no recall check yet) |
 | 2026-12-20 | Estimating Class 12 | 10.15 (valuation part 2: cost/price/value, gross/net income, outgoings, rentable value, market & book value, salvage vs scrap, sinking fund, obsolescence) | 10.15 Currently Learning (no recall check yet) |
+| 2026-12-22 | Estimating Classes 13, 14 | 10.15 (valuation parts 3 and 4: annuity, instalment, methods of valuation, depreciation methods and numericals, mortgage, lease, easement; question paper discussion) | 10.15 Currently Learning (no recall check yet) |
 
 ## Test score history
 

@@ -1,6 +1,6 @@
 # Estimating, Costing & Valuation – Class 11 (Valuation – Part 1)
 
-_Last Updated: 2026-12-19_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-22_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-19 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/B7DNm1gv7_Q?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 11" (18 pages, read in full on 2026-12-19; the PDF itself is private and not committed)
@@ -84,7 +84,7 @@ Then for net income N.I (not ₹1): P = N.I × 100 / i → **Capitalized value =
 
 Board check: i = 5% → Y.P. = 20. Invest ₹20 in 2025 → 20 × 1 × 5 / 100 = ₹1 interest → 2026 la ₹21. ✔
 
-> ⚠️ This simple Y.P. = 100/i ignores **sinking fund** (used for perpetual income, e.g. land). With a sinking fund for a building of limited life, Y.P. = 1/(i + i_s) (decimals). Teacher hasn't taught that yet; I'll add it when the depreciation/sinking fund class comes.
+> ⚠️ This simple Y.P. = 100/i ignores **sinking fund** (used for perpetual income, e.g. land). With a sinking fund for a building of limited life, Y.P. = 1/(i + i_s) (decimals). Teacher hasn't taught that yet; I'll add it when the depreciation/sinking fund class comes. (2026-12-22: [Class 13](13_Estimating_Class_13.md) mentions dual rate Y.P. for leasehold but does not give the formula.)
 
 ### Class examples ✔
 
@@ -115,6 +115,8 @@ Board check: i = 5% → Y.P. = 20. Invest ₹20 in 2025 → 20 × 1 × 5 / 100 =
 4. **Sinking fund**
 
 > Board note beside repairs: "≈ 2% of total cost" circled with TNPSC. The slide value is 1–1.5%; the 2% note is not clear from the scan (it may be a teacher's alternative figure). Use **1–1.5%** unless an option only has 2%.
+>
+> ✏️ **Cleared 2026-12-22 ([Class 14](14_Estimating_Class_14.md#3-rentable-value--rateable-value)):** the note is "≯ 2%", i.e. annual repairs are 1–1.5% and **not more than 2%**.
 
 ## 7. Terms list for next classes (board)
 
@@ -150,4 +152,5 @@ Today covered: 2–6 (+ capital cost). The rest come next. JDO questions already
 
 ## Change record
 
+- 2026-12-22: 2% repairs note cleared from Class 14 (upper limit); link to Class 13 added.
 - 2026-12-19: created from the full Class 11 PDF (18 pages: valuation definition, purpose, methods, rental/development/profit methods, capitalized value, year's purchase derivation and 4 examples, capital cost, gross/net income, outgoings, 18 terms list). Flags: slide "scalable" read as "saleable" (standard wording); the "≈2%" board note on repairs is unclear; Y.P. = 100/i is the no-sinking-fund form; PYQ years (AE 2019/2022, JDO/AE 2024) are the teacher's notes, not verified.
