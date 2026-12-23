@@ -139,3 +139,10 @@
 - PYQ collection: #92–#118 (23 paper questions + 4 board questions, unverified); JDO 2025 Q149, Q150, Q155 re-marked Taught.
 - Flags: "sale of materials − dismantling cost" is salvage on slide Problem 9 but scrap in the 2026 JDO question (scrap used for TNPSC); board calls the constant % rate "total depreciation"; development method key for land + building combined; revised estimate 5% vs 10%.
 - Class links, PDF index, daily log (22 Dec), syllabus, progress and revision trackers (C13, C14 rows), unit page and home page updated.
+
+## 2026-12-23 (Estimating Class 15)
+- Class 15 PDF read in full (78 pages, private, not committed). New Tanglish notes `15_Estimating_Class_15.md`; topics 10.13, 10.14 and 10.16 moved from Not Started to Currently Learning (10.17 Arbitration stays Not Started: one line only).
+- Formula book F10.50–F10.54; 7 important values; 16 class practice questions (not PYQs) and 4 AI model numericals.
+- EMD check left open in Class 7 is closed: class value 2% kept, TN Transparency in Tenders Rules 2000 limit (1%; security deposit 5%) noted beside it.
+- Flags: theory slides 21–27 and 34–36 and MCQs 29, 32, 33, 40, 44, 49 are missing from the PDF.
+- Class links, PDF index, daily log (23 Dec), syllabus, progress and revision trackers, unit page and home page updated.

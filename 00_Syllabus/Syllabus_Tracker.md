@@ -1,6 +1,6 @@
 # TNPSC AE Civil (Code 398, Degree Standard) – Syllabus Tracker
 
-_Last Updated: 2026-12-22_
+_Last Updated: 2026-12-23_
 
 Source: official TNPSC syllabus PDF "Civil Engineering (Degree Standard), Code 398" uploaded by me on 2026-12-11. Topics below are split from the official unit text; wording is kept close to the PDF.
 
@@ -292,8 +292,8 @@ Folder: [`01_Subjects/Unit_10_Project_Management_and_Estimation`](../01_Subjects
 | 10.10 | Resource planning and management | – | Not Started | – |
 | 10.11 | Types of estimates | 2026-12-12 (Class 1); 2026-12-13 (Classes 2–4); 2026-12-14 (Class 5); 2026-12-15 (Classes 6–7); 2026-12-16 (Class 8); 2026-12-19 (Classes 9–10) | Currently Learning | 2026-12-19 |
 | 10.12 | Technical specifications | 2026-12-12 (Class 1, intro) | Currently Learning | 2026-12-12 |
-| 10.13 | Tender documents | – | Not Started | – |
-| 10.14 | e-tender | – | Not Started | – |
+| 10.13 | Tender documents | 2026-12-23 (Class 15) | Currently Learning | 2026-12-23 |
+| 10.14 | e-tender | 2026-12-23 (Class 15: basics only; step-by-step slides not in the PDF) | Currently Learning | 2026-12-23 |
 | 10.15 | Building valuation | 2026-12-12 (definition only); 2026-12-19 (Class 11: purpose, methods, capitalized value, year's purchase, outgoings); 2026-12-20 (Class 12: value terms – market/book value, salvage/scrap, sinking fund, obsolescence, rentable value); 2026-12-22 (Classes 13–14: annuity, methods of valuation, depreciation methods, mortgage, lease, easement, question papers) | Currently Learning | 2026-12-22 |
-| 10.16 | Law relating to contracts | – | Not Started | – |
+| 10.16 | Law relating to contracts | 2026-12-23 (Class 15: Contract Act 1872, essentials, conditions, types of contract) | Currently Learning | 2026-12-23 |
 | 10.17 | Arbitration | – | Not Started | – |

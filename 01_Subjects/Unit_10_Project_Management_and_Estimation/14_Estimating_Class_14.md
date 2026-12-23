@@ -1,12 +1,12 @@
 # Estimating, Costing & Valuation – Class 14 (Valuation – Part 4: Depreciation Problems, Mortgage, Lease, Easement, Question Paper Discussion)
 
-_Last Updated: 2026-12-22_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-23_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-22 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/ERYHjs-0_ps?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 14" (80 pages, read in full on 2026-12-22; the PDF itself is private and not committed)
 **Syllabus topics:** 10.15 Building valuation (straight-line numericals, book value, rateable value, mortgage, lease, easement); 10.11 Types of estimates (question paper revision)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 13 – annuity, methods of valuation and depreciation](13_Estimating_Class_13.md)
+**Previous:** [Class 13 – annuity, methods of valuation and depreciation](13_Estimating_Class_13.md) · **Next:** [Class 15 – tender and contract](15_Estimating_Class_15.md)
 **Related:** [Formulas F10.41–F10.49](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-classes-13-and-14) · [Important values](../../03_Important_Values/Unit_10_Estimation_Values.md) · [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#classes-13-and-14-valuation-methods-depreciation-question-paper-discussion)
 
 ---

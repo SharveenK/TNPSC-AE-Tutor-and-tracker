@@ -1,6 +1,6 @@
 # Estimating, Costing & Valuation – Class 7
 
-_Last Updated: 2026-12-15_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-23_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-15 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/fMp9xqSB0Xg)
 **Source:** class PDF "ESTIMATION CLASS 7" (36 slides, read in full on 2026-12-15; the PDF itself is private and not committed)
@@ -147,7 +147,7 @@ Mortar ratio doesn't change brick count: **500 Nos** (nominal 20 × 10 × 10 cm)
 ## 8. One tender PYQ: Earnest Money Deposit (Q194)
 
 **EMD = depositing 2% of contract value** (class key; textbook value). EMD = tender kooda kattra deposit, contractor seriousness ku guarantee; tender accept aagalaina return pannuvaanga. **Security deposit** vera (agreement sign pannum bodhu, work complete aagura varai).
-> ⚠️ Textbook value. Actual Tamil Nadu tenders follow the TN Transparency in Tenders Act 1998 / Rules 2000, where EMD % depends on the rules and tender type. Will verify when tender documents (10.13) are taught.
+> ⚠️ Textbook value. Actual Tamil Nadu tenders follow the TN Transparency in Tenders Act 1998 / Rules 2000, where EMD % depends on the rules and tender type. Will verify when tender documents (10.13) are taught. ✏️ **Checked with Class 15:** TN Rules 2000, Rule 14: EMD ordinarily not more than 1%, security deposit not more than 5%. For a plain textbook question keep 2% and 10%. See [Class 15 §5](15_Estimating_Class_15.md).
 
 ## 9. Common mistakes
 

@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-22_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-23_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -497,5 +497,50 @@ Source: [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/1
 - **Mistake:** multiplying by 1.20.
 
 Source: [Class 13](../../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) · [Class 14](../../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md)
+
+## 10.13, 10.16 Tender and contract (Class 15)
+
+### F10.50 EMD and security deposit ⭐
+
+**EMD = 2% × estimated cost** · **Security deposit = 10% × tendered amount**
+
+- **Units:** ₹. **Condition:** class/textbook percentages. TN Transparency in Tenders Rules 2000 (Rule 14): EMD ordinarily ≤ 1%, security deposit ≤ 5% of the value of orders.
+- **Example (AI practice):** estimate ₹50,00,000, L1 5% below: EMD = **₹1,00,000**; SD = 10% × 47,50,000 = **₹4,75,000**.
+- **Use:** fixing amounts in the tender notice and Letter of Acceptance.
+- **Shortcut:** EMD → Estimate; SD → Selected (tendered) amount. **Mistake:** 10% of the estimate.
+
+### F10.51 Percentage-rate tender amount
+
+**Tendered amount = Estimated cost × (1 ± p/100)** (+ above, − below, p = 0 at par)
+
+- **Symbols:** p = quoted percentage. **Condition:** same % applies to all items.
+- **Example (AI practice):** ₹80,00,000 at 10% below → 80,00,000 × 0.90 = **₹72,00,000**.
+- **Use:** comparing bidders quickly: the largest "% below" is the lowest bid.
+
+### F10.52 Item-rate payment
+
+**Payment = Σ (measured quantity × quoted rate)**
+
+- **Units:** quantity in m³, m², m, Nos; rate in ₹ per the same unit.
+- **Example (AI practice):** 110 m³ brickwork at ₹6,000/m³ → **₹6,60,000**.
+- **Mistake:** using the BOQ quantity instead of the **measured** quantity.
+
+### F10.53 Cost-plus payment
+
+**Cost + percentage: Payment = C(1 + p/100)** · **Cost + fixed fee: Payment = C + F**
+
+- **Symbols:** C = actual cost (₹), p = agreed profit %, F = fixed fee (₹).
+- **Example (AI practice):** C = ₹5,80,000, 10% → **₹6,38,000**; with fixed fee ₹50,000 → **₹6,30,000**.
+- **Exam point:** in cost + %, profit rises when cost rises; in fixed fee it does not.
+
+### F10.54 Cost build-up
+
+**Cost = Direct cost + Indirect cost + Profit**
+
+- **Direct:** material, labour, equipment. **Indirect:** overheads, supervision.
+- **Example (AI practice):** direct ₹8,00,000, overheads ₹50,000, profit ₹85,000 → **₹9,35,000**.
+- **Use:** rate analysis before quoting a tender.
+
+Source: [Class 15](../../01_Subjects/Unit_10_Project_Management_and_Estimation/15_Estimating_Class_15.md)
 
 Sources: [Class 2](../../01_Subjects/Unit_10_Project_Management_and_Estimation/02_Estimating_Class_02.md) · [Class 3](../../01_Subjects/Unit_10_Project_Management_and_Estimation/03_Estimating_Class_03.md) · [Class 4](../../01_Subjects/Unit_10_Project_Management_and_Estimation/04_Estimating_Class_04.md) · [Class 5](../../01_Subjects/Unit_10_Project_Management_and_Estimation/05_Estimating_Class_05.md) · [Class 6](../../01_Subjects/Unit_10_Project_Management_and_Estimation/06_Estimating_Class_06.md) · [Class 7](../../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md) · [Class 8](../../01_Subjects/Unit_10_Project_Management_and_Estimation/08_Estimating_Class_08.md) · [Class 9](../../01_Subjects/Unit_10_Project_Management_and_Estimation/09_Estimating_Class_09.md) · [Class 10](../../01_Subjects/Unit_10_Project_Management_and_Estimation/10_Estimating_Class_10.md) · [Class 11](../../01_Subjects/Unit_10_Project_Management_and_Estimation/11_Estimating_Class_11.md) · [Class 12](../../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md) · [Class 13](../../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) · [Class 14](../../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md)
