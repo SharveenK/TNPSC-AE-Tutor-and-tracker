@@ -1,6 +1,6 @@
 # Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-22_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-23_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
 
 Tanglish teaching notes, one file per class, in class order:
 
@@ -20,6 +20,7 @@ Tanglish teaching notes, one file per class, in class order:
 | 12 | 2026-12-20 | Valuation part 2 (terms): cost/price/value, capital & capitalized value, gross income, outgoings, net income (60–75%), rentable value (6–10% + 2%), market value, book value, salvage vs scrap (10%), sinking fund, obsolescence; land not depreciated | [Class 12](12_Estimating_Class_12.md) |
 | 13 | 2026-12-22 | Valuation part 3: sinking fund, annuity and 4 types, annual instalment I = S·i/[(1+i)ⁿ − 1], five methods of valuation, cost method steps, interest rates, depreciation causes and methods (straight line, constant %, sinking fund, quantity survey, sum of digits), solved problems | [Class 13](13_Estimating_Class_13.md) |
 | 14 | 2026-12-22 | Valuation part 4: straight-line numericals, scrap vs salvage settled, rateable value, mortgage (50–70%), lease types, easement; question discussion (30-MCQ set + 36 paper questions) | [Class 14](14_Estimating_Class_14.md) |
+| 15 | 2026-12-23 | Tender, NIT, tender documents, EMD (2%) and security deposit (10%), types of tender, two-cover system, e-tender basics, contractor, contract (Act 1872), contract conditions, types of contract | [Class 15](15_Estimating_Class_15.md) |
 
 Practice: [PYQ collection](../../11_PYQ_Collection/Unit_10_Estimation.md) (class-slide PYQs + JDO 2023–2025 questions).
 
@@ -49,8 +50,8 @@ Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md
 | 10.10 | Resource planning and management | – | – | – | Not Started |
 | 10.11 | Types of estimates | [Class 1](01_Estimating_Class_01.md) · [Class 2](02_Estimating_Class_02.md) · [Class 3](03_Estimating_Class_03.md) · [Class 4](04_Estimating_Class_04.md) · [Class 5](05_Estimating_Class_05.md) · [Class 6](06_Estimating_Class_06.md) · [Class 7](07_Estimating_Class_07.md) · [Class 8](08_Estimating_Class_08.md) · [Class 9](09_Estimating_Class_09.md) · [Class 10](10_Estimating_Class_10.md) | [F10.1–F10.30](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
 | 10.12 | Technical specifications | [Class 1](01_Estimating_Class_01.md) | – | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
-| 10.13 | Tender documents | – | – | – | Not Started |
-| 10.14 | e-tender | – | – | – | Not Started |
+| 10.13 | Tender documents | [Class 15](15_Estimating_Class_15.md) | [F10.50–F10.54](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#class-15-tender-and-contract) | Currently Learning |
+| 10.14 | e-tender | [Class 15](15_Estimating_Class_15.md) (basics) | – | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#class-15-tender-and-contract) | Currently Learning |
 | 10.15 | Building valuation | [Class 1 (definition)](01_Estimating_Class_01.md#5-valuation) · [Class 11](11_Estimating_Class_11.md) · [Class 12](12_Estimating_Class_12.md) · [Class 13](13_Estimating_Class_13.md) · [Class 14](14_Estimating_Class_14.md) | [F10.31–F10.49](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md#1015-valuation-class-11) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md) | Currently Learning |
-| 10.16 | Law relating to contracts | – | – | – | Not Started |
+| 10.16 | Law relating to contracts | [Class 15](15_Estimating_Class_15.md) | [F10.50–F10.54](../../02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | [PYQs](../../11_PYQ_Collection/Unit_10_Estimation.md#class-15-tender-and-contract) | Currently Learning |
 | 10.17 | Arbitration | – | – | – | Not Started |

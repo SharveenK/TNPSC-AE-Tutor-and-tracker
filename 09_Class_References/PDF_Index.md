@@ -1,6 +1,6 @@
 # Class PDF / Material Index
 
-_Last Updated: 2026-12-22_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
 
 Private class PDFs are listed here by name; they are not committed to a public repo without my permission.
 
@@ -22,3 +22,4 @@ Private class PDFs are listed here by name; they are not committed to a public r
 | 2026-12-20 | 10 | Estimating, Costing & Valuation – Class 12 | ESTIMATION CLASS 12.pdf (27 pages, private, not committed) | [Class 12 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/12_Estimating_Class_12.md) |
 | 2026-12-22 | 10 | Estimating, Costing & Valuation – Class 13 | ESTIMATION CLASS 13.pdf (30 pages, private, not committed) | [Class 13 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) |
 | 2026-12-22 | 10 | Estimating, Costing & Valuation – Class 14 | ESTIMATION CLASS 14.pdf (80 pages, private, not committed) | [Class 14 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md) |
+| 2026-12-24 | 10 | Estimating, Costing & Valuation – Class 15 | ESTIMATION CLASS 15.pdf (78 pages, private, not committed) | [Class 15 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/15_Estimating_Class_15.md) |

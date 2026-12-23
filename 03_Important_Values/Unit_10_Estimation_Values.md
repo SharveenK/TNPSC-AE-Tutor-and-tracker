@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-22_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-23_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -100,6 +100,13 @@ _Last Updated: 2026-12-22_ · [Important Values index](README.md) · [🏠 Home]
 | **Distress value** is **lower** than market value; **assessed value** = in municipal register for tax; **standard rent** = lawfully chargeable rent | Class 14 paper questions | Keys as shown | "Distress = discount" | One-line MCQs | "Distress value vs market value?" → lower |
 | Straight line = **equal** yearly loss; constant % = fixed % of **reducing book value** | Class 13–14 PDFs | Standard | "Line is straight, percentage melts" | Depreciation theory | "Constant % is applied on?" → book value at start of the year |
 | Material cost **65–70%** of building cost; labour ≈ 25%; contractor's profit 10% | Class 14 paper question + board | Thumb values (do not add to 100) | "Two-thirds material" | Estimates | "Cost on account of material?" → 65% to 70% |
+| **EMD = 2% of estimated cost** (slide also 1–2%), paid by **every bidder with the tender** | Class 15 PDF; PYQ Q194 key 2% | Textbook value. ⚠️ [TN Rules 2000](https://www.tnpsc.gov.in/static_pdf/tender/tender_rules.pdf) Rule 14(1): ordinarily ≤ **1%**; GFR 2017 Rule 170: 2–5% | "Entry ticket 2" | Tender notice amount | "EMD is about ___ of estimated cost?" → 2% |
+| **Security deposit = 10% of tendered amount**, from the **winner after acceptance** | Class 15 PDF | Textbook value. ⚠️ [TN Rules 2000](https://www.tnpsc.gov.in/static_pdf/tender/tender_rules.pdf) Rule 14(3): ≤ **5%**; GFR 2017 Rule 171: 3–5% | "Selected person 10" | Guarantees completion | "Security deposit is collected from?" → successful bidder |
+| Minimum tender time in Tamil Nadu: **15 days** up to ₹2 crore, **30 days** above | [TN Rules 2000](https://www.tnpsc.gov.in/static_pdf/tender/tender_rules.pdf) Rule 20(1) | Yes (rule text; not taught in class) | "2 crore: 15 / 30" | NIT calendar | "Minimum time for a ₹3 crore tender?" → 30 days |
+| Two-cover system: **Cover 1 technical, Cover 2 financial**; technical opened first | Class 15 PDF (teacher marked TNPSC); TN Rules 2(e) | Yes | "Thagudhi first, Fees next" | Filters unqualified bidders | "Which cover is opened first?" → technical |
+| **Indian Contract Act, 1872** governs contracts; s. 2(h): agreement enforceable by law | Class 15 PDF; [Act text](https://indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf) | Yes | "72: contract" | Law relating to contracts | "Contracts in India are governed by?" |
+| **Information Technology Act, 2000**: legal validity of e-records and digital signatures (DSC) | Class 15 PDF | Standard | "Digital → 2000" | e-tender | "Which Act recognises digital signatures?" |
+| Portals: **tntenders.gov.in** (Tamil Nadu), **eprocure.gov.in** (central, CPPP), GeM (goods and services) | Class 15 PDF | Class value | "tn = Tamil Nadu" | e-tender | "Tamil Nadu e-procurement portal?" |
 
 Class 2–4 values added 2026-12-13. JDO rows are from a coaching compilation of past papers (answer keys as printed, not checked against TNPSC's official keys).
 
@@ -114,6 +121,8 @@ Class 9–11 values added 2026-12-19 (approximate methods, after-sanction estima
 Class 12 values added 2026-12-20 (valuation terms: salvage/scrap, sinking fund, obsolescence, book/market value, rent %, outgoings %). Class averages, not code values; source conflicts flagged per row.
 
 Class 13–14 values added 2026-12-22 (annuity, depreciation, mortgage, lease, easement, paper-question facts). None are IS code values.
+
+Class 15 values added 2026-12-23 (tender, EMD, security deposit, e-tender, contract law). EMD and security deposit are textbook percentages; the actual rule limits are given beside them.
 
 ## ⚠️ Source conflicts found in Estimation Unit Test 1 (2026-12-17)
 

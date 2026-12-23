@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-22_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -19,7 +19,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 7 | Design of Reinforced Concrete, Prestressed Concrete and Steel Structures | 25 | 25 | 0 | 0 | 0 | 0 | 0 | – |
 | 8 | Hydraulics and Water Resources Engineering | 22 | 22 | 0 | 0 | 0 | 0 | 0 | – |
 | 9 | Urban and Transportation Engineering | 21 | 21 | 0 | 0 | 0 | 0 | 0 | – |
-| 10 | Project Management and Estimation | 17 | 14 | 3 | 0 | 0 | 0 | 0 | 90% (Unit Test 2, 2026-12-21) · 95% (Sunday 2026-12-20, Classes 1–12) · 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
+| 10 | Project Management and Estimation | 17 | 11 | 6 | 0 | 0 | 0 | 0 | 90% (Unit Test 2, 2026-12-21) · 95% (Sunday 2026-12-20, Classes 1–12) · 90% (Saturday 2026-12-19) · 82% (Unit Test 1 official) · 92% (re-test), teacher-corrected key |
 
 ## Class coverage
 
@@ -33,6 +33,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-19 | Estimating Classes 9, 10, 11 | 10.11 (approximate estimate numericals, cubical content, service unit, typical bay, cost index; revised / supplementary / sub / annual repair estimates; percentage provisions; FSI); 10.15 (valuation part 1) | 10.11 Currently Learning; 10.15 Not Started → Currently Learning (no recall check yet) |
 | 2026-12-20 | Estimating Class 12 | 10.15 (valuation part 2: cost/price/value, gross/net income, outgoings, rentable value, market & book value, salvage vs scrap, sinking fund, obsolescence) | 10.15 Currently Learning (no recall check yet) |
 | 2026-12-22 | Estimating Classes 13, 14 | 10.15 (valuation parts 3 and 4: annuity, instalment, methods of valuation, depreciation methods and numericals, mortgage, lease, easement; question paper discussion) | 10.15 Currently Learning (no recall check yet) |
+| 2026-12-23 | Estimating Class 15 | 10.13 (tender, notice, documents, EMD/SD, types of tender); 10.14 (e-tender basics); 10.16 (contract law basics, conditions, types of contract) | All three Not Started → Currently Learning (no recall check yet) |
 
 ## Test score history
 

@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-22_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-23_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -122,7 +122,7 @@ Added 2026-12-15. Questions already in this file (JDO 2023–2025 compilation, C
 | 65 | Cement for 1 m³ CC 1:2:4 | 324 kg | Class-slide PYQ (Q75), unverified. 1.57/7 × 1440 = 323 ✔ (RCC factor); with 1.52 → 313, with 1.54 → 317 |
 | 66 | Cement by thumb rule, CM 1:3 – 1 m³ | 480 kg | Class-slide PYQ (Q74), unverified. 1440/3 ✔ |
 | 67 | Cement in kg by thumb rule, CM 1:6 – 1 m³ | 240 kg | Class-slide PYQ (Q195), unverified. 1440/6 ✔ |
-| 68 | Earnest Money Deposit is | Depositing 2% of contract value | Class-slide PYQ (Q194), unverified. Textbook value; TN tender rules to be checked in 10.13 |
+| 68 | Earnest Money Deposit is | Depositing 2% of contract value | Class-slide PYQ (Q194), unverified. Textbook value; TN rules checked in Class 15 (Rule 14: ordinarily ≤ 1%) |
 
 **Class problems (not PYQs, for practice):** SSC-JE (per teacher) 12 mm plaster 1:6 on 100 m² → cement 0.279 m³; 100 m² 4 cm floor 1:2:4 → cement 0.943 m³; 100 m³ PCC 1:4:8 → 11.69 / 46.77 / 93.54 m³; 20 m³ RCC 1:2:4 sand → class 8.8 m³ (⚠️ 8.97 with 1.57; 8.8 needs 1.54); 100 m³ PCC 1:2:4 cement → 21.7 ≈ 21 m³; 5,000 bricks in CM 1:2 → sand 2 m³. Workings in [Class 7](../01_Subjects/Unit_10_Project_Management_and_Estimation/07_Estimating_Class_07.md).
 
@@ -221,6 +221,42 @@ Added 2026-12-22. Label: **[Class-slide PYQ – year/source not verified]** unle
 **Class practice set (not PYQs):** 30 valuation MCQs in Class 14 (29 in the PDF, Q23 missing); topics and numbers in [Class 14 §8](../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md).
 
 **Pattern (Classes 13–14):** scrap vs salvage appears again and again with small wording changes. Straight-line numericals ask either annual depreciation, value lost or value left. Definitions (mortgage, distress, assessed, standard rent) are one-liners.
+
+## Class 15: tender and contract
+
+Added 2026-12-23. **No genuine PYQ is added here:** the PDF has a 50-question class practice set (44 in the PDF) with no exam or year printed. I tried to open the official TNPSC Code 398 (09/2025) answer-key PDF to look for real tender questions, but the site could not be read. The one tender question we have from class slides is #68 (EMD, unverified).
+
+Label for this table: **[Class practice question, not a PYQ]**. Stems shortened; the most useful ones only.
+
+| # | Question (short) | Answer (class key) |
+|---|---|---|
+| C15-1 | NIT stands for | Notice Inviting Tender |
+| C15-2 | First step in preparing a tender notice | Administrative approval and technical sanction |
+| C15-3 | NOT normally given in a tender notice | Profit margin of the winning contractor |
+| C15-4 | Successful bidder refuses to sign: EMD is | Forfeited |
+| C15-5 | Performance security is collected from | Successful bidder after acceptance |
+| C15-6 | Form in which the contractor quotes and signs | Form of tender |
+| C15-7 | Contract is formed when | Owner accepts the tender |
+| C15-8 | Single (negotiated) tender is used for | Urgent or specialist works in special cases |
+| C15-9 | Cover opened first in the two-cover system | Technical |
+| C15-10 | Percentage-rate tender: contractor quotes | % above, below or at par with the estimate |
+| C15-11 | Act giving validity to digital signatures | IT Act, 2000 |
+| C15-12 | Contractors are registered in classes by | Financial limit and experience |
+| C15-13 | Liquidated damages | Penalty for delay caused by the contractor (see Class 15 §10 note) |
+| C15-14 | Defects liability period: repairs by | Contractor at his own cost |
+| C15-15 | Cost-plus contract pays | Actual cost + agreed % or fixed fee |
+| C15-16 | EPC | Engineering, Procurement and Construction |
+
+### Numerical practice [AI model question]
+
+| # | Question | Answer |
+|---|---|---|
+| M1 | Estimate ₹40,00,000: EMD at the class value? | ₹80,000 |
+| M2 | Estimate ₹60,00,000, accepted at 5% above: security deposit at 10%? | 63,00,000 × 0.10 = ₹6,30,000 |
+| M3 | Bidders on a ₹1 crore estimate: P 4% below, Q ₹95,00,000, R at par; all qualified. L1? | Q (P = ₹96,00,000) |
+| M4 | BOQ 200 m² plaster at ₹300; measured 220 m². Item-rate payment? | ₹66,000 |
+
+**Pattern:** this chapter is mostly definitions and "who / when / which first" questions. Learn the clue words in [Class 15 §7 and §12](../01_Subjects/Unit_10_Project_Management_and_Estimation/15_Estimating_Class_15.md).
 
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
 

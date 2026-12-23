@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-22_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -55,3 +55,8 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.15 Valuation | F10.47 Property value = land + depreciated building | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
 | 10 | 10.15 Valuation | F10.48 Mortgage loan = 50–70% of valuation (½ to ⅔ of C.V) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
 | 10 | 10.15 Valuation | F10.49 Gross rent = net income / (1 − outgoing fraction) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-22 |
+| 10 | 10.13 Tender | F10.50 EMD = 2% × estimated cost; security deposit = 10% × tendered amount | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
+| 10 | 10.13 Tender | F10.51 Tendered amount = estimate × (1 ± p/100) | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
+| 10 | 10.16 Contract | F10.52 Item rate: Σ measured quantity × rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
+| 10 | 10.16 Contract | F10.53 Cost plus: C(1 + p/100) or C + F | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
+| 10 | 10.13 Tender | F10.54 Cost = direct + indirect + profit | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
