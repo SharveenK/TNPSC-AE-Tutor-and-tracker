@@ -290,7 +290,7 @@ def downloads_page(manifest, plan, today):
         if not got:
             empty.append(f"Unit {n}: {e['name']}")
     L += ["", "## Units with no PDF yet", "",
-          "Innum topics start aagala. First topic start aanadhum PDF automatic-aa varum.", ""]
+          "Innum notes add aagala. First class notes add aanadhum PDF automatic-aa varum.", ""]
     L += [f"- {x}" for x in empty]
     L += ["", "## How to ask for a PDF", "",
           "Chat la subject name (e.g. \"Unit 10 notes PDF\", \"Estimation formula sheet\") "
@@ -310,7 +310,7 @@ def unit_block(e, manifest):
     if btns:
         lines += ["<p>" + "<br>".join(btns) + "</p>", ""]
     else:
-        lines += ["Indha unit la innum topics start aagala, so PDF illa. First topic start aanadhum automatic-aa varum.", ""]
+        lines += ["Indha unit ku innum notes add aagala, so PDF illa. First class notes add aanadhum automatic-aa varum.", ""]
     lines += ["Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md)", "", MARK_END]
     return "\n".join(lines)
 

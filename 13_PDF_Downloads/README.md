@@ -24,7 +24,7 @@ Only topics I have started or completed are included. Placeholders are never inc
 
 ## Units with no PDF yet
 
-Innum topics start aagala. First topic start aanadhum PDF automatic-aa varum.
+Innum notes add aagala. First class notes add aanadhum PDF automatic-aa varum.
 
 - Unit 1: Building Materials and Construction Practices
 - Unit 2: Engineering Survey

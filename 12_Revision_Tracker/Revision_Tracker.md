@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-24_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -42,3 +42,5 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 **2026-12-22:** Classes 13–14 learned (Day 0); new rows C13, C14 under 10.15. Day 1 recall for both due 2026-12-23. Also due 2026-12-22: C9–C11 Day 3 practice, C6–C7 Day 7; C12 Day 1 recall was due 2026-12-21. Nothing ticked: 1 hour of study was reported, but no recall was checked.
 
 **2026-12-23:** Class 15 learned (Day 0); new row C15 under 10.13, 10.14 and 10.16. Day 1 recall due 2026-12-24. Also due 2026-12-23: C13–C14 Day 1 recall, C12 Day 3, C8 Day 7. Nothing ticked: 1 hour of study was reported, but no recall was checked.
+
+**2026-12-24:** Concrete Technology (Unit 1, 1.10) started. Its Day 0 row will be added when the topics taught are known, so that recall questions match the class. Class 15 Day 1 recall is due today. Nothing ticked.

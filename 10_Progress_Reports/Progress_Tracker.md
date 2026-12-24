@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-24_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -10,7 +10,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 
 | Unit | Subject | Topics | Not Started | Learning | Understood | Practised | Revision Due | Mastered | Accuracy |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Building Materials and Construction Practices | 23 | 23 | 0 | 0 | 0 | 0 | 0 | – |
+| 1 | Building Materials and Construction Practices | 23 | 22 | 1 | 0 | 0 | 0 | 0 | – |
 | 2 | Engineering Survey | 16 | 16 | 0 | 0 | 0 | 0 | 0 | – |
 | 3 | Engineering Mechanics and Strength of Materials | 17 | 17 | 0 | 0 | 0 | 0 | 0 | – |
 | 4 | Structural Analysis | 12 | 12 | 0 | 0 | 0 | 0 | 0 | – |
@@ -34,6 +34,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-20 | Estimating Class 12 | 10.15 (valuation part 2: cost/price/value, gross/net income, outgoings, rentable value, market & book value, salvage vs scrap, sinking fund, obsolescence) | 10.15 Currently Learning (no recall check yet) |
 | 2026-12-22 | Estimating Classes 13, 14 | 10.15 (valuation parts 3 and 4: annuity, instalment, methods of valuation, depreciation methods and numericals, mortgage, lease, easement; question paper discussion) | 10.15 Currently Learning (no recall check yet) |
 | 2026-12-23 | Estimating Class 15 | 10.13 (tender, notice, documents, EMD/SD, types of tender); 10.14 (e-tender basics); 10.16 (contract law basics, conditions, types of contract) | All three Not Started → Currently Learning (no recall check yet) |
+| 2026-12-24 | Concrete Technology (new subject, Unit 1) | 1.10 (exact topics taught not shared yet) | 1.10 Not Started → Currently Learning (no recall check yet) |
 
 ## Test score history
 

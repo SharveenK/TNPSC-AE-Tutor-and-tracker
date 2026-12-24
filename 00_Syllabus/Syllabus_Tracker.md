@@ -36,7 +36,7 @@ Folder: [`01_Subjects/Unit_01_Building_Materials_and_Construction`](../01_Subjec
 | 1.07 | Timber | – | Not Started | – |
 | 1.08 | Recycled materials | – | Not Started | – |
 | 1.09 | Modern materials: glass, plastic, FRP, ceramic | – | Not Started | – |
-| 1.10 | Concrete: properties and testing | – | Not Started | – |
+| 1.10 | Concrete: properties and testing | 2026-12-24 (Concrete Technology started; exact topics pending) | Currently Learning | 2026-12-24 |
 | 1.11 | Concrete mix design | – | Not Started | – |
 | 1.12 | Admixtures | – | Not Started | – |
 | 1.13 | Self-compacting concrete | – | Not Started | – |
