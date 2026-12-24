@@ -58,6 +58,10 @@ const formulas=()=>{
    if(k.parentNode!=rest)k.remove()}
   for(const[k,t]of[['use','Use it when'],['watch','Watch out'],['sym','Symbols and units'],['ex','Example']])if(got[k].length)two.append(el('div','',`<h4>${t}</h4>${got[k].join('')}`));
   rest.append(two);if(got.more.length)rest.append(el('details','more',`<summary>More: derivation, values and shortcuts</summary><ul>${got.more.join('')}</ul>`));
+  // L_i in the Markdown is shown as L with a small i below the line
+  for(const box of [eq,rest])for(const w=document.createTreeWalker(box,4),list=[];;){const n=w.nextNode();if(n){list.push(n);continue}
+   for(const t of list)if(/[A-Za-z]_[A-Za-z0-9]/.test(t.data)&&!t.parentNode.closest('code')){const s=el('span');s.textContent=t.data;s.innerHTML=s.innerHTML.replace(/([A-Za-z])_([A-Za-z0-9]+)/g,'$1<sub>$2</sub>');t.replaceWith(...s.childNodes)}
+   break}
   card.append(h);if(focus)card.append(el('p','focus',(/missed/i.test(focus)?'<b>Revise first:</b> ':'<b>Exam focus:</b> ')+focus));
   if(eq.children.length)card.append(eq);card.append(rest);if(star||focus)card.dataset.x=1}
  const bar=el('div','tools',`<input id="fq" type="search" placeholder="Search: steel, mortar, EMD" aria-label="Search formulas"><button class="btn" id="fx" aria-pressed="false">Priority formulas only</button><button class="btn" id="fr" aria-pressed="false">Test my memory</button>`);

@@ -58,7 +58,7 @@ main a[download],.btn.fill{display:inline-flex!important;align-items:center;min-
 .f{padding-block:28px;border-bottom:1px solid var(--line)}.f h3{margin:0}.f h3 small{font-weight:400;font-size:15px;color:var(--soft);margin-left:10px}
 .focus{background:var(--mark);padding:3px 10px;border-radius:4px;font-size:15.5px;margin-top:8px!important;display:inline-block}
 .eq{background:var(--tint);border-radius:8px;padding:18px 22px;margin:14px 0 18px;font:600 clamp(19px,2.3vw,24px)/1.55 "STIX Two Text",Cambria,Georgia,serif;overflow-x:auto}
-.eq p{margin:0;max-width:none}.eq p+p{margin-top:6px}.eq strong{font-weight:600}
+.eq p{white-space:pre-line;margin:0;max-width:none}.eq p+p{margin-top:6px}.eq strong{font-weight:600}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;margin-inline:4px}
 .fr>:first-child{border-bottom:2px solid;padding:0 8px 2px}.fr>:last-child{padding:2px 8px 0}.nw{white-space:nowrap}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px}
