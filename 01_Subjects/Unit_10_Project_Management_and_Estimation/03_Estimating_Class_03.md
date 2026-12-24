@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 3
 
-_Last Updated: 2026-12-13_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-13 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/xuN_IY0G_84?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 3" (26 slides, read in full on 2026-12-13; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–8)](https://drive.google.com/file/d/1aldzZ3kwwhdeuR4UkBXRCVHt2ia9D38S/view) · [Part 2 (pages 9–26)](https://drive.google.com/file/d/1eYB8YEQsek2z8ff1LDWUpc5lsOrYPPq1/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (methods of estimation: centre line, long wall–short wall; quantity numericals; deduction rules)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 2](02_Estimating_Class_02.md) · **Next:** [Class 4](04_Estimating_Class_04.md)

@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 12 (Valuation – Part 2: Value Terms)
 
-_Last Updated: 2026-12-22_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-20 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/_QVfx3AI09k?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 12" (27 pages, read in full on 2026-12-20; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–12)](https://drive.google.com/file/d/13Xlyg3L2FNvfisu3Wh2Cc_fqOEcC_7ue/view) · [Part 2 (pages 13–27)](https://drive.google.com/file/d/1vukfc0xnArFd0cBRJCqNEd9C_tz9UoUx/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.15 Building valuation (value vs cost vs price; capital value, capitalized value, gross income, outgoings, net income, rentable value, year's purchase, market value, book value, salvage value, scrap value, sinking fund, obsolescence)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 11 – valuation part 1](11_Estimating_Class_11.md) · **Next:** [Class 13](13_Estimating_Class_13.md)

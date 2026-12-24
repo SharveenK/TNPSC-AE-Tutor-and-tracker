@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 1
 
-_Last Updated: 2026-12-13_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-12 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/TVW3xBcnUNg?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 1" (47 slides, read in full on 2026-12-12; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–5)](https://drive.google.com/file/d/1pAa4eVrXy15SVETWARp8t6qYDkWEy0JL/view) · [Part 2 (pages 6–32)](https://drive.google.com/file/d/1qkjjBQvilNkiplIfV2ic47_bAX8s94LH/view) · [Part 3 (pages 33–47)](https://drive.google.com/file/d/14pdubl1asCImXLXhcngO-LELUKg0pX90/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates · 10.12 Technical specifications · 10.15 Building valuation (definition only)
 **Status:** Currently Learning (Day 1 recall pending)
 **Next:** [Class 2](02_Estimating_Class_02.md)

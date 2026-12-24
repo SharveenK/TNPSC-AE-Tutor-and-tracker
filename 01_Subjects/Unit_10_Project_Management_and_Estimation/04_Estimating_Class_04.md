@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 4
 
-_Last Updated: 2026-12-19_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-13 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/V6PbUaqUQQ0?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 4" (45 slides, read in full on 2026-12-13; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–6)](https://drive.google.com/file/d/1NO5leJqHbnyDwSf4_Dlfuh06qrPz4E34/view) · [Part 2 (pages 7–13)](https://drive.google.com/file/d/1O_r_oGo5DfXxxVZtPWtBEbGLv1ZHz5lm/view) · [Part 3 (pages 14–33)](https://drive.google.com/file/d/1YnmpVyCpe2IMKbNX28KEnowustD1r6N-/view) · [Part 4 (pages 34–45)](https://drive.google.com/file/d/1c-9DTpJTfNNnpf2fSMHEgJoocJDe0ZwT/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (degree of accuracy, units of measurement for materials and works, task work / out-turn of labour)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 3](03_Estimating_Class_03.md) · **Next:** [Class 5](05_Estimating_Class_05.md)

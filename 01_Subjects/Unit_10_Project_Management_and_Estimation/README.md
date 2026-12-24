@@ -1,6 +1,8 @@
 # Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-23_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · Exam weight: **15 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-10) · [🏠 Home](../../README.md)
+
+Original class PDFs (my private Google Drive): [Class](https://drive.google.com/drive/folders/1gOOYnkRe-1OLU_WfJyXk8lSTiBhXh1DY) · [Test and Discussions](https://drive.google.com/drive/folders/1gekRgUfSTHTEPDlrxaStaDB3ZYwiE5L9) · [full PDF index](../../09_Class_References/PDF_Index.md)
 
 Tanglish teaching notes, one file per class, in class order:
 

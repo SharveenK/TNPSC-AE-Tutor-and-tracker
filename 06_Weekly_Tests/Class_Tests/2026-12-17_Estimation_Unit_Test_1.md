@@ -1,8 +1,9 @@
 # Estimation Unit Test 1 (class test) – 2026-12-17
 
-_Last Updated: 2026-12-19_ · [Class tests](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Class tests](README.md) · [🏠 Home](../../README.md)
 
 **Source:** coaching class "Estimation and Building Valuation – Unit Test-1" (50 MCQs) with the class discussion PDF. These are **class test questions, not verified TNPSC PYQs**. The class question paper and discussion PDFs stay private (not published here). This page keeps only short topic labels, the key, my answers and the analysis.
+**Test PDFs:** [Question paper](https://drive.google.com/file/d/1vXFP208-u4IfvmeUi1WLE6nc9vuf-Pa7/view) · [Discussion](https://drive.google.com/file/d/1Pf1qj9yqpeeEo3QdzNpfxS_DZPU2iRmb/view) (my private Google Drive, opens only with my account)
 **Attempt 1 (official):** planned for 2026-12-17 night but missed because I was sick; answers submitted 2026-12-18 08:20 IST on the tap-to-answer test page · Time: about **17 minutes** (page open time).
 **Attempt 2 (re-test):** 2026-12-18, answers submitted 23:35 IST · about **33 minutes**. Taken after attempt 1's feedback, so it is a retention check, not a fresh test.
 **Scope covered:** Unit 10 Estimating Classes 1–7 material (units, accuracy, estimates, out-turn, material quantities, values, rate analysis, valuation basics).

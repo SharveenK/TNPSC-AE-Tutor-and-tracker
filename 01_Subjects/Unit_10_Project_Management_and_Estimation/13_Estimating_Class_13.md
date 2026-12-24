@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 13 (Valuation – Part 3: Annuity, Methods of Valuation, Depreciation)
 
-_Last Updated: 2026-12-22_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-22 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/dQNbueD_tyg?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 13" (30 pages, read in full on 2026-12-22; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–7)](https://drive.google.com/file/d/1Z1W_DjfQm_WJIgZ9_D9_mPPJH3ZrSWLs/view) · [Part 2 (pages 8–30)](https://drive.google.com/file/d/1_irMmLrBdqbrrDc99Wt9sQHMopVuLVH3/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.15 Building valuation (sinking fund instalment, annuity and its types, methods of valuation, rental and cost method steps, solved problems, depreciation and its methods)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 12 – value terms](12_Estimating_Class_12.md) · **Next:** [Class 14 – depreciation problems, mortgage, lease, easement, question papers](14_Estimating_Class_14.md)

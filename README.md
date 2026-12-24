@@ -1,6 +1,6 @@
 # TNPSC AE Civil – My Learning Portal
 
-_Last Updated: 2026-12-23_
+_Last Updated: 2026-12-24_
 
 Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Code 398**: notes, formulas, values, tests, mistakes and revision, all in one place.
 
@@ -19,7 +19,11 @@ Personal study base for **TNPSC Assistant Engineer (Civil), Degree Standard, Cod
 | 9 | Urban and Transportation Engineering | 20 | [Unit 09](01_Subjects/Unit_09_Urban_and_Transportation/README.md) |
 | 10 | Project Management and Estimation | 15 | [Unit 10](01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) |
 
-## Latest update (2026-12-23, Estimating Class 15)
+## Latest update (2026-12-24, class PDF links)
+
+- Every Estimating class note (1 to 15), both class tests, the JDO questions and the syllabus tracker now link to the original PDF in my private Google Drive. Full list: [PDF Index](09_Class_References/PDF_Index.md)
+
+### Earlier (2026-12-23, Estimating Class 15)
 
 - [Class 15: tender, types of tender, contract, types of contract](01_Subjects/Unit_10_Project_Management_and_Estimation/15_Estimating_Class_15.md): tender flow from estimate to work order, EMD vs security deposit, two-cover system, e-tender basics, Contract Act 1872, one work paid under four contract types
 - New formulas F10.50–F10.54 in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); 7 new [Unit 10 values](03_Important_Values/Unit_10_Estimation_Values.md) (class % beside the actual TN rule limits); practice questions in the [PYQ collection](11_PYQ_Collection/Unit_10_Estimation.md#class-15-tender-and-contract)

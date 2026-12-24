@@ -1,6 +1,6 @@
 # PYQ Collection – Unit 10: Estimation
 
-_Last Updated: 2026-12-23_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-24_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
 **Label used here:** **[Class-slide PYQ – year/source not verified]**: shown as previous-year questions in Er. S. Sathish's Class 1 slides (TNPSC-style, with question numbers), but the exam and year are not printed on the slides, so they are not marked as verified genuine PYQs. Stems are shortened.
 
@@ -259,6 +259,8 @@ Label for this table: **[Class practice question, not a PYQ]**. Stems shortened;
 **Pattern:** this chapter is mostly definitions and "who / when / which first" questions. Learn the clue words in [Class 15 §7 and §12](../01_Subjects/Unit_10_Project_Management_and_Estimation/15_Estimating_Class_15.md).
 
 # JDO past-paper questions (from the "ESTIMATE JDO QUESTIONS" compilation, added 2026-12-13)
+
+**Source PDF:** [ESTIMATE JDO QUESTIONS](https://drive.google.com/file/d/1-WM6BEMSPCLGnYRyC4EdUIgPjfN85m28/view) (my private Google Drive, opens only with my account)
 
 **Label:** **[JDO paper question – per coaching compilation, not verified]**. The compilation says these are from TNPSC Combined Technical Services Examination (Junior Draughting Officer level) papers: **JDO 2023** (paper code CESCE/2023, paper Q.No. 22–30, 121–130), **JDO 2024** (Diploma/ITI Civil, code CTND299CIV/24, Q.No. 170–180), **JDO 2025** (Diploma/ITI Civil (443), exam date 14.09.2025 AN, Q.No. 146–165). I have **not** checked these against TNPSC's official question papers or final answer keys, so they are not marked "Genuine PYQ – verified". They are JDO (diploma-level) papers, not AE papers, but the topics overlap. Answers are the compilation's keys; my checks are in the last column.
 

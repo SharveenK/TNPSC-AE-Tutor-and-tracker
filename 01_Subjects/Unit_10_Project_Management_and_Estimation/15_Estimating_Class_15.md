@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 15 (Tender, Types of Tender, e-Tender, Contract, Types of Contract)
 
-_Last Updated: 2026-12-23_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-23 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/85RRR5NbEmU?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 15" (78 pages, read in full; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–4)](https://drive.google.com/file/d/1rQzLWh-5dPL-kru6Qj7M1em-P5tpy_do/view) · [Part 2 (pages 5–20)](https://drive.google.com/file/d/1ldJK6ngueyi3RGuOz0_FZa433YxRmYca/view) · [Part 3 (pages 21–41)](https://drive.google.com/file/d/1xMrtxYhDCVN_Xi3X6tKY93fsLIpYVZE5/view) · [Part 4 (pages 42–64)](https://drive.google.com/file/d/1z5htaddlKz7NNLXNXSjOR51CLhFqlNeH/view) · [Part 5 (pages 65–78)](https://drive.google.com/file/d/1jFqulhBXj4BjnMq_l5Msi1z4wrjB7XmO/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.13 Tender documents; 10.14 e-tender (introduction); 10.16 Law relating to contracts (contract basics, types, conditions); 10.11 Types of estimates (quick recap)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 14 – depreciation problems, mortgage, lease, easement](14_Estimating_Class_14.md)

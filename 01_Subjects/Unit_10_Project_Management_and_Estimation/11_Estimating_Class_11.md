@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 11 (Valuation – Part 1)
 
-_Last Updated: 2026-12-22_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-19 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/B7DNm1gv7_Q?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 11" (18 pages, read in full on 2026-12-19; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–6)](https://drive.google.com/file/d/1agFQVDlVFJpfmmVdQSbGqpdoDXexG_Ow/view) · [Part 2 (pages 7–18)](https://drive.google.com/file/d/1f3dKlEaUpmyurd3q_Y-aPuYwy28SD8p1/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.15 Building valuation (definition, purpose, methods: rental, development, profit-based; capitalized value; year's purchase; capital cost; gross income, outgoings, net income; list of terms)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 10](10_Estimating_Class_10.md) · Valuation intro: [Class 1 §5](01_Estimating_Class_01.md#5-valuation)
