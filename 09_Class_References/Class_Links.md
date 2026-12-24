@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-24_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -33,3 +33,4 @@ _Will be updated when shared._
 | 2026-12-22 | 10 | Estimating, Costing & Valuation – Class 13 (Er. S. Sathish, VGO IAS Academy): valuation part 3 – annuity, annual instalment, methods of valuation, depreciation methods | [YouTube live](https://youtube.com/live/dQNbueD_tyg?feature=share) | [Class 13 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/13_Estimating_Class_13.md) |
 | 2026-12-22 | 10 | Estimating, Costing & Valuation – Class 14 (Er. S. Sathish, VGO IAS Academy): valuation part 4 – straight-line numericals, mortgage, lease, easement, question paper discussion | [YouTube live](https://youtube.com/live/ERYHjs-0_ps?feature=share) | [Class 14 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/14_Estimating_Class_14.md) |
 | 2026-12-23 | 10 | Estimating, Costing & Valuation – Class 15 (Er. S. Sathish, VGO IAS Academy): tender, types of tender, EMD and security deposit, e-tender, contractor, contract and types of contract | [YouTube live](https://youtube.com/live/85RRR5NbEmU?feature=share) | [Class 15 notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/15_Estimating_Class_15.md) |
+| 2026-12-24 | 1 | Concrete Technology – first class (topics not shared yet) | Not shared yet | Notes will be added from the class PDF |

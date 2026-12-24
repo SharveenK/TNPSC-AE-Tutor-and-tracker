@@ -8,7 +8,7 @@ Tanglish teaching notes for each topic will be added here as classes progress (o
 
 ## 📥 PDF downloads
 
-Indha unit la innum topics start aagala, so PDF illa. First topic start aanadhum automatic-aa varum.
+Indha unit ku innum notes add aagala, so PDF illa. First class notes add aanadhum automatic-aa varum.
 
 Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md)
 

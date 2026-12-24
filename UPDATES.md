@@ -4,6 +4,10 @@ _Last Updated: 2026-12-24_ · [🏠 Home](README.md) · [Change record](CHANGELO
 
 Newest first. New updates go here, not on the home page.
 
+### 2026-12-24, Concrete Technology started
+
+- New class subject: Concrete Technology, in [Unit 1](01_Subjects/Unit_01_Building_Materials_and_Construction/README.md). 1.10 Concrete: properties and testing moved to Currently Learning. Notes will follow from the class PDF
+
 ### 2026-12-24, website redesign
 
 - New design for every page, with one menu, a section list and light and dark views

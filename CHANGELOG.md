@@ -160,3 +160,8 @@
 - Fixed tables that did not display (13 Dec test, three weak-topic notes) and one line in the Class 8 notes.
 - Correction: IS 1077 frog depth is 10–20 mm (notes earlier said 10 mm only). Class 5 notes and important values updated.
 - New `scripts/build_test_pack.py` and `06_Weekly_Tests/Test_Saving_Steps.md`: five PDFs per test, saved in private Google Drive under Tests/Saturday and Tests/Sunday. Done for 12, 13, 19 and 20 Dec.
+
+## 2026-12-24 (Concrete Technology started)
+- New class subject recorded: Concrete Technology (Unit 1). 1.10 moved from Not Started to Currently Learning; the other Unit 1 topics are unchanged. No notes or formulas added, because the topics taught and the class PDF are not shared yet.
+- Unit 1 page (class table), syllabus, progress and revision trackers, daily log (24 Dec), class links, short notes page and home page updated.
+- `scripts/build_pdfs.py`: the "no PDF yet" text now says the PDF comes with the first notes, since a unit can be started before its notes exist.
