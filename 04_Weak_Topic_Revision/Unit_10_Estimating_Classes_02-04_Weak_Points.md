@@ -45,6 +45,7 @@ Source: [Sunday cumulative test 2026-12-13](../06_Weekly_Tests/Sunday/2026-12-13
 - **Practice:** 36 m³ of hard soil in 2 days: labourers per day? (36 ÷ 2 = 18 m³/day ÷ 2 = 9.)
 
 ## Improvement log
+
 | Date | Event | Result |
 |---|---|---|
 | 2026-12-13 | Sunday cumulative test | Q17, Q30, Q33 (repeat), Q35, Q37, Q41, Q45 wrong |

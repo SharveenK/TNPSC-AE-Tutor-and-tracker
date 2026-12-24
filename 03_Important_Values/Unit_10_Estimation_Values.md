@@ -1,6 +1,6 @@
 # Important Values – Unit 10: Estimation
 
-_Last Updated: 2026-12-23_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-24_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ _Last Updated: 2026-12-23_ · [Important Values index](README.md) · [🏠 Home]
 | **1 bag cement = 50 kg = 0.0347 m³ ≈ 0.035 m³ = 35 litres**; 1 m³ cement ≈ **28.8 bags** | Class 5 PDF (marked TNPSC) | Yes (50/1440) | "50-35" | Mix ratio → bags | "Volume of one bag of cement?" → 0.0347 m³ / 35 L |
 | 1 m³ = 1000 L · 1 m = 3.28 ft · 1 ft = 12 in · 1 in = 2.54 cm · 10 cm = 1 dm | Class 5 PDF | Yes (standard) | – | Unit conversions | "1 inch = ?" → 2.54 cm |
 | Modular brick: actual **19 × 9 × 9 cm**, nominal **20 × 10 × 10 cm**; brick-tile actual **19 × 9 × 4**, nominal **20 × 10 × 5 cm**; mortar joint **10 mm** | Class 5 PDF; IS 1077 | Yes | "Actual 19, Nominal 20; tile 4→5" | Brick count and wall thickness | "Actual size of modular brick tile?" → 19 × 9 × 4 cm |
-| Frog: depression on top face; class 10 × 4 × 1–2 cm; IS 1077: 100 × 40 × 10 mm for 90 mm bricks; brick-tile (40 mm) has **no frog** | Class 5 PDF; IS 1077 | Class depth 1–2 cm vs IS 10 mm | "Tile = no frog" | Bond with mortar | "Frog is provided in?" |
+| Frog: depression on top face; class 10 × 4 × 1–2 cm; IS 1077: depth 10–20 mm for 90 mm bricks; brick-tile (40 mm) **may be made without a frog** | Class 5 PDF; IS 1077 cl. 5.2 | Class depth matches the code (corrected 2026-12-24) | "Tile = no frog" | Bond with mortar | "Frog is provided in?" |
 | Wall thickness (modular): ½ brick 10, 1 brick 20, 1½ 30 … 3 brick 60 cm (actual 9, 19, 29 … 59 cm) | Class 5 PDF (textbook table) | Textbook value | "Multiples of 10" | Estimate and payment thickness | "Thickness of 1½ brick wall?" → 30 cm |
 | Traditional brick: nominal 9" × 4½" × 3" = **22.9 × 11.4 × 7.6 cm**; actual 9" × 4⅜" × 2¾" = 22.9 × 11.2 × 7.0 cm; wall in multiples of **11.4 cm** | Class 5 PDF (textbook; nominal marked TNPSC) | Textbook value (4⅜" works out to 11.1 cm) | "22.9-11.4-7.6" | Site/chamber bricks still used | "Nominal size of traditional brick in metric?" |
 | **500 modular bricks per m³** (nominal 0.002 m³ each) | Class 5 PDF PYQ | Yes (1/0.002) | "Half-thousand" | Brick quantity | "Bricks for 100 m³?" → 50,000 |

@@ -35,7 +35,7 @@ Classes 2–7 la naama **detailed estimate** side (quantities, materials, rates)
 
 Today detail-a covered: **1, 2, 3**. Cubical content, typical bay and 6–10 next classes la varum (this list is only the outline). Detailed estimate already Class 1–3 la paathom.
 
-> **Memory hook:** "**A-P-C-C-I | D | R-S-S-A**": Approximate family (Approx, Plinth, Carpet, Cubical, Item rate) → Detailed → after-sanction family (Revised, Supplementary, Sub, Annual repair).
+> **Memory hook:** "**A-P-C-C-I / D / R-S-S-A**": Approximate family (Approx, Plinth, Carpet, Cubical, Item rate) → Detailed → after-sanction family (Revised, Supplementary, Sub, Annual repair).
 
 ## 2. Approximate (preliminary) estimate
 

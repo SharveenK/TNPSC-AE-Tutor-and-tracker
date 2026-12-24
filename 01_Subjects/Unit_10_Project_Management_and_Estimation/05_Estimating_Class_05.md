@@ -138,7 +138,7 @@ Teacher circled **1440, 2400, 2500, 7850**: these are the exam favourites.
 
 - **Frog = depression (kuzhi) on the top surface of a brick.** Mortar adhula fill aagi next brick oda "key" maadhiri lock aagum, brick weight-um konjam kammi.
 - Class value: frog l = 10 cm, b = 4 cm, depth = 1–2 cm.
-- IS 1077 check: for 90 mm high bricks, frog **100 × 40 × 10 mm** (depth 10 mm); **40 mm high bricks (brick-tile) have no frog**.
+- IS 1077 check (corrected 2026-12-24): for 90 or 70 mm high bricks, frog depth is **10 to 20 mm**, so the class value of 1–2 cm matches the code. **40 or 30 mm high bricks (brick-tile) may be made without a frog**.
 - **Tile brick = no frog** (thickness only 4 cm, kuzhi poda idam illa).
 
 ## 8. Thickness of wall with standard modular brick
@@ -207,3 +207,4 @@ Full labels in the [PYQ collection](../../11_PYQ_Collection/Unit_10_Estimation.m
 
 - 2026-12-14: created from the full Class 5 PDF (17 slides incl. 3 PYQ slides). Flags: coarse aggregate 2300 and cement mortar 2320 kg/m³ differ from common bulk-density references; traditional brick 4⅜" = 11.1 cm vs textbook 11.2 cm; frog depth class 1–2 cm vs IS 1077 10 mm.
 - 2026-12-15: added "Next: Class 6" link only (content unchanged).
+- 2026-12-24: frog depth corrected. IS 1077 cl. 5.2 gives 10 to 20 mm, so there is no conflict with the class value (the earlier note said 10 mm only).
