@@ -39,6 +39,7 @@ Source: [Estimation Unit Test 1, 2026-12-17](../06_Weekly_Tests/Class_Tests/2026
 - **Habit:** circle "NOT / incorrect / all" in the stem, and read all four options before tapping. Aim for about 30 minutes for a 50-question test.
 
 ## Source conflicts (not counted as my mistakes)
+
 | Q | Test key | Class teaching | Note |
 |---|---|---|---|
 | 15 | 3/5 m³ (0.3 treated as wet × 1.3) | **3/7 m³** (Class 7: 0.3 is already dry; 3 ÷ 7) | ✏️ Settled 2026-12-19: teacher corrected the key to 3/7. |
@@ -50,6 +51,7 @@ Source: [Estimation Unit Test 1, 2026-12-17](../06_Weekly_Tests/Class_Tests/2026
 | 50 | Each unit | Fittings = Nos (Class 4 list); Points (Class 4 slide key) | ✏️ Teacher corrected to Points. |
 
 ## Improvement after revision
+
 | Date | Check | Result |
 |---|---|---|
 | 2026-12-18 | Re-test of the same paper (after feedback) | 43/50 (86%). Out-turn 5/5 ✅, values 7/7 ✅. Units still 6/10 ❌ (Q9 jaffri, Q50 points again; new Q29 hold fasts = Nos; Q4 coping). Cement steps ❌ (Q16 0.94, new Q13 16 m³). |

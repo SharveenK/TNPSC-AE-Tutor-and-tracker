@@ -1,6 +1,8 @@
 # Sunday Cumulative Test – 2026-12-20
 
-_Last Updated: 2026-12-20_ · [Sunday tests](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Sunday tests](README.md) · [🏠 Home](../../README.md)
+
+**Saved papers (private Google Drive):** [question paper, answer key, my answers, evaluated paper and score](https://drive.google.com/drive/folders/1TUivyCZah-DZMP7q3lF8uprHpLr862ne)
 
 **Scope:** all completed topics to date = Unit 10 Estimating Classes 1–12 (10.11, 10.12, 10.15). **60 MCQs**, taken on the tap-to-answer test page. First test under my new rule: stems give only data (no method names), and a separate **Clue** button shows the method only when tapped.
 **Balance:** 3–8 questions per class, more on past weak areas (Class 4 out-turn/units 8 Qs) and fresh retests of every repeated mistake (arches out-turn, L × B × D decimal, cement vs sand share, material/labour split, plaster > 3 m², lead 8 km vs 30 m, semicircle mean radius, slab thickness 0.005 m, honeycomb m², ordinary soil 3 m³).

@@ -1,6 +1,8 @@
 # Sunday Cumulative Test – 2026-12-13
 
-_Last Updated: 2026-12-13_ · [Sunday tests](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Sunday tests](README.md) · [🏠 Home](../../README.md)
+
+**Saved papers (private Google Drive):** [question paper, answer key, my answers, evaluated paper and score](https://drive.google.com/drive/folders/1KbQdRsd6runFZWAWSR0FDDUIY6rGFh7w)
 
 **Scope:** all completed topics to date = Unit 10 Estimating Classes 1–4 (10.11, 10.12). **50 MCQs**, taken on the tap-to-answer test page (question first, options revealed on tap, no hints).
 **Labels:** [S] = class-slide PYQ, exam/year not verified · [S]* = teacher's note says TNPSC AE 2018, 2019, 2025 (not verified) · [JDO] = from the coaching "ESTIMATE JDO QUESTIONS" compilation, not checked against official TNPSC keys · [CV] = classroom value · [IS 1200] = rule checked against IS 1200 · AI = AI-generated model question.
@@ -82,6 +84,7 @@ Time: about 32 minutes (page open time, as reported by the test page).
 | 48 | 4 | AI | Numerical: 45 m³ of ordinary-soil excavation must be finished in 3 days. Labourers needed per day (out-turn 3 m³/person/day)?<br>A. 5 · B. 3 · C. 9 · D. 15 | A | A | ✅ |
 | 49 | 4 | [S] | ISI method of measurement: order of recording dimensions:<br>A. Breadth, length, height · B. Length, breadth, height · C. Height, length, breadth · D. Length, height, breadth | B | B | ✅ |
 | 50 | 4 | AI | Excavation for cable laying is measured in:<br>A. m³ · B. m² · C. Running metre · D. Nos | C | C | ✅ |
+
 ## Mistakes
 
 | # | Topic | My answer → correct | Mistake reason | What happened |

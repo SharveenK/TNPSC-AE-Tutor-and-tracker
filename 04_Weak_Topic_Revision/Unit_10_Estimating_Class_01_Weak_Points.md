@@ -21,6 +21,7 @@ Source: [Saturday test 2026-12-12](../06_Weekly_Tests/Saturday/2026-12-12_Weekly
 - **Practice:** (a) 8 x 0.9 x 1.2 = ? (b) 15 x 0.6 x 1.0 = ? (c) 6 m x 4 m floor at Rs 450/m2 = ?
 
 ## Improvement log
+
 | Date | Event | Result |
 |---|---|---|
 | 2026-12-12 | Saturday test | Q12, Q18, Q19 wrong |

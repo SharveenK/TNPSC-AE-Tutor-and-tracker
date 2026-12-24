@@ -150,3 +150,13 @@
 ## 2026-12-24 (Google Drive links)
 - Original PDFs (Estimating Classes 1–15, Unit Tests 1 and 2, JDO questions, syllabus) stored in my private Google Drive; links added to each class note, test page, PYQ collection, syllabus tracker, Unit 10 README and PDF_Index.md. No PDF published in this repo.
 - Standing rule: every new class PDF goes to Drive and its link goes into the notes.
+
+## 2026-12-24 (Website redesign and test saving)
+- New website design (approved prototype): `_layouts/default.html`, `assets/css/portal.css`, `assets/js/portal.js`. The Markdown files stay the only source; the script turns them into formula cards, marked papers and phone-friendly tables.
+- Home page now reads due revision, open mistakes and recent scores live from the trackers. The old "Latest update" list moved unchanged to `UPDATES.md`.
+- New `14_Short_Notes/` section with Unit 10 short notes (Classes 1–15). Drawings only where dimensions are verified: modular brick and tile (IS 1077), a sample room plan, brick and mortar share.
+- Formula book F10.1–F10.54: symbols, use, "watch out", exam focus and practice examples added; two compare tables. Nothing removed.
+- Tests: wrong answers red, correct answers green, with explanations. Full questions and options added to the 12 Dec test from the original message.
+- Fixed tables that did not display (13 Dec test, three weak-topic notes) and one line in the Class 8 notes.
+- Correction: IS 1077 frog depth is 10–20 mm (notes earlier said 10 mm only). Class 5 notes and important values updated.
+- New `scripts/build_test_pack.py` and `06_Weekly_Tests/Test_Saving_Steps.md`: five PDFs per test, saved in private Google Drive under Tests/Saturday and Tests/Sunday. Done for 12, 13, 19 and 20 Dec.

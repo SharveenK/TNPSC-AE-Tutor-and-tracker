@@ -1,11 +1,9 @@
 ---
 title: Search
 ---
-# 🔍 Search the portal
+# Search
 
-[🏠 Home](README.md)
-
-<input id="q" type="search" placeholder="Type a topic, e.g. consolidation, slope deflection, CPM" style="width:100%;padding:10px;font-size:16px;box-sizing:border-box">
+<input id="q" type="search" placeholder="Type a topic, e.g. consolidation, slope deflection, CPM" aria-label="Search all pages" style="width:100%">
 <div id="results" style="margin-top:12px"></div>
 
 <script>

@@ -1,6 +1,8 @@
 # Saturday Weekly Test – 2026-12-19
 
-_Last Updated: 2026-12-20_ · [Saturday tests](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Saturday tests](README.md) · [🏠 Home](../../README.md)
+
+**Saved papers (private Google Drive):** [question paper, answer key, my answers, evaluated paper and score](https://drive.google.com/drive/folders/1NUKS9ihjURE1gBt9YYE5mKSIt_fuOFDq)
 
 **Scope:** only this week's completed classes = Unit 10 Estimating **Classes 2–11** (13–19 Dec 2026; topics 10.11 and 10.15). Class 1 was last week. **50 MCQs**, all new (none copied from the 2026-12-13 Sunday test or Estimation Unit Test 1), taken on the tap-to-answer test page (question first, options revealed on tap).
 **Weighting:** Classes 2–4 were already tested twice, so they got 9 questions aimed at the repeated weak areas (out-turn, units, plaster deduction, decimal slips). Classes 8–11 had never been tested, so they got more questions.
