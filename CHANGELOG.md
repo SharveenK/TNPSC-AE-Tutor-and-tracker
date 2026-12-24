@@ -165,3 +165,12 @@
 - New class subject recorded: Concrete Technology (Unit 1). 1.10 moved from Not Started to Currently Learning; the other Unit 1 topics are unchanged. No notes or formulas added, because the topics taught and the class PDF are not shared yet.
 - Unit 1 page (class table), syllabus, progress and revision trackers, daily log (24 Dec), class links, short notes page and home page updated.
 - `scripts/build_pdfs.py`: the "no PDF yet" text now says the PDF comes with the first notes, since a unit can be started before its notes exist.
+
+## 2026-12-24 (Concrete Technology Classes 1–3)
+- Read in full: CONCRETE TECHNOLOGY CLASS 1 (26 pages), CLASS 2 (29), CLASS 3 (60). Originals saved in my private Google Drive (new Unit 1 folder); not committed here.
+- New: three class notes, Unit 1 formula sheet (F1.1–F1.7), Unit 1 important values, Unit 1 short notes, Unit 1 question collection, `01_Subjects/README.md` (list of units).
+- 1.06 moved from Not Started to Currently Learning; 1.10 stays Currently Learning; 1.05 and 1.12 stay Not Started (introduction slides only).
+- IS 269:2015 values on the slides checked with the BIS compendium of cement standards: all match.
+- Flags: key C₃S for "14 to 28 days"; lime effect line on a Class 2 slide; IS 10262 printed for OPC grades; calcination vs clinkering temperature; gypsum 2–3% vs 2–5%.
+- Menu: Full notes and Formulas open a unit list instead of Unit 10 only.
+- Daily log (24 Dec), class links, PDF index, syllabus, progress and revision trackers updated.

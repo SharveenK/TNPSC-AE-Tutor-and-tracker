@@ -17,9 +17,9 @@
 <nav aria-label="Main">
 {% assign u = page.url %}
 <a href="{{ '/' | relative_url }}"{% if u == '/' or u == '/README.html' or u == '/index.html' %} aria-current="page"{% endif %}>Home</a>
-<a href="{{ '/01_Subjects/Unit_10_Project_Management_and_Estimation/' | relative_url }}"{% if u contains '/01_Subjects/' %} aria-current="page"{% endif %}>Full notes</a>
+<a href="{{ '/01_Subjects/' | relative_url }}"{% if u contains '/01_Subjects/' %} aria-current="page"{% endif %}>Full notes</a>
 <a href="{{ '/14_Short_Notes/' | relative_url }}"{% if u contains '/14_Short_Notes/' %} aria-current="page"{% endif %}>Short notes</a>
-<a href="{{ '/02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.html' | relative_url }}"{% if u contains '/02_Formula_Book/' %} aria-current="page"{% endif %}>Formulas</a>
+<a href="{{ '/02_Formula_Book/Subject_Wise/' | relative_url }}"{% if u contains '/02_Formula_Book/' %} aria-current="page"{% endif %}>Formulas</a>
 <a href="{{ '/06_Weekly_Tests/' | relative_url }}"{% if u contains '_Tests/' %} aria-current="page"{% endif %}>Tests</a>
 <a href="{{ '/12_Revision_Tracker/Revision_Tracker.html' | relative_url }}"{% if u contains '/12_Revision' or u contains '/04_Weak' %} aria-current="page"{% endif %}>Revision</a>
 <a href="{{ '/search.html' | relative_url }}"{% if u contains 'search' %} aria-current="page"{% endif %}>Search</a>
