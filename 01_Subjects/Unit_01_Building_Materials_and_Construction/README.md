@@ -22,7 +22,7 @@ Syllabus topics that belong to Concrete Technology: 1.10 to 1.13, with 1.05 Aggr
 
 ## 📥 PDF downloads
 
-Indha unit ku innum notes add aagala, so PDF illa. First class notes add aanadhum automatic-aa varum.
+<p><a href="../../pdfs/Unit_01_Building_Materials_and_Construction_Notes.pdf" download style="display:inline-block;margin:4px 6px 4px 0;padding:10px 14px;border-radius:6px;background:#1a4fb4;color:#fff;font-weight:600;text-decoration:none">⬇ Unit Notes PDF</a> <small>(updated 2026-12-25)</small><br><a href="../../pdfs/Unit_01_Building_Materials_and_Construction_Formula_Sheet.pdf" download style="display:inline-block;margin:4px 6px 4px 0;padding:10px 14px;border-radius:6px;background:#1a4fb4;color:#fff;font-weight:600;text-decoration:none">⬇ Unit Formula Sheet PDF</a> <small>(updated 2026-12-25)</small></p>
 
 Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md)
 
