@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 5
 
-_Last Updated: 2026-12-14_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-14 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/4KregfiGTNA?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 5" (17 slides, read in full on 2026-12-14; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–10)](https://drive.google.com/file/d/1EMZpTVX9gdewJXzk3LmDeOgAk9bbsVgo/view) · [Part 2 (pages 11–17)](https://drive.google.com/file/d/1t_K-FNbvbs9NUWrXw3FSNcbH7NdqPGWD/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (material quantity calculation: steel thumb rules, steel weight, densities, cement bag, bricks)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 4](04_Estimating_Class_04.md) · **Next:** [Class 6](06_Estimating_Class_06.md)

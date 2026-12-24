@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 10
 
-_Last Updated: 2026-12-19_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-19 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/8Nd6MOHStyQ?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 10" (47 pages, read in full on 2026-12-19; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–6)](https://drive.google.com/file/d/1umEgGPk_i9mj49LUQOoQUpBJ81cCYmQH/view) · [Part 2 (pages 7–32)](https://drive.google.com/file/d/1WofSe0upNCAdBrbBhKeV7M4WPI_Et6Xp/view) · [Part 3 (pages 33–47)](https://drive.google.com/file/d/1pTNWp0NZ--5oCkT2rcxJ6cuvrM9bL3HL/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (cubical content, service unit, typical bay, cost index; detailed, revised, supplementary, supplementary-and-revised, sub-estimate, annual repair estimate; percentage provisions: services, contingencies, work-charged establishment, T&P, centage; FSI/FAR) + 20 practice MCQs
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 9](09_Estimating_Class_09.md) · **Next:** [Class 11](11_Estimating_Class_11.md)

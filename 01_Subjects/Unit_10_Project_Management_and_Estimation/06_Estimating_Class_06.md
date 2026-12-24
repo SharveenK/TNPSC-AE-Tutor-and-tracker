@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 6
 
-_Last Updated: 2026-12-15_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-15 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/M9TSFQEJ3Ok?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 6" (48 slides, read in full on 2026-12-15; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–9)](https://drive.google.com/file/d/1K6_VehR7E1L-CDmVppgEs6aFvc0mc_eO/view) · [Part 2 (pages 10–48)](https://drive.google.com/file/d/1bHkOSuHq_nJuELlOp7sKvGw9MDGF_6Qu/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (PYQ revision: units, accuracy, quick numericals; material quantity: cement mortar for brickwork)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 5](05_Estimating_Class_05.md) · **Next:** [Class 7](07_Estimating_Class_07.md)

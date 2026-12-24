@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 2
 
-_Last Updated: 2026-12-13_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-13 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/lIgTHKrHIVY?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 2" (33 slides, read in full on 2026-12-13; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–8)](https://drive.google.com/file/d/1HzriUlKAjVC3rMikOHDWUP4rWSGyQOax/view) · [Part 2 (pages 9–30)](https://drive.google.com/file/d/1Cs-gkY8GSWWkQB1yokeqonpOh30Fra7i/view) · [Part 3 (pages 31–33)](https://drive.google.com/file/d/1AkDayqEH4gkryellnmdU35O3D4D0hvAL/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (main / sub estimate, systems of taking out quantities, analysis of rates, lead statement, report writing)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 1](01_Estimating_Class_01.md) · **Next:** [Class 3](03_Estimating_Class_03.md)

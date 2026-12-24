@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 8
 
-_Last Updated: 2026-12-16_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-16 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/hAYcYX_PO9s?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 8" (14 pages, read in full on 2026-12-16; the PDF itself is private and not committed)
+**Class PDF:** [Full PDF](https://drive.google.com/file/d/1mENOSTKCWEqdRRjxjkKEtfIUQ47mwjEi/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (list of estimate types; approximate estimate; plinth area method; carpet area method; circulation area)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 7](07_Estimating_Class_07.md)

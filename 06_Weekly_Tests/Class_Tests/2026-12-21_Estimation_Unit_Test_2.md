@@ -1,8 +1,9 @@
 # Estimation Unit Test 2 (class test) – 2026-12-21
 
-_Last Updated: 2026-12-21_ · [Class tests](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Class tests](README.md) · [🏠 Home](../../README.md)
 
 **Source:** coaching class "Estimation and Costing – Unit Test-2" (50 MCQs, uploaded 2026-12-21) with the class discussion PDF (52 pages, uploaded the same night). These are **class test questions, not verified TNPSC PYQs**. The class question paper and discussion PDF stay private (not published here). This page keeps only short topic labels, the key, my answers and the analysis.
+**Test PDFs:** [Question paper](https://drive.google.com/file/d/1FzqY3hSQ8aRJOHiPl5YcoG-TbVngCQ10/view) · [Discussion](https://drive.google.com/file/d/1ghIDmb0Kv8Z4ebSDeJASGY6h06LfcoIc/view) (my private Google Drive, opens only with my account)
 **Attempt:** 2026-12-21 night on the tap-to-answer test page · Time: about **117 minutes** from the first tap (page time; may include breaks).
 **Scope:** Unit 10 Estimating Classes 8–12 material (approximate estimates and areas, percentage provisions, other estimates, valuation) plus quantity numericals from Classes 3–7.
 

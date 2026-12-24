@@ -1,8 +1,8 @@
 # TNPSC AE Civil (Code 398, Degree Standard) – Syllabus Tracker
 
-_Last Updated: 2026-12-23_
+_Last Updated: 2026-12-24_
 
-Source: official TNPSC syllabus PDF "Civil Engineering (Degree Standard), Code 398" uploaded by me on 2026-12-11. Topics below are split from the official unit text; wording is kept close to the PDF.
+Source: official TNPSC syllabus PDF "Civil Engineering (Degree Standard), Code 398" uploaded by me on 2026-12-11. [Syllabus PDF](https://drive.google.com/file/d/1gmH_VVw3uellhDXb9HAIeC7Yxz-dKabh/view) (my private Google Drive). Topics below are split from the official unit text; wording is kept close to the PDF.
 
 **Status values:** Not Started · Currently Learning · Understood · Practised · Revision Due · Mastered (see rule 17 in the project instructions).
 

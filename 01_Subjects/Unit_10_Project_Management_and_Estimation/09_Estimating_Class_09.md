@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 9
 
-_Last Updated: 2026-12-19_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-19 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/oXa_sZZkO0E?feature=share)
 **Source:** class PDF "ESTIMATION CLASS 9" (21 pages, read in full on 2026-12-19; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–5)](https://drive.google.com/file/d/1_EyLrobkFSVNVZMV9cjpTk7OhmKt1X97/view) · [Part 2 (pages 6–21)](https://drive.google.com/file/d/1zbiZgf6jdN22r-qWRK0JgWkpd6OgaJlW/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (approximate estimate: plinth area and carpet area numericals, unit basis, cube rate / cubical content method)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 8](08_Estimating_Class_08.md) · **Next:** [Class 10](10_Estimating_Class_10.md)

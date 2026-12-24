@@ -146,3 +146,7 @@
 - EMD check left open in Class 7 is closed: class value 2% kept, TN Transparency in Tenders Rules 2000 limit (1%; security deposit 5%) noted beside it.
 - Flags: theory slides 21–27 and 34–36 and MCQs 29, 32, 33, 40, 44, 49 are missing from the PDF.
 - Class links, PDF index, daily log (23 Dec), syllabus, progress and revision trackers, unit page and home page updated.
+
+## 2026-12-24 (Google Drive links)
+- Original PDFs (Estimating Classes 1–15, Unit Tests 1 and 2, JDO questions, syllabus) stored in my private Google Drive; links added to each class note, test page, PYQ collection, syllabus tracker, Unit 10 README and PDF_Index.md. No PDF published in this repo.
+- Standing rule: every new class PDF goes to Drive and its link goes into the notes.

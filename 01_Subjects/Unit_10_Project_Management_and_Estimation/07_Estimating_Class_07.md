@@ -1,9 +1,10 @@
 # Estimating, Costing & Valuation – Class 7
 
-_Last Updated: 2026-12-23_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-24_ · [Unit 10](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-15 · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/fMp9xqSB0Xg)
 **Source:** class PDF "ESTIMATION CLASS 7" (36 slides, read in full on 2026-12-15; the PDF itself is private and not committed)
+**Class PDF:** [Part 1 (pages 1–12)](https://drive.google.com/file/d/1ofbhwF73XCIWnT2gGTByghp1BVuOvrwJ/view) · [Part 2 (pages 13–36)](https://drive.google.com/file/d/1TNTt0tuljwHy1ccI-d7gtGUMVELfvdli/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 10.11 Types of estimates (material quantity: mortar for brickwork, dry volume of concrete, plaster and flooring table, thumb rule for mortar, lime and surki mortar); 10.13 (one PYQ: earnest money deposit)
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 6](06_Estimating_Class_06.md) · **Next:** [Class 8](08_Estimating_Class_08.md)
