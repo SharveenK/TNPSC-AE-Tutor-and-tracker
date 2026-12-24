@@ -31,14 +31,14 @@ Folder: [`01_Subjects/Unit_01_Building_Materials_and_Construction`](../01_Subjec
 | 1.02 | Bricks | – | Not Started | – |
 | 1.03 | Stones | – | Not Started | – |
 | 1.04 | M-sand | – | Not Started | – |
-| 1.05 | Aggregates | – | Not Started | – |
-| 1.06 | Cement | – | Not Started | – |
+| 1.05 | Aggregates | 2026-12-24 (introduction only) | Not Started | – |
+| 1.06 | Cement | 2026-12-24 (Concrete Technology Classes 1–3) | Currently Learning | 2026-12-24 |
 | 1.07 | Timber | – | Not Started | – |
 | 1.08 | Recycled materials | – | Not Started | – |
 | 1.09 | Modern materials: glass, plastic, FRP, ceramic | – | Not Started | – |
-| 1.10 | Concrete: properties and testing | 2026-12-24 (Concrete Technology started; exact topics pending) | Currently Learning | 2026-12-24 |
+| 1.10 | Concrete: properties and testing | 2026-12-24 (Class 1, introduction) | Currently Learning | 2026-12-24 |
 | 1.11 | Concrete mix design | – | Not Started | – |
-| 1.12 | Admixtures | – | Not Started | – |
+| 1.12 | Admixtures | 2026-12-24 (introduction only) | Not Started | – |
 | 1.13 | Self-compacting concrete | – | Not Started | – |
 | 1.14 | Steel (as construction material) | – | Not Started | – |
 | 1.15 | Stone masonry | – | Not Started | – |

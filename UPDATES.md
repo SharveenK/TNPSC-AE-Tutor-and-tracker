@@ -4,9 +4,12 @@ _Last Updated: 2026-12-24_ · [🏠 Home](README.md) · [Change record](CHANGELO
 
 Newest first. New updates go here, not on the home page.
 
-### 2026-12-24, Concrete Technology started
+### 2026-12-24, Concrete Technology Classes 1 to 3
 
-- New class subject: Concrete Technology, in [Unit 1](01_Subjects/Unit_01_Building_Materials_and_Construction/README.md). 1.10 Concrete: properties and testing moved to Currently Learning. Notes will follow from the class PDF
+- New subject in Unit 1: [Class 1: ingredients and cement manufacture](01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2: oxides, gypsum, Bogue's compounds](01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3: hydration, fineness, setting, grades](01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md)
+- [Short notes](14_Short_Notes/Unit_01_Concrete_Technology.md), [formulas F1.1–F1.7](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md), [important values](03_Important_Values/Unit_01_Building_Materials_Values.md) and [63 class questions with 4 model numericals](11_PYQ_Collection/Unit_01_Concrete_Technology.md)
+- 1.06 Cement and 1.10 Concrete: properties and testing started (Currently Learning)
+- The Full notes and Formulas menus now open a list of units
 
 ### 2026-12-24, website redesign
 

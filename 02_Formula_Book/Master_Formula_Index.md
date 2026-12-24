@@ -1,11 +1,18 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-23_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-24_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
 | Unit | Topic | Formula name | File | Added |
 |---|---|---|---|---|
+| 1 | 1.06 Cement chemistry | F1.1 Calcination: CaO = 56% of pure CaCO₃ | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Cement chemistry | F1.2 LSF = (CaO − 0.7 SO₃) ÷ (2.8 SiO₂ + 1.2 Al₂O₃ + 0.65 Fe₂O₃) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Hydration | F1.3 Water = 0.23 C + 0.15 C = 0.38 C | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Hydration | F1.4 w/c ratio and Abrams' law S = A ÷ B^(w/c) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Hydration | F1.5 Heat Q = q × m (120 cal/g) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Fineness and strength | F1.6 S.S.A. = area ÷ mass = 6 ÷ (ρ d) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Fineness and strength | F1.7 Cube strength f = P ÷ A (A ≈ 5000 mm²) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
 | 10 | 10.11 Estimating basics | F10.1 Cost = Area × Rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Taking off quantities | F10.2 Volume / area / running metre / Nos | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Analysis of rates | F10.3 Rate per unit = (materials + labour + profit) ÷ qty | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |
