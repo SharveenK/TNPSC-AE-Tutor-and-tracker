@@ -174,3 +174,6 @@
 - Flags: key C₃S for "14 to 28 days"; lime effect line on a Class 2 slide; IS 10262 printed for OPC grades; calcination vs clinkering temperature; gypsum 2–3% vs 2–5%.
 - Menu: Full notes and Formulas open a unit list instead of Unit 10 only.
 - Daily log (24 Dec), class links, PDF index, syllabus, progress and revision trackers updated.
+
+## 2026-12-25 (24 Dec log completed)
+- Daily log for 24 Dec completed: 1 hour of independent study done, no doubts. No revision step ticked, because no recall has been checked yet.
