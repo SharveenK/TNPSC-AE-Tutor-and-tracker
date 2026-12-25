@@ -177,3 +177,6 @@
 
 ## 2026-12-25 (24 Dec log completed)
 - Daily log for 24 Dec completed: 1 hour of independent study done, no doubts. No revision step ticked, because no recall has been checked yet.
+
+## 2026-12-25 (Saturday test)
+- Added the evaluated Saturday weekly test for 26 Dec (taken early on 25 Dec, 28/50) and its weak points note. Updated the test indexes, daily log, progress and revision trackers.

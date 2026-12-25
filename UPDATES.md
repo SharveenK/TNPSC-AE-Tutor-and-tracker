@@ -1,8 +1,13 @@
 # Update history
 
-_Last Updated: 2026-12-24_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
+_Last Updated: 2026-12-25_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
 
 Newest first. New updates go here, not on the home page.
+
+### 2026-12-25, Saturday test (taken early)
+
+- [Saturday weekly test, 26 Dec](06_Weekly_Tests/Saturday/2026-12-26_Weekly_Test.md): **28/50 (56%)** on Estimating Classes 12–15 and Concrete Technology Classes 1–3. All 9 unanswered questions are numericals
+- [Weak points note](04_Weak_Topic_Revision/Saturday_Test_2026-12-26_Weak_Points.md): depreciation, capitalised value, rent, tender and contract, cement manufacture, with practice and answers
 
 ### 2026-12-24, Concrete Technology Classes 1 to 3
 

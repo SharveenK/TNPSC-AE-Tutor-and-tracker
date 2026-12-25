@@ -1,6 +1,6 @@
 # Saturday Weekly Tests (50 MCQs)
 
-_Last Updated: 2026-12-20_ · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-25_ · [🏠 Home](../../README.md)
 
 Only this week's completed topics. Each test file holds questions, answer key, my answers, score, topic analysis and mistakes.
 
@@ -10,3 +10,4 @@ Only this week's completed topics. Each test file holds questions, answer key, m
 |---|---|---|---|---|
 | 2026-12-12 | Unit 10 Estimating Class 1 (30 MCQs) | 27/30 | 90% (Strong) | [Test](2026-12-12_Weekly_Test.md) |
 | 2026-12-19 | Unit 10 Estimating Classes 2–11 (50 MCQs) | 45/50 | 90% (Strong) | [Test](2026-12-19_Weekly_Test.md) |
+| 2026-12-26 (taken 2026-12-25) | Unit 10 Estimating Classes 12–15, Unit 1 Concrete Technology Classes 1–3 (50 MCQs), Clue button | 28/50 (13 wrong, 9 not answered) | 56% (Weak) | [Test](2026-12-26_Weekly_Test.md) |
