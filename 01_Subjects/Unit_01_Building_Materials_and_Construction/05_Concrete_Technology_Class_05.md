@@ -8,7 +8,7 @@ _Last Updated: 2026-12-29_ · [Unit 1](README.md) · [🏠 Home](../../README.md
 **Syllabus topics:** 1.06 Cement
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
 **Previous:** [Class 4 – types of cement](04_Concrete_Technology_Class_04.md)
-**Related:** [Formulas](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) · [Important values](../../03_Important_Values/Unit_01_Building_Materials_Values.md) · [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md)
+**Related:** [Mind map](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#106-tests-on-cement-mind-map-and-table) · [Formulas](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) · [Important values](../../03_Important_Values/Unit_01_Building_Materials_Values.md) · [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md)
 
 ---
 

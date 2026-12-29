@@ -104,6 +104,8 @@ Full notes: [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction
 
 ## 1.06 Types of cement
 
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#106-types-of-cement-mind-map-and-table).
+
 | Cement | IS | Key point | Best use |
 |---|---|---|---|
 | OPC | 269 | Gypsum 2–3% | Buildings |
@@ -139,6 +141,8 @@ Full notes: [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction
 Full notes: [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md)
 
 ## 1.06 Tests on cement
+
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#106-tests-on-cement-mind-map-and-table).
 
 - **Field:** greenish grey, cool, smooth, no lumps, floats briefly then sinks.
 

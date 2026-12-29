@@ -187,3 +187,7 @@
 - Checked with the BIS compendium of cement standards, IS 12600:1989, IS 4031 Parts 1, 3 and 4, IS 650:1991.
 - Flags: soundness 5 mm on one slide (limit is 10 mm), 20 °C bath, 100 g sieve sample, "P + 3%", split cylinder shown for cement, 850/600 μ sand, "C₃A 35%" in high alumina cement, hydrophobic agents list, "76 mm" cube, low heat initial setting (60 min kept).
 - Daily log (29 Dec, and the planned absence 26–28 Dec), class links, PDF index, syllabus, progress and revision trackers updated.
+
+## 2026-12-29 (Mind maps and tables on the Formula page)
+- Unit 1 formula page: mind map, tables and setting time bars for types of cement; mind map and tables for tests on cement. Values are the same as in the Class 4 and 5 notes.
+- `portal.css` and `pdf_style.css`: styles for maps and bars. The new tables have three short columns, so they stay as tables on a phone.
