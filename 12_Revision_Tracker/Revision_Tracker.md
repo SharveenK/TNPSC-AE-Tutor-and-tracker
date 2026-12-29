@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-25_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-29_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -25,6 +25,8 @@ Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 
 | 1.06, 1.10 (CT1) | Ingredients, calcareous / argillaceous, calcination, manufacture (wet, semi-dry, dry), kiln, w/c, oxide % – [Concrete Class 1](../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) | 2026-12-24 | Due 2026-12-25 | 2026-12-27 | 2026-12-31 | 2027-01-23 | Weak (57%) | 2026-12-25 (recall) |
 | 1.06 (CT2) | Excess effects, soundness, gypsum, IS 269 limits, Bogue's compounds, types of cement – [Concrete Class 2](../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) | 2026-12-24 | Due 2026-12-25 | 2026-12-27 | 2026-12-31 | 2027-01-23 | Strong (83%) | 2026-12-25 (recall) |
 | 1.06 (CT3) | Hydration, 23 + 15 = 38%, fineness, setting times, flash / false set, OPC grades – [Concrete Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) | 2026-12-24 | Due 2026-12-25 | 2026-12-27 | 2026-12-31 | 2027-01-23 | Strong (86%) | 2026-12-25 (recall) |
+| 1.06 (CT4) | Types of cement: compounds, IS codes, uses, setting times 5 / 30 / 60 / 90 min / 3.5 h – [Concrete Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) | 2026-12-29 | Due 2026-12-30 | 2027-01-01 | 2027-01-05 | 2027-01-28 | – (not tested yet) | 2026-12-30 (recall) |
+| 1.06 (CT5) | Tests on cement: 90 μ, consistency, needles, test water 0.85P / 0.78P / P/4 + 3 / P/5 + 2.5, soundness 10 mm, briquette, 3.15 – [Concrete Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) | 2026-12-29 | Due 2026-12-30 | 2027-01-01 | 2027-01-05 | 2027-01-28 | – (not tested yet) | 2026-12-30 (recall) + water numericals |
 
 Classes 2–4 (2026-12-13), Class 5 (2026-12-14) Classes 6–7 (2026-12-15) and Class 8 (2026-12-16) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.
 
@@ -49,3 +51,5 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 **2026-12-24:** Concrete Technology (Unit 1, 1.10) started. Classes 1–3 learned (Day 0); new rows CT1, CT2, CT3. Day 1 recall for all three due 2026-12-25. Class 15 Day 1 recall is due today. Nothing ticked.
 
 **2026-12-25 Saturday weekly test (26 Dec test taken early, 28/50, 56%):** MCQ practice, not Day 1 recall, so no step is ticked. Sections: C12 50%, C13 38%, C14 38%, C15 50%, CT1 57% (all Weak, shorter gaps and extra practice); CT2 83%, CT3 86% (Strong, but learned only the day before). First job: Classes 13 and 14 depreciation and rent numericals. [Weak points](../04_Weak_Topic_Revision/Saturday_Test_2026-12-26_Weak_Points.md). I am away until Monday evening (2026-12-28), as told in the project on 2026-12-25.
+
+**2026-12-29:** Concrete Technology Classes 4 and 5 learned (Day 0); new rows CT4, CT5. Day 1 recall for both due 2026-12-30. Nothing ticked: 1 hour of study was reported, but no recall was checked. 26 to 28 Dec was a planned absence, so the steps due on those days are still pending.

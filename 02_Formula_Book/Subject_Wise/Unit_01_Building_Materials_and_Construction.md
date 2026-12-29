@@ -1,6 +1,6 @@
 # Formula Book – Unit 1: Building Materials and Construction Practices
 
-_Last Updated: 2026-12-24_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-29_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
 
 ## 1.06 Cement chemistry (Class 1)
 
@@ -131,4 +131,147 @@ _Last Updated: 2026-12-24_ · [Master index](../Master_Formula_Index.md) · [Uni
 | Heat of hydration | C₃A > C₃S > C₄AF > C₂S |
 | Rate of hydration | C₃A > C₄AF > C₃S > C₂S |
 
-Sources: [Class 1](../../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md)
+## 1.06 Types of cement (Class 4)
+
+### F1.8 Heat of hydration units
+
+**kJ/kg = cal/g × 4.186**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| cal/g | Heat per gram, class unit | cal/g |
+| kJ/kg | Heat per kilogram, code unit | kJ/kg |
+
+- **Use:** matching the class limits of low heat cement with the code limits.
+- **Conditions:** 1 cal = 4.186 J. J/g and kJ/kg are the same number.
+- **Example:** 65 cal/g × 4.186 = **272 kJ/kg** (7 days); 75 × 4.186 = **314 kJ/kg** (28 days). Both are the IS 12600 limits.
+- **Application:** choosing cement for dams and large rafts.
+- **Shortcut:** 65 → 75 cal/g goes with 272 → 314 kJ/kg.
+- **Watch out:** these are **maximum** limits, not minimum.
+
+## 1.06 Tests on cement (Class 5)
+
+### F1.9 Sieve residue ⭐
+
+**Residue % = W_r ÷ W × 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W_r | Mass left on the 90 micron sieve | g |
+| W | Mass of cement taken | g |
+
+- **Exam focus:** the teacher marked the 10% limit as a TNPSC point.
+- **Use:** checking fineness by sieving.
+- **Conditions:** 90 micron sieve. Class limits: OPC 10%, rapid hardening 5%, low heat 5%.
+- **Example (AI practice):** 100 g sample, 8 g residue → **8%**, passes for OPC.
+- **Application:** quick check of coarse particles.
+- **Shortcut:** with a 100 g sample, grams left = %.
+- **Watch out:** more residue means **coarser** cement. IS 4031 (Part 1):1996 uses 10 g.
+
+### F1.10 Blaine air permeability
+
+**S₂ ÷ S₁ = √(t₂ ÷ t₁)**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| S₁, S₂ | Specific surface of the reference and test cement | cm²/g (or m²/kg) |
+| t₁, t₂ | Time for the same volume of air to pass | s |
+
+- **Use:** comparing the fineness of two cements.
+- **Conditions:** same apparatus, bed porosity, density and temperature.
+- **Example (AI practice):** reference 2500 cm²/g takes 64 s; test cement takes 100 s → 2500 × 10/8 = **3125 cm²/g**.
+- **Application:** checks the OPC minimum of 2250 cm²/g.
+- **Shortcut:** 4 times the time = 2 times the surface.
+- **Watch out:** more time means **finer** cement.
+
+### F1.11 Standard consistency ⭐
+
+**P = W_w ÷ W_c × 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| P | Standard (normal) consistency | % |
+| W_w | Water that lets the plunger stop 5–7 mm from the bottom | g |
+| W_c | Mass of dry cement | g |
+
+- **Exam focus:** plunger 10 mm dia and 5–7 mm from the bottom are marked in class.
+- **Use:** base value for the water in all other cement tests.
+- **Conditions:** Vicat apparatus, 27 ± 2 °C. Usual range 25–35%.
+- **Example (AI practice):** 400 g cement needs 120 g water → **P = 30%**.
+- **Application:** first step in a cement testing lab.
+- **Shortcut:** with 400 g cement, P = grams of water ÷ 4.
+- **Watch out:** 5–7 mm from the bottom = 33–35 mm from the top.
+
+### F1.12 Water for each cement test ⭐
+
+**0.85 P · 0.78 P · (P/4 + 3)% · (P/5 + 2.5)%**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| 0.85 P | Setting time test | % of cement |
+| 0.78 P | Le Chatelier soundness test | % of cement |
+| P/4 + 3 | Compressive strength test | % of cement + sand |
+| P/5 + 2.5 | Tensile strength test | % of cement + sand |
+
+- **Exam focus:** the teacher gave this as the closing summary of the class.
+- **Use:** finding the water for a test after P is known.
+- **Conditions:** P in %. Mortar is 1:3 for both strength tests.
+- **Example (AI practice):** P = 30%. Setting, 400 g cement: 25.5% → **102 g**. Soundness, 100 g: 23.4% → **23.4 g**. Cube, 200 + 600 = 800 g: 10.5% → **84 g**. Briquette, 800 g: 8.5% → **68 g**.
+- **Application:** daily lab calculation.
+- **Shortcut:** compressive "4 and 3", tensile "5 and 2.5".
+- **Watch out:** for strength tests, multiply by **cement + sand**, not cement alone.
+
+### F1.13 Le Chatelier expansion ⭐
+
+**Expansion = L₂ − L₁**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| L₁ | Pointer distance after 24 h in water | mm |
+| L₂ | Pointer distance after 3 h boiling and cooling | mm |
+
+- **Exam focus:** 10 mm limit, and free lime only.
+- **Use:** checking soundness.
+- **Conditions:** OPC 33, 43, 53 limit **10 mm** (IS 269:2015). Autoclave limit 0.8%.
+- **Example (AI practice):** L₁ = 14 mm, L₂ = 22 mm → **8 mm**, sound.
+- **Application:** prevents delayed cracks in hardened concrete.
+- **Shortcut:** subtract, then compare with 10.
+- **Watch out:** Le Chatelier does not detect magnesia. Autoclave detects both.
+
+### F1.14 Tensile strength of cement (briquette)
+
+**f_t = P ÷ A**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| f_t | Direct tensile strength | N/mm² |
+| P | Load at failure | N |
+| A | Area at the neck, about 645 mm² (1 sq. inch) in the standard briquette | mm² |
+
+- **Use:** finding tensile strength of 1:3 cement mortar.
+- **Conditions:** failure at the neck. Class minimum: 2 N/mm² at 3 days, 2.5 N/mm² at 7 days.
+- **Example (AI practice):** 1,680 N on 645 mm² → **2.6 N/mm²**, meets the 7-day value.
+- **Application:** shows why concrete needs steel in tension.
+- **Shortcut:** tensile is about 10–15% of compressive strength.
+- **Watch out:** 2P ÷ πDL is the split test for a **concrete cylinder**. Neck area is a textbook value, not on the slide.
+
+### F1.15 Specific gravity of cement ⭐
+
+**G = W ÷ [(V₂ − V₁) × ρ_w]**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| G | Specific gravity | no unit |
+| W | Mass of cement added to the flask | g |
+| V₁, V₂ | Kerosene level before and after | mL (cm³) |
+| ρ_w | Density of water, 1 | g/cm³ |
+
+- **Exam focus:** 3.15 is marked as a TNPSC point.
+- **Use:** mix design and checking adulteration.
+- **Conditions:** Le Chatelier flask with kerosene, constant temperature.
+- **Example (AI practice):** 64 g raises the level from 0.5 to 20.8 mL → 64 ÷ 20.3 = **3.15**.
+- **Application:** absolute volume of cement in mix design.
+- **Shortcut:** 1 bag of 50 kg has a solid volume of 50 ÷ 3150 = 0.0159 m³.
+- **Watch out:** bulk density is 1440 kg/m³; solid particle density is 3150 kg/m³.
+
+Sources: [Class 1](../../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md)

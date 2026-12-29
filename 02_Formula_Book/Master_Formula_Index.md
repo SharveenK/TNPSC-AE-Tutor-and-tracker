@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-24_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-29_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -13,6 +13,14 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 1 | 1.06 Hydration | F1.5 Heat Q = q × m (120 cal/g) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
 | 1 | 1.06 Fineness and strength | F1.6 S.S.A. = area ÷ mass = 6 ÷ (ρ d) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
 | 1 | 1.06 Fineness and strength | F1.7 Cube strength f = P ÷ A (A ≈ 5000 mm²) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-24 |
+| 1 | 1.06 Types of cement | F1.8 Heat unit: kJ/kg = cal/g × 4.186 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.9 Sieve residue % = residue ÷ sample × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.10 Blaine: S ∝ √t | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.11 Consistency P = water ÷ cement × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.12 Test water: 0.85P, 0.78P, (P/4 + 3)%, (P/5 + 2.5)% | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.13 Le Chatelier expansion = L₂ − L₁ | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.14 Briquette tensile strength = load ÷ neck area | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.06 Tests on cement | F1.15 Specific gravity G = W ÷ (V₂ − V₁) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
 | 10 | 10.11 Estimating basics | F10.1 Cost = Area × Rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Taking off quantities | F10.2 Volume / area / running metre / Nos | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Analysis of rates | F10.3 Rate per unit = (materials + labour + profit) ÷ qty | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |

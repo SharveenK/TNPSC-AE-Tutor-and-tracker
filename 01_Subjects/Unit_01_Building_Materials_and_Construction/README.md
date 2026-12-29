@@ -1,6 +1,6 @@
 # Unit 1: Building Materials and Construction Practices
 
-_Last Updated: 2026-12-24_ · Exam weight: **20 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-1) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-29_ · Exam weight: **20 questions** · [Syllabus tracker](../../00_Syllabus/Syllabus_Tracker.md#unit-1) · [🏠 Home](../../README.md)
 
 **Current class subject: Concrete Technology** (started 2026-12-24).
 
@@ -13,8 +13,10 @@ Tanglish teaching notes, one file per class, in class order:
 | 1 | 2026-12-24 | Ingredients of concrete, cement raw materials and manufacture, wet / semi-dry / dry process, rotary kiln, aggregates, water, admixtures and concrete properties (introduction), w/c ratio, oxide composition | [Class 1](01_Concrete_Technology_Class_01.md) |
 | 2 | 2026-12-24 | Oxides and effect of excess, soundness, role of gypsum, IS 269 limits, Bogue's compounds, C₃S / C₂S proportions, types of cement by compound | [Class 2](02_Concrete_Technology_Class_02.md) |
 | 3 | 2026-12-24 | Hydration, water for hydration (23 + 15 = 38%), fineness, setting, flash and false set, grades of OPC (IS 269:2015), question discussion | [Class 3](03_Concrete_Technology_Class_03.md) |
+| 4 | 2026-12-29 | Types of cement (OPC, PPC, rapid hardening, low heat, sulphate resisting, slag, high alumina, quick setting, white, coloured, hydrophobic), IS codes, setting times, questions | [Class 4](04_Concrete_Technology_Class_04.md) |
+| 5 | 2026-12-29 | Tests on cement: field tests, fineness (sieve, Blaine), standard consistency, setting time, soundness, compressive and tensile strength, specific gravity, water for each test | [Class 5](05_Concrete_Technology_Class_05.md) |
 
-Quick links: [Short notes](../../14_Short_Notes/Unit_01_Concrete_Technology.md) · [Formulas F1.1–F1.7](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) · [Important values](../../03_Important_Values/Unit_01_Building_Materials_Values.md) · [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md)
+Quick links: [Short notes](../../14_Short_Notes/Unit_01_Concrete_Technology.md) · [Formulas F1.1–F1.15](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) · [Important values](../../03_Important_Values/Unit_01_Building_Materials_Values.md) · [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md)
 
 Syllabus topics that belong to Concrete Technology: 1.10 to 1.13, with 1.05 Aggregates and 1.06 Cement as the ingredients. 1.05 and 1.12 got only one or two introduction slides in Class 1, so they stay Not Started until they are taught properly.
 
@@ -37,7 +39,7 @@ Total Civil PDFs and full list: [PDF Downloads](../../13_PDF_Downloads/README.md
 | 1.03 | Stones | – | – | – | Not Started |
 | 1.04 | M-sand | – | – | – | Not Started |
 | 1.05 | Aggregates | [Class 1 (introduction)](01_Concrete_Technology_Class_01.md) | – | – | Not Started |
-| 1.06 | Cement | [Class 1](01_Concrete_Technology_Class_01.md) · [Class 2](02_Concrete_Technology_Class_02.md) · [Class 3](03_Concrete_Technology_Class_03.md) | [F1.1–F1.7](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md) | Currently Learning |
+| 1.06 | Cement | [Class 1](01_Concrete_Technology_Class_01.md) · [Class 2](02_Concrete_Technology_Class_02.md) · [Class 3](03_Concrete_Technology_Class_03.md) · [Class 4](04_Concrete_Technology_Class_04.md) · [Class 5](05_Concrete_Technology_Class_05.md) | [F1.1–F1.15](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md) | Currently Learning |
 | 1.07 | Timber | – | – | – | Not Started |
 | 1.08 | Recycled materials | – | – | – | Not Started |
 | 1.09 | Modern materials: glass, plastic, FRP, ceramic | – | – | – | Not Started |

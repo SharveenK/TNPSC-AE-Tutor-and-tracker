@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-24_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-29_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -36,3 +36,5 @@ _Will be updated when shared._
 | 2026-12-24 | 1 | Concrete Technology – Class 1 (Er. S. Sathish, VGO IAS Academy): ingredients of concrete, cement raw materials and manufacture, wet / semi-dry / dry process, rotary kiln, aggregates, water, admixtures and concrete properties (introduction), w/c ratio, oxide composition | [YouTube live](https://youtube.com/live/xf9UVaYQ6kE?feature=share) | [Class 1 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) |
 | 2026-12-24 | 1 | Concrete Technology – Class 2 (Er. S. Sathish, VGO IAS Academy): oxides and effect of excess, soundness, role of gypsum, IS 269 limits, Bogue's compounds, C₃S / C₂S proportions, types of cement by compound | [YouTube live](https://youtube.com/live/RRAh8qEgAOA?feature=share) | [Class 2 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) |
 | 2026-12-24 | 1 | Concrete Technology – Class 3 (Er. S. Sathish, VGO IAS Academy): hydration, water for hydration (23 + 15 = 38%), fineness, setting, flash and false set, grades of OPC (IS 269:2015), question discussion | [YouTube live](https://youtube.com/live/4IsuO3RcVrw?feature=share) | [Class 3 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) |
+| 2026-12-29 | 1 | Concrete Technology – Class 4 (Er. S. Sathish, VGO IAS Academy): types of cement (OPC, PPC, rapid hardening, low heat, sulphate resisting, slag, high alumina, quick setting, white, coloured, hydrophobic), IS codes, setting times, questions | [YouTube live](https://youtube.com/live/AmYzbu15sKE?feature=share) | [Class 4 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) |
+| 2026-12-29 | 1 | Concrete Technology – Class 5 (Er. S. Sathish, VGO IAS Academy): tests on cement: field tests, fineness (sieve, Blaine), standard consistency, setting time, soundness, compressive and tensile strength, specific gravity, water for each test | [YouTube live](https://youtube.com/live/8fwhATRMP9w?feature=share) | [Class 5 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) |

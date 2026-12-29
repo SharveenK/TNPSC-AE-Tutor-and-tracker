@@ -180,3 +180,10 @@
 
 ## 2026-12-25 (Saturday test)
 - Added the evaluated Saturday weekly test for 26 Dec (taken early on 25 Dec, 28/50) and its weak points note. Updated the test indexes, daily log, progress and revision trackers.
+
+## 2026-12-29 (Concrete Technology Classes 4 and 5)
+- Read in full: CONCRETE TECHNOLOGY CLASS 4 (50 pages), CLASS 5 (39). Originals saved in parts in my private Google Drive; not committed here.
+- New: two class notes, formulas F1.8–F1.15, 26 important values, short notes for types and tests, 33 class questions (the numbers missing from Class 3 are now filled) and 10 AI model questions.
+- Checked with the BIS compendium of cement standards, IS 12600:1989, IS 4031 Parts 1, 3 and 4, IS 650:1991.
+- Flags: soundness 5 mm on one slide (limit is 10 mm), 20 °C bath, 100 g sieve sample, "P + 3%", split cylinder shown for cement, 850/600 μ sand, "C₃A 35%" in high alumina cement, hydrophobic agents list, "76 mm" cube, low heat initial setting (60 min kept).
+- Daily log (29 Dec, and the planned absence 26–28 Dec), class links, PDF index, syllabus, progress and revision trackers updated.
