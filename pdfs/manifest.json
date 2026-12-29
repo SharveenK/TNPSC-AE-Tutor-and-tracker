@@ -8,7 +8,7 @@
       "10.15",
       "10.16"
     ],
-    "hash": "866f81c333ad878ec14211ff37b6148c8eae5754cc79730933051ff285474361",
+    "hash": "6113bed5da88017be394accf2c85a2f697cd78604283fc88f2db8382f035563c",
     "last_updated": "2026-12-30"
   },
   "Total_Civil_Notes.pdf": {
@@ -23,7 +23,7 @@
       "10.15",
       "10.16"
     ],
-    "hash": "133deeb69c57c19cb7a527e211dac356db68b11a702dd1f96802649c5096d402",
+    "hash": "13a83d231fe8e08e4b6012cbd48af8c9b109672d923a26b15714b499e257663c",
     "last_updated": "2026-12-30"
   },
   "Unit_01_Building_Materials_and_Construction_Formula_Sheet.pdf": {
@@ -31,7 +31,7 @@
     "topics": [
       "1.06"
     ],
-    "hash": "6bc0e28b1f7334344aec981c762108c98189713913cdc87898f434c4460e51f2",
+    "hash": "0a6da9ffbaff68271e5223fd474dccd3bd3ccda97bbfbc3ea0952648a80fac66",
     "last_updated": "2026-12-30"
   },
   "Unit_01_Building_Materials_and_Construction_Notes.pdf": {
@@ -40,7 +40,7 @@
       "1.06",
       "1.10"
     ],
-    "hash": "6112a819508593c638499593cdc0f746ed25c6b0e1cd6d6dc6a61d3c32ed6bf8",
+    "hash": "19952d2617826da235c40d155a43c906a678752cada1ccceb9d4927933157b92",
     "last_updated": "2026-12-30"
   },
   "Unit_10_Project_Management_and_Estimation_Formula_Sheet.pdf": {
@@ -51,8 +51,8 @@
       "10.15",
       "10.16"
     ],
-    "hash": "8c112d8246cef789ff602d803bd930db9e9662b41a73f42f700b55579dfac9b3",
-    "last_updated": "2026-12-24"
+    "hash": "56bb68a4aefb33fe8d15c54b02ddd1a8091317b525992d9bc1543ff4c96c3f9e",
+    "last_updated": "2026-12-30"
   },
   "Unit_10_Project_Management_and_Estimation_Notes.pdf": {
     "title": "Unit 10: Project Management and Estimation – Notes",
@@ -64,7 +64,7 @@
       "10.15",
       "10.16"
     ],
-    "hash": "54e196750ae146a69992b3255c004bc1a761f504173ad7bcc0bfcbf63f85c4da",
-    "last_updated": "2026-12-24"
+    "hash": "105f039d7de5ee6c34fb8831bc925e4685501cf294c6d8f08e76f637459b7bb9",
+    "last_updated": "2026-12-30"
   }
 }
