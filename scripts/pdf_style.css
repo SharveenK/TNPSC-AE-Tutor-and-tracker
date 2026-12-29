@@ -42,3 +42,16 @@ a { color: #155799; }
 hr { border: none; border-top: 1px solid #d0d7de; margin: 14px 0; }
 img { max-width: 100%; }
 header#title-block-header { display: none; }
+.map { margin: 10px 0; break-inside: avoid; page-break-inside: avoid; }
+.map ul { list-style: none; padding: 0; margin: 0; }
+.map p { margin: 0; }
+.map b { display: block; }
+.map > .root { background: #155799; color: #fff; padding: 6px 12px; text-align: center; border-radius: 4px; }
+.map > ul { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; margin-top: 10px; }
+.map > ul > li { break-inside: avoid; }
+.map > ul > li > p { background: #e8f5ee; padding: 5px 10px; border-radius: 4px; }
+.map ul ul { margin-left: 10px; border-left: 2px solid #159957; }
+.map ul ul li { padding: 5px 0 0 10px; }
+.span p { display: flex; flex-wrap: wrap; justify-content: space-between; margin: 0 0 6px; break-inside: avoid; }
+.span p > i { flex: 0 0 100%; display: block; background: #eef2f6; }
+.span i i { height: 9px; background: #155799; display: block; }

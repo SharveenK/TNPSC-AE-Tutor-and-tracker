@@ -2,6 +2,8 @@
 
 _Last Updated: 2026-12-29_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
 
+**Mind maps and tables:** [Types of cement](#106-types-of-cement-mind-map-and-table) · [Tests on cement](#106-tests-on-cement-mind-map-and-table)
+
 ## 1.06 Cement chemistry (Class 1)
 
 ### F1.1 Calcination of limestone
@@ -131,6 +133,46 @@ _Last Updated: 2026-12-29_ · [Master index](../Master_Formula_Index.md) · [Uni
 | Heat of hydration | C₃A > C₃S > C₄AF > C₂S |
 | Rate of hydration | C₃A > C₄AF > C₃S > C₂S |
 
+## 1.06 Types of cement: mind map and table
+
+<div class="map"><p class="root"><b>OPC = clinker + gypsum</b> Change one thing and you get another cement.</p><ul><li><p><b>Change the compounds</b> The kiln mix changes.</p><ul><li><b>Rapid hardening</b> C₃S up, finer. Road repair.</li><li><b>Low heat</b> C₂S up, C₃S and C₃A down. Dams.</li><li><b>Sulphate resisting</b> C₃A 5% or less. Sewers, canal lining.</li></ul></li><li><p><b>Add something</b> Mixed or ground with clinker.</p><ul><li><b>PPC</b> Pozzolana 15–35%. Dams, marine.</li><li><b>Slag</b> GGBS 25–70%. Marine.</li><li><b>Hydrophobic</b> Oleic acid 0.1–0.5%. Humid storage.</li><li><b>Coloured</b> Pigment 5–10%. Flooring.</li></ul></li><li><p><b>Reduce something</b> One ingredient is kept low.</p><ul><li><b>Quick setting</b> Less gypsum. Underwater, grouting.</li><li><b>White</b> Iron oxide 1% or less. Tile joints.</li></ul></li><li><p><b>Change the raw material</b> Not made from this clinker.</p><ul><li><b>High alumina</b> Limestone + bauxite, fused. Furnaces.</li></ul></li></ul></div>
+
+**What changes and where to use it**
+
+| Cement | What changes | Use |
+|---|---|---|
+| OPC | Clinker + gypsum 2–3% | Buildings |
+| PPC | Pozzolana 15–35% | Dams, marine |
+| Rapid hardening | C₃S up (60%), finer | Road repair |
+| Low heat | C₂S up; C₃S, C₃A down | Dams |
+| Sulphate resisting | C₃A 5% or less | Sewers, canals |
+| Slag | GGBS 25–70% | Marine works |
+| High alumina | Limestone + bauxite | Furnaces |
+| Quick setting | Less gypsum | Underwater |
+| White | Iron oxide 1% or less | Tile joints |
+| Coloured | Pigment 5–10% | Flooring |
+| Hydrophobic | Oleic acid 0.1–0.5% | Humid storage |
+
+**IS code and the number to remember**
+
+| Cement | IS code | Number |
+|---|---|---|
+| OPC | 269 | 2250 cm²/g |
+| PPC | 1489 | 15–35% |
+| Rapid hardening | 8041 | 3250 cm²/g; 16 MPa (1 day) |
+| Low heat | 12600 | 65 and 75 cal/g |
+| Sulphate resisting | 12330 | C₃A 5% |
+| Slag | 455 | 25–70% |
+| High alumina | 6452 | 30 MPa (1 day) |
+| White | 8042 | Iron oxide 1% |
+| Hydrophobic | 8043 | 0.1–0.5% |
+
+**Setting time: each bar runs from initial to final setting**
+
+<div class="span"><p><b>Quick setting</b> <span>5 min to 30 min</span><i><i style="margin-left:0.0%;width:31.6%"></i></i></p><p><b>OPC, RHC, PPC</b> <span>30 min to 10 h</span><i><i style="margin-left:31.6%;width:52.9%"></i></i></p><p><b>Low heat</b> <span>60 min to 10 h</span><i><i style="margin-left:43.9%;width:40.7%"></i></i></p><p><b>Masonry</b> <span>90 min to 24 h</span><i><i style="margin-left:51.0%;width:49.0%"></i></i></p><p><b>High alumina</b> <span>3.5 h to 5 h</span><i><i style="margin-left:66.0%;width:6.3%"></i></i></p></div>
+
+The time scale is squeezed, so compare start and end points, not bar lengths. High alumina **starts late but finishes fast**. Details: [Class 4](../../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md)
+
 ## 1.06 Types of cement (Class 4)
 
 ### F1.8 Heat of hydration units
@@ -148,6 +190,37 @@ _Last Updated: 2026-12-29_ · [Master index](../Master_Formula_Index.md) · [Uni
 - **Application:** choosing cement for dams and large rafts.
 - **Shortcut:** 65 → 75 cal/g goes with 272 → 314 kJ/kg.
 - **Watch out:** these are **maximum** limits, not minimum.
+
+## 1.06 Tests on cement: mind map and table
+
+<div class="map"><p class="root"><b>One cement sample</b> Group the lab tests by apparatus, not by name.</p><ul><li><p><b>Vicat apparatus</b> Same stand, three attachments.</p><ul><li><b>10 mm plunger</b> Consistency. Stops 5–7 mm from bottom.</li><li><b>1 mm square needle</b> Initial setting. Stops 5 mm from bottom.</li><li><b>Annular ring needle</b> Final setting. Ring leaves no mark.</li></ul></li><li><p><b>Le Chatelier</b> Same name, two tools.</p><ul><li><b>Mould</b> Soundness. 10 mm or less. Free lime only.</li><li><b>Flask</b> Specific gravity, with kerosene. 3.15.</li><li><b>Autoclave instead</b> Finds free lime and magnesia. 0.8% or less.</li></ul></li><li><p><b>1 : 3 mortar</b> Cement + Ennore sand.</p><ul><li><b>70.6 mm cube</b> Compressive strength. 3, 7, 28 days.</li><li><b>Briquette</b> Tensile strength. Breaks at the neck.</li></ul></li><li><p><b>Dry powder</b> Fineness, no water needed.</p><ul><li><b>90 micron sieve</b> Residue 10% or less for OPC.</li><li><b>Blaine air test</b> Surface area 2250 cm²/g or more for OPC.</li></ul></li></ul></div>
+
+**Test, apparatus and limit**
+
+| Test | Apparatus | Limit (OPC) |
+|---|---|---|
+| Fineness | 90 μ sieve | Residue 10% or less |
+| Fineness | Blaine | 2250 cm²/g or more |
+| Consistency | Vicat, 10 mm plunger | 5–7 mm from bottom |
+| Initial setting | Vicat, 1 mm needle | 30 min or more |
+| Final setting | Vicat, annular ring | 10 h or less |
+| Soundness | Le Chatelier mould | 10 mm or less |
+| Soundness | Autoclave | 0.8% or less |
+| Compressive | 70.6 mm cube | Grade at 28 days |
+| Tensile | Briquette mould | 2.5 MPa at 7 days |
+| Specific gravity | Le Chatelier flask | About 3.15 |
+
+**Water for each test, with P = consistency**
+
+| Test | Water | If P = 30% |
+|---|---|---|
+| Consistency | P | 30% of cement |
+| Setting time | 0.85 P | 25.5% of cement |
+| Soundness | 0.78 P | 23.4% of cement |
+| Compressive | (P/4 + 3)% | 10.5% of cement + sand |
+| Tensile | (P/5 + 2.5)% | 8.5% of cement + sand |
+
+Details: [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md)
 
 ## 1.06 Tests on cement (Class 5)
 
