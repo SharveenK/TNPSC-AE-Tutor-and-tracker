@@ -1,8 +1,8 @@
 # Unit 1 short notes: Concrete Technology
 
-_Last Updated: 2026-12-24_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-29_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/README.md) · [🏠 Home](../README.md)
 
-Covers Classes 1 to 3. Percentages are class or textbook values. Code values are marked with the code number.
+Covers Classes 1 to 5. Percentages are class or textbook values. Code values are marked with the code number.
 
 ## 1.10 Concrete basics
 
@@ -102,6 +102,68 @@ Full notes: [Class 2](../01_Subjects/Unit_01_Building_Materials_and_Construction
 
 Full notes: [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · Formulas [F1.1 to F1.7](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md)
 
+## 1.06 Types of cement
+
+| Cement | IS | Key point | Best use |
+|---|---|---|---|
+| OPC | 269 | Gypsum 2–3% | Buildings |
+| PPC | 1489 | Pozzolana <mark>15–35%</mark> | Dams, marine |
+| Rapid hardening | 8041 | C₃S 60%, 3250 cm²/g | Road repair |
+| Low heat | 12600 | C₂S up; C₃S, C₃A down | Dams |
+| Sulphate resisting | 12330 | C₃A <mark>5%</mark> or less | Sewers, canal lining |
+| Slag | 455 | GGBS 25–70% | Marine |
+| High alumina | 6452 | Limestone + bauxite | Furnaces |
+| Quick setting | – | Less gypsum | Underwater, grouting |
+| White | 8042 | Iron oxide 1% or less | Tile joints |
+| Coloured | – | Pigment 5–10% | Flooring |
+| Hydrophobic | 8043 | Oleic acid 0.1–0.5% | Humid storage |
+
+| Setting time | Initial | Final |
+|---|---|---|
+| Quick setting | 5 min | 30 min |
+| OPC, RHC, PPC | 30 min | 10 h |
+| Low heat | 60 min | 10 h |
+| Masonry | 90 min | 24 h |
+| High alumina | 3.5 h | 5 h |
+
+- RHC: 16 MPa at 1 day, 27 MPa at 3 days. High alumina: 30 MPa at 1 day.
+- Low heat limit: <mark>65 cal/g</mark> at 7 days, <mark>75 cal/g</mark> at 28 days.
+- Slag: lime 45%, silica 33%, alumina 10%.
+- Coloured cement names: Snowcem, Colocrete, Silvicrete. Chromium oxide **green**, cobalt **blue**.
+
+| Easy to confuse | First | Second |
+|---|---|---|
+| Rapid hardening and quick setting | Strength fast | Setting fast |
+| High alumina | Setting **slow** | Strength **fast** |
+
+Full notes: [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md)
+
+## 1.06 Tests on cement
+
+- **Field:** greenish grey, cool, smooth, no lumps, floats briefly then sinks.
+
+| Test | Apparatus | Result |
+|---|---|---|
+| Fineness | 90 μ sieve; Blaine | Residue 10% (OPC), 5% (RHC, low heat) |
+| Consistency | Vicat, 10 mm plunger | <mark>5–7 mm</mark> from bottom |
+| Initial setting | Vicat, 1 mm needle | 5 mm from bottom |
+| Final setting | Needle with annular ring | Ring leaves no mark |
+| Soundness | Le Chatelier mould | <mark>10 mm</mark> or less |
+| Compressive | 7.06 cm cube, 1:3 | 3, 7, 28 days |
+| Tensile | Briquette, 1:3 | 2 MPa (3 d), 2.5 MPa (7 d) |
+| Specific gravity | Le Chatelier **flask**, kerosene | <mark>3.15</mark> |
+
+**Water, with P = consistency:**
+
+<div class="rule"><div><b>0.85 P</b>Setting time</div><div><b>0.78 P</b>Soundness</div><div><b>(P/4 + 3)%</b>Compressive, of cement + sand</div><div><b>(P/5 + 2.5)%</b>Tensile, of cement + sand</div></div>
+
+- Le Chatelier: **free lime only**. Autoclave: **free lime + magnesia**, limit 0.8%.
+- Le Chatelier steps: 24 h in water, then 3 h boiling.
+- Standard sand: **Ennore** (IS 650).
+- Bulk density 1440 kg/m³, but solid density 3150 kg/m³.
+
+Full notes: [Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) · Formulas [F1.8 to F1.15](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md)
+
 ## Quick check
 
 Say the answer first, then open.
@@ -111,3 +173,7 @@ Say the answer first, then open.
 <details class="qa"><summary>Water for the chemical reaction only, and for complete hydration?</summary><p>23% and 38% of cement weight.</p></details>
 <details class="qa"><summary>Which cement for a dam, and which compound is high in it?</summary><p>Low heat cement. C₂S is high.</p></details>
 <details class="qa"><summary>225 m²/kg in cm²/g?</summary><p>2250 cm²/g.</p></details>
+<details class="qa"><summary>Rapid hardening or quick setting: which has less gypsum?</summary><p>Quick setting. Rapid hardening has more C₃S and is finer.</p></details>
+<details class="qa"><summary>Which cement for marine works, and for canal lining?</summary><p>Marine: blast furnace slag. Canal lining: sulphate resisting.</p></details>
+<details class="qa"><summary>Which test detects magnesia?</summary><p>Autoclave. Le Chatelier detects free lime only.</p></details>
+<details class="qa"><summary>P = 32%. Water for 800 g of 1:3 mortar for the cube test?</summary><p>32/4 + 3 = 11%; 800 × 0.11 = 88 g.</p></details>

@@ -1,8 +1,8 @@
 # PYQ Collection – Unit 1: Concrete Technology
 
-_Last Updated: 2026-12-24_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-29_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
-All questions are from the [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) PDF, with the class key. Stems are shortened. **No exam name or year is printed on the slides, so none of these is marked as a verified genuine PYQ.** Cover the answer column and try first.
+Questions 1 to 63 are from the [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) PDF and 64 to 96 from [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md), with the class key. Stems are shortened. **No exam name or year is printed on the slides, so none of these is marked as a verified genuine PYQ.** Cover the answer column and try first.
 
 ## Scanned exam-paper questions
 
@@ -21,7 +21,7 @@ Label: **Class-slide PYQ, year and source not verified**.
 
 ## Bilingual question set
 
-Label: **Class question set, source not verified**. Question 4 and questions 10 to 18 are not in the PDF.
+Label: **Class question set, source not verified**. Question 4 and questions 10 to 18 came in the Class 4 PDF: see 67 to 76 below.
 
 | # | Set no. | Question (short) | Answer |
 |---|---|---|---|
@@ -88,7 +88,7 @@ Label: **Class practice, not PYQs**. The slides are titled "TNPSC MCQs" but give
 | 62 | 39 | Maximum chloride for cement in prestressed concrete | 0.05% |
 | 63 | 40 | High loss on ignition indicates | Pre-hydrated or stale cement |
 
-## AI model questions (numerical)
+## AI model questions (numerical, Class 3)
 
 Label: **AI model question**. Work on paper, then open.
 
@@ -99,7 +99,83 @@ Label: **AI model question**. Work on paper, then open.
 
 <details><summary>Answers</summary><ol><li>Water = 0.50 × 300 = <b>150 litres</b>. Hydration needs 0.38 × 300 = 114 litres, so <b>36 litres</b> are extra.</li><li>1,80,000 ÷ 5000 = <b>36 N/mm²</b>. OPC 53 needs 37, so <b>no</b>. OPC 43 needs 33, so <b>yes</b>.</li><li>A = 280 m²/kg, B = 260 m²/kg. <b>A is finer.</b></li><li>2000 × 0.85 × 0.56 = <b>952 kg</b>.</li></ol></details>
 
+## Class 4: types of cement
+
+From the [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) PDF. Class 5 has no question slides.
+
+### Scanned exam-paper questions
+
+Label: **Class-slide PYQ, year and source not verified**.
+
+| # | Paper no. | Question (short) | Answer |
+|---|---|---|---|
+| 64 | 111 | Main advantage of PPC over OPC | Improved durability and resistance to chemical attack |
+| 65 | 115 | Admixture that slows hydration so that concrete stays workable longer | Retarders |
+| 66 | 158 | Mixture of calcium silicate and calcium aluminate in cement manufacture | Clinker |
+
+### Bilingual question set (the numbers missing from Class 3)
+
+Label: **Class question set, source not verified**.
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 67 | 4 | Constituents of blast furnace slag | 45% calcium oxide and 35% silica (class note gives silica 33%) |
+| 68 | 10 | High alumina cement is produced by fusing | Limestone and bauxite |
+| 69 | 11 | Colocrete is the commercial name of | Coloured cement |
+| 70 | 12 | Cement used for canal linings | Sulphate resisting |
+| 71 | 13 | Best cement for marine works | Blast furnace slag |
+| 72 | 14 | Cement for repair of roads | Rapid hardening |
+| 73 | 15 | Quick setting cement is obtained by | Reducing gypsum |
+| 74 | 16 | Cement used for dam construction | Low heat |
+| 75 | 17 | Cement recommended for underwater construction | Quick setting |
+| 76 | 18 | Portland cement from pure white chalk and clay, free from iron oxide | White cement |
+
+### Class MCQ set of 20
+
+Label: **Class practice, not PYQs**. The slides are titled "TNPSC Objective Questions" but give no exam or year.
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 77 | 1 | Compound giving early strength | C₃S |
+| 78 | 2 | Gypsum is added mainly to | Retard setting |
+| 79 | 3 | Minimum initial setting time of OPC | 30 minutes |
+| 80 | 4 | Maximum final setting time of OPC | 10 hours |
+| 81 | 5 | Major ingredient of OPC | Lime |
+| 82 | 6 | Compound that hydrates first | C₃A |
+| 83 | 7 | Cement preferred for a massive dam | Low heat |
+| 84 | 8 | Sulphate resisting cement has a low percentage of | C₃A |
+| 85 | 9 | Pozzolana content in fly ash based PPC | 15–35% |
+| 86 | 10 | Slag in slag cement comes from | Blast furnace |
+| 87 | 11 | Chief raw material of high alumina cement | Bauxite |
+| 88 | 12 | Cement suitable for furnace lining | High alumina |
+| 89 | 13 | Cement for underwater work in running water | Quick setting |
+| 90 | 14 | White cement must have very low | Iron oxide |
+| 91 | 15 | Green colour in cement is from | Chromium oxide |
+| 92 | 16 | Hydrophobic cement is made by adding | Oleic acid |
+| 93 | 17 | Compared with OPC, rapid hardening cement has | Higher fineness |
+| 94 | 18 | IS code for Portland slag cement | IS 455 |
+| 95 | 19 | Fineness of cement can be measured by | Blaine air permeability test |
+| 96 | 20 | Soundness of cement is tested using | Le Chatelier apparatus |
+
+## AI model questions: types and tests (Classes 4 and 5)
+
+Label: **AI model question**. Work on paper, then open.
+
+1. P = 28%. Find the water for the setting time test with 400 g of cement.
+2. P = 32%. A cube needs 200 g of cement and 600 g of sand. Find the water.
+3. P = 25%. Find the water for a tensile test with 800 g of cement and sand.
+4. Le Chatelier readings are 11 mm before and 23 mm after boiling. Is this OPC sound?
+5. 64 g of cement raises kerosene from 0.4 mL to 20.8 mL. Find the specific gravity.
+6. 100 g of rapid hardening cement leaves 7 g on the 90 micron sieve. Does it pass the class limit?
+7. Cement passes Le Chatelier but fails autoclave. Which constituent is suspected?
+8. A leaking tunnel needs sealing now, and a runway patch must open tomorrow. Which cement for each?
+9. In which soil and water condition is slag cement safer than sulphate resisting cement?
+10. Arrange by initial setting time: masonry, OPC, high alumina, quick setting, low heat.
+
+<details><summary>Answers</summary><ol><li>0.85 × 28 = 23.8%; 400 × 0.238 = <b>95.2 g</b>.</li><li>32/4 + 3 = 11%; 800 × 0.11 = <b>88 g</b>.</li><li>25/5 + 2.5 = 7.5%; 800 × 0.075 = <b>60 g</b>.</li><li>23 − 11 = 12 mm, more than 10 mm: <b>unsound</b>.</li><li>64 ÷ 20.4 = <b>3.14</b>.</li><li>7% is more than 5%: <b>no</b>.</li><li><b>Magnesia</b>. Le Chatelier detects only free lime.</li><li>Tunnel: <b>quick setting</b>. Runway: <b>rapid hardening</b>.</li><li>When <b>chlorides are also high</b>, as in sea water. Low C₃A holds less chloride, so steel is at more risk.</li><li>Quick setting (5 min), OPC (30), low heat (60), masonry (90), high alumina (3.5 h).</li></ol></details>
+
 ## Pattern in these questions
 
 - **Bogue's compounds** are asked most: early strength (C₃S), later strength (C₂S), flash set and heat (C₃A).
 - Next: **gypsum**, **23% and 38% water**, **unit of fineness** and **setting times**.
+- Types of cement: **use → cement** is the usual pattern (dam, marine, road repair, underwater, canal lining, furnace), then **which compound or ingredient changes**.

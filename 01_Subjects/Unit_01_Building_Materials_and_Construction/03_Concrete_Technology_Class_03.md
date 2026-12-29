@@ -1,13 +1,13 @@
 # Concrete Technology – Class 3 (Hydration, Fineness, Setting, Grades of OPC, Question Discussion)
 
-_Last Updated: 2026-12-24_ · [Unit 1](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-29_ · [Unit 1](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-24 (date reported) · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/4IsuO3RcVrw?feature=share)
 **Source:** class PDF "CONCRETE TECHNOLOGY CLASS 3" (60 pages, read in full; the PDF itself is private and not committed)
 **Class PDF:** [Part 1 (pages 1–9)](https://drive.google.com/file/d/1srvW-PhTWB1xtzzktFHtOkLM7rcZr6mf/view) · [Part 2 (pages 10–22)](https://drive.google.com/file/d/1vSN_oOAH9yEDOzMRjT24ow_L0nC30irE/view) · [Part 3 (pages 23–47)](https://drive.google.com/file/d/1-QeUWWDhtZSp9-5yYDOPFMl2kdGpmDGo/view) · [Part 4 (pages 48–60)](https://drive.google.com/file/d/141XXA_gpJW_cnCeGWrnTDpHKkA02NC7a/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 1.06 Cement
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 2 – oxides, gypsum, Bogue's compounds](02_Concrete_Technology_Class_02.md)
+**Previous:** [Class 2 – oxides, gypsum, Bogue's compounds](02_Concrete_Technology_Class_02.md) · **Next:** [Class 4 – types of cement](04_Concrete_Technology_Class_04.md)
 **Related:** [Formulas](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) · [Important values](../../03_Important_Values/Unit_01_Building_Materials_Values.md) · [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md)
 
 ---
@@ -138,7 +138,7 @@ Minimum compressive strength in MPa:
 
 **Storage:** cement powder storage time ↑ → strength ↓ (moisture-oda pre-hydrate aagum). Cement **paste** time ↑ → strength ↑. So "first in, first out" at site.
 
-**Tests named in the MCQs (details in a later class):** soundness → **Le Chatelier**; setting time → **Vicat**.
+**Tests named in the MCQs (details in [Class 5](05_Concrete_Technology_Class_05.md)):** soundness → **Le Chatelier**; setting time → **Vicat**.
 
 ## 7. Question discussion: what to learn
 

@@ -1,8 +1,13 @@
 # Update history
 
-_Last Updated: 2026-12-25_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
+_Last Updated: 2026-12-29_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
 
 Newest first. New updates go here, not on the home page.
+
+### 2026-12-29, Concrete Technology Classes 4 and 5
+
+- [Class 4: types of cement](01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) and [Class 5: tests on cement](01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md)
+- [Short notes](14_Short_Notes/Unit_01_Concrete_Technology.md), [formulas F1.8–F1.15](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md), [important values](03_Important_Values/Unit_01_Building_Materials_Values.md) and [33 class questions with 10 model questions](11_PYQ_Collection/Unit_01_Concrete_Technology.md#class-4-types-of-cement)
 
 ### 2026-12-25, Saturday test (taken early)
 

@@ -1,6 +1,6 @@
 # Important Values – Unit 1: Building Materials (Concrete Technology)
 
-_Last Updated: 2026-12-24_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-29_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
 "Code" = checked against the code values in the BIS compendium of cement standards. "Class" = classroom or textbook value.
 
@@ -32,5 +32,31 @@ _Last Updated: 2026-12-24_ · [Important Values index](README.md) · [🏠 Home]
 | Cement cube **7.06 cm**, mortar **1:3** | Class 3 | Class | Face = 50 cm² | Strength test | "Size of cement cube?" → 7.06 cm |
 | Portland cement patented by **Joseph Aspdin, 1824** | Class 3 | Class | – | Direct question | "Who patented it?" |
 | Density of plain concrete ≈ **2400 kg/m³** | Class 1 | Class | – | Self-weight | "Density of plain concrete?" |
+| Fineness: RHC ≥ **325 m²/kg** (3250 cm²/g); PPC 300; low heat 320 | IS 8041, IS 1489, IS 12600; Class 4 (RHC) | Code | RHC = OPC + 100 | Finer = faster | "Minimum fineness of rapid hardening cement?" → 3250 cm²/g |
+| RHC strength **16 MPa** at 1 day, **27 MPa** at 3 days | IS 8041; Class 4 | Code | 1 day RHC = 3 day OPC 33 | Early formwork removal | "1-day strength of RHC?" → 16 MPa |
+| RHC: C₃S about **60%** | Class 4 | Class | – | Early strength | "RHC is made by increasing?" → C₃S |
+| Low heat: ≤ **272 kJ/kg** (65 cal/g) at 7 days, ≤ **314 kJ/kg** (75 cal/g) at 28 days | IS 12600:1989; Class 4 | Code (cal/g is class) | 65, then +10 | Thermal cracks in dams | "Heat limit of low heat cement at 7 days?" → 65 cal/g |
+| Setting (initial / final): low heat **60 min / 10 h** | IS 12600:1989; Class 4 | Code (1989 text; the BIS compendium text reads 30 min, exam value 60) | 5, 30, 60, 90 | Order questions | "Initial setting of low heat cement?" → 60 min |
+| Setting: masonry cement **90 min / 24 h** | IS 3466; Class 4 | Code | 90 and a full day | Mortar needs long working time | "Final setting of masonry cement?" → 24 h |
+| Setting: quick setting cement **5 min / 30 min** | Class 4 | Class (TNPSC) | Final of QSC = initial of OPC | Underwater work | "Initial setting of quick setting cement?" → 5 min |
+| Setting: high alumina **3.5 h / 5 h** | Class 4 | Class (TNPSC); IS 6452 limits are 30 min and 10 h | Slow start, fast finish | Often mistaken as quick setting | "Final setting of high alumina cement?" → 5 h |
+| High alumina: 1-day strength ≥ **30 MPa**; alumina about 35–55% (IS minimum 32%) | IS 6452; Class 4 | Code; 35–55% is class | One day, thirty | Emergency repair, furnaces | "HAC is made from?" → limestone + bauxite |
+| Sulphate resisting: C₃A ≤ **5%**, 2C₃A + C₄AF ≤ **25%** | IS 12330; Class 2, 4 | Code | 5 × 5 = 25 | Sulphate soil, sewers | "C₃A limit in SRC?" → 5% |
+| PPC: fly ash **15–35%**; calcined clay 10–25% | IS 1489 Parts 1, 2; Class 4 (15–35%) | Code | – | Durability, low heat | "Fly ash in PPC?" → 15–35% |
+| Slag cement: GGBS **25–70%** | IS 455; Class 4 (older slide 25–65%) | Code | – | Marine works | "IS code for slag cement?" → IS 455 |
+| Blast furnace slag: lime **45%**, silica **33%**, alumina **10%** | Class 4 | Class (TNPSC); option in the question prints silica 35% | – | Direct question | "Constituents of slag?" → 45% lime, 35% silica |
+| White cement: iron oxide ≤ **1%** | IS 8042; Class 4 | Code | "No iron, no grey" | Decorative work | "White cement is low in?" → iron oxide |
+| Coloured cement: pigment **5–10%**; chromium oxide green, cobalt blue | Class 4 | Class | **C**obalt = sky **C**olour (blue) | Flooring | "Green colour is from?" → chromium oxide |
+| Hydrophobic: **0.1–0.5%** oleic or stearic acid | IS 8043; Class 4 | Code | Raincoat | Humid storage | "Hydrophobic cement is made by adding?" → oleic acid |
+| Sieve test: **90 μ**; residue OPC **10%**, RHC **5%**, low heat **5%** | Class 5; sieve size IS 4031 Part 1 | Sieve: code. Residue limits: class | 90 and 10 = 100 | Fineness | "Residue of OPC on 90 μ?" → 10% |
+| Consistency plunger: **10 mm** dia, stops **5–7 mm from bottom** (33–35 mm from top) | IS 4031 Part 4; Class 5 | Penetration: code. Dia: class | 5–7 bottom + 33–35 top = 40 | Base of all tests | "Plunger penetration from bottom?" → 5–7 mm |
+| Vicat mould **40 mm** high, 80 mm dia; moving rod **300 g** | Class 5 | Class | – | Apparatus question | "Height of Vicat mould?" → 40 mm |
+| Initial setting needle: **1 mm square**, stops about **5 mm** from bottom | IS 4031 Part 5 (5 ± 0.5 mm); Class 5 | Checked with a government training note; needle size is class | Needle 5, plunger 5–7 | Setting time | "Final setting uses?" → needle with annular ring |
+| Test water: **0.85P, 0.78P, (P/4 + 3)%, (P/5 + 2.5)%** | IS 4031 Part 3 (0.78P); Class 5 | 0.78P: code. 0.85P: training note. Others: class | 4 and 3, 5 and 2.5 | Lab numericals | "Water for soundness test?" → 0.78P |
+| Soundness: Le Chatelier ≤ **10 mm**, autoclave ≤ **0.8%** | IS 269:2015 (OPC 33, 43, 53); Class 5 (10 mm) | Code (OPC 43S, 53S: 5 mm) | Ten and point eight | Delayed cracking | "Maximum Le Chatelier expansion of OPC?" → 10 mm |
+| Le Chatelier: free lime **only**; autoclave: free lime **and magnesia** | Class 5 | Class (TNPSC) | **A**utoclave = **A**ll | Direct question | "Magnesia is detected by?" → autoclave |
+| Standard sand = **Ennore** sand; three equal grades from 2 mm to 90 μ | IS 650:1991; Class 5 (older 850/600 μ) | Code | – | Strength test | "Standard sand comes from?" → Ennore |
+| Tensile strength: **2 N/mm²** (3 days), **2.5 N/mm²** (7 days); 10–15% of compressive | Class 5 | Class | – | Briquette test | "Tensile test mould?" → briquette |
+| Specific gravity of cement **3.15** | Class 5 | Class (standard textbook value) | – | Mix design | "Specific gravity of cement?" → 3.15 |
 
-Notes: [Class 1](../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md)
+Notes: [Class 1](../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md)
