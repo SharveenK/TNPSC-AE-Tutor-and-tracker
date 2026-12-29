@@ -42,7 +42,7 @@ a { color: #155799; }
 hr { border: none; border-top: 1px solid #d0d7de; margin: 14px 0; }
 img { max-width: 100%; }
 header#title-block-header { display: none; }
-.map { margin: 10px 0; }
+.map { margin: 10px 0; break-inside: avoid; page-break-inside: avoid; }
 .map ul { list-style: none; padding: 0; margin: 0; }
 .map p { margin: 0; }
 .map b { display: block; }
