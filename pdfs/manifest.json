@@ -2,18 +2,20 @@
   "Total_Civil_Formula_Sheet.pdf": {
     "title": "Total Civil Formula Sheet",
     "topics": [
+      "1.05",
       "1.06",
       "10.11",
       "10.13",
       "10.15",
       "10.16"
     ],
-    "hash": "6113bed5da88017be394accf2c85a2f697cd78604283fc88f2db8382f035563c",
+    "hash": "fd9102e4170e2b35e1eb4209a2b25c6f7ad4a4aa20f8c63d477d1e74b9d149a5",
     "last_updated": "2026-12-30"
   },
   "Total_Civil_Notes.pdf": {
     "title": "Total Civil Notes",
     "topics": [
+      "1.05",
       "1.06",
       "1.10",
       "10.11",
@@ -23,24 +25,26 @@
       "10.15",
       "10.16"
     ],
-    "hash": "13a83d231fe8e08e4b6012cbd48af8c9b109672d923a26b15714b499e257663c",
+    "hash": "8fdd2edabb2eb63e0eb9e709430455f41985edb84fb4f4aba1a657962d5d0078",
     "last_updated": "2026-12-30"
   },
   "Unit_01_Building_Materials_and_Construction_Formula_Sheet.pdf": {
     "title": "Unit 1: Building Materials and Construction Practices – Formula Sheet",
     "topics": [
+      "1.05",
       "1.06"
     ],
-    "hash": "0a6da9ffbaff68271e5223fd474dccd3bd3ccda97bbfbc3ea0952648a80fac66",
+    "hash": "6ad46c33279680c58351b4559431ad216b2cd623324b607f46d3e065b84c32c1",
     "last_updated": "2026-12-30"
   },
   "Unit_01_Building_Materials_and_Construction_Notes.pdf": {
     "title": "Unit 1: Building Materials and Construction Practices – Notes",
     "topics": [
+      "1.05",
       "1.06",
       "1.10"
     ],
-    "hash": "19952d2617826da235c40d155a43c906a678752cada1ccceb9d4927933157b92",
+    "hash": "58ec2dce32ecd7e661d70f59e3a9a7c7abd96ece04fa1987a82394dfbf62f081",
     "last_updated": "2026-12-30"
   },
   "Unit_10_Project_Management_and_Estimation_Formula_Sheet.pdf": {
