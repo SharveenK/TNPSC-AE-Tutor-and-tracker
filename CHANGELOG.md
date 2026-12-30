@@ -201,3 +201,7 @@
 
 ## 2026-12-30 (Estimation and Concrete Test 1, paper ready)
 - Class combined test, 150 MCQs: question paper and discussion PDF saved in the private Drive folder and added to the PDF Index. Listed in Class Tests as not taken yet. No questions or answers are published here.
+
+## 2026-12-30 (Estimation and Concrete Test 1 evaluated, 141/150)
+- Test page, weak points note, class test index, daily log, progress and revision trackers updated. Five test PDFs saved in the private Drive folder Tests/Class Tests/2026-12-30.
+- Facts missing from my notes added: F10.55 hook length, F10.56 bent-up bar, belting method, clinker size. Source: the class discussion PDF.

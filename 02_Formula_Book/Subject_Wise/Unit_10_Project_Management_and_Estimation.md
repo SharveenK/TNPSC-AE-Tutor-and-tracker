@@ -1,6 +1,6 @@
 # Formula Book – Unit 10: Project Management and Estimation
 
-_Last Updated: 2026-12-24_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-30_ · [Master index](../Master_Formula_Index.md) · [🏠 Home](../../README.md)
 
 ## 10.11 Estimating basics
 
@@ -208,6 +208,27 @@ For one rectangular room (internal L_i × B_i): **L = 2 [(L_i + t) + (B_i + t)]*
 - **Example (AI practice):** 0.25 m³ of cement = 0.25 × 1440 = 360 kg = 360 ÷ 50 = **7.2 bags**.
 - **Watch out:** 0.035 m³, not 0.35 m³.
 - **Exam focus:** one-bag volume marked TNPSC in class.
+
+### F10.55 Bar length with U-hooks
+
+**L = l + 9d for each hook; two hooks: L = l + 18d**
+
+- **Symbols:** L = cutting length (m), l = straight length between the hook ends (m), d = bar diameter (m).
+- **Use:** mild steel bars with standard U-hooks in a bar bending schedule.
+- **Where 9d comes from (class):** 8d + 1d at each end.
+- **Example (AI practice):** l = 4 m, 10 mm bar, two hooks → 4 + 18 × 0.010 = **4.18 m**.
+- **Watch out:** 9d is for one hook, 18d for two. Change d to metres first.
+- **Exam focus:** class test question, 2026-12-30.
+
+### F10.56 Extra length of a 45° bent-up bar
+
+**Extra length = h/sin 45° − h/tan 45° = 1.414h − h = 0.42h (for each bend)**
+
+- **Symbols:** h = vertical distance between the bar's top and bottom levels (m).
+- **Use:** bent-up (cranked) bars in slabs and beams.
+- **Example (AI practice):** h = 300 mm, bent up at both ends → 2 × 0.42 × 300 = **252 mm**.
+- **Watch out:** 1.414h is the full sloping length, not the extra.
+- **Exam focus:** class test question, 2026-12-30.
 
 ### F10.15 Number of bricks
 

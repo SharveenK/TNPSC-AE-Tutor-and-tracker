@@ -4,6 +4,12 @@ _Last Updated: 2026-12-30_ · [🏠 Home](README.md) · [Change record](CHANGELO
 
 Newest first. New updates go here, not on the home page.
 
+### 2026-12-30, Estimation and Concrete Test 1
+
+- [Class test, 150 MCQs](06_Weekly_Tests/Class_Tests/2026-12-30_Estimation_Concrete_Test_1.md): **141/150 (94%, Strong)**. Concrete 47/50, Estimation 94/100
+- [Weak points note](04_Weak_Topic_Revision/Estimation_Concrete_Test_1_Weak_Points.md): declining balance, contract types, easement, autoclave limit, LSF, with practice and answers
+- New formulas F10.55 and F10.56 (hooks and bent-up bars) in the [Unit 10 formula sheet](02_Formula_Book/Subject_Wise/Unit_10_Project_Management_and_Estimation.md); belting method and clinker size added to the short notes
+
 ### 2026-12-30, Concrete Technology Classes 6 and 7
 
 - [Class 6: aggregates and moisture](01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) and [Class 7: bulking of sand](01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md)
