@@ -198,3 +198,6 @@
 - Checked with IS 2386 Parts 1 and 3 (1963).
 - Flags: bulking maximum 2–5% on one slide and 4–6% on others, bulking gone "above 8–10%", silt shown as fine aggregate, density gap 2600–3000 kg/m³, 10–15% flaky limit (class).
 - Daily log, class links, PDF index, syllabus, progress and revision trackers updated.
+
+## 2026-12-30 (Estimation and Concrete Test 1, paper ready)
+- Class combined test, 150 MCQs: question paper and discussion PDF saved in the private Drive folder and added to the PDF Index. Listed in Class Tests as not taken yet. No questions or answers are published here.
