@@ -1,8 +1,8 @@
 # Formula Book – Unit 1: Building Materials and Construction Practices
 
-_Last Updated: 2026-12-29_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-30_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
 
-**Mind maps and tables:** [Types of cement](#106-types-of-cement-mind-map-and-table) · [Tests on cement](#106-tests-on-cement-mind-map-and-table)
+**Mind maps and tables:** [Types of cement](#106-types-of-cement-mind-map-and-table) · [Tests on cement](#106-tests-on-cement-mind-map-and-table) · [Aggregates](#105-aggregates-mind-map-and-table) · [Bulking of sand](#105-bulking-of-sand-mind-map-and-table)
 
 ## 1.06 Cement chemistry (Class 1)
 
@@ -347,4 +347,160 @@ Details: [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction
 - **Shortcut:** 1 bag of 50 kg has a solid volume of 50 ÷ 3150 = 0.0159 m³.
 - **Watch out:** bulk density is 1440 kg/m³; solid particle density is 3150 kg/m³.
 
-Sources: [Class 1](../../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md)
+## 1.05 Aggregates: mind map and table
+
+<div class="map"><p class="root"><b>Aggregate = 70–80% of concrete</b> Inert filler. Group it in four ways.</p><ul><li><p><b>Size</b> The border is the 4.75 mm sieve.</p><ul><li><b>Fine</b> 75 micron to 4.75 mm. Sand, M-sand.</li><li><b>Coarse</b> 4.75 to 75 mm. RCC 20 mm, PCC 40 mm.</li><li><b>Cyclopean</b> Above 75 mm.</li><li><b>All-in</b> Fine and coarse together.</li></ul></li><li><p><b>Shape</b> It decides voids and grip.</p><ul><li><b>Rounded</b> Least voids, least cement, poor grip.</li><li><b>Irregular</b> In between.</li><li><b>Angular</b> Most voids, more cement, best grip.</li><li><b>Flaky</b> Thickness below 0.6 of mean size.</li><li><b>Elongated</b> Length above 1.8 of mean size.</li></ul></li><li><p><b>Density</b> It decides the use.</p><ul><li><b>Light</b> Pumice, cinder. Insulation.</li><li><b>Normal</b> Sand, gravel. RCC.</li><li><b>Heavy</b> Barytes, magnetite. Radiation shield.</li></ul></li><li><p><b>Source</b> Where it comes from.</p><ul><li><b>Natural</b> River sand, gravel.</li><li><b>Manufactured</b> Crushed stone, M-sand, slag.</li><li><b>Recycled</b> Old concrete.</li></ul></li></ul></div>
+
+**Voids by shape (class values)**
+
+<div class="span"><p><b>Rounded</b> <span>32–33%</span><i><i style="margin-left:0%;width:66%"></i></i></p><p><b>Irregular</b> <span>35–38%</span><i><i style="margin-left:0%;width:76%"></i></i></p><p><b>Angular</b> <span>38–40%</span><i><i style="margin-left:0%;width:80%"></i></i></p></div>
+
+More voids need more cement paste. Each bar is drawn to the upper value, with full width = 50%.
+
+**Four moisture conditions**
+
+| Condition | Pores / surface | Effect on mix |
+|---|---|---|
+| Oven dry | Empty / dry | Absorbs most water |
+| Air dry | Partly full / dry | Absorbs some water |
+| **SSD** | **Full / dry** | **No change** |
+| Wet | Full / wet | Adds water |
+
+Details: [Class 6](../../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md)
+
+## 1.05 Aggregates: moisture and shape (Class 6)
+
+### F1.16 Moisture content of aggregate ⭐
+
+**Moisture % = (W₂ − W₁) ÷ W₁ × 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W₁ | Oven-dry weight | g |
+| W₂ | Wet weight | g |
+
+- **Exam focus:** the teacher boxed this formula in class.
+- **Use:** finding the water already present in sand or jalli.
+- **Conditions:** dry in an oven at 100–110 °C to constant weight.
+- **Example (AI practice):** wet 525 g, dry 500 g → 25 ÷ 500 = **5%**.
+- **Application:** daily site check before batching.
+- **Shortcut:** wet weight = dry weight × (1 + moisture).
+- **Watch out:** divide by the **dry** weight, not the wet weight.
+
+### F1.17 Water absorption and free surface water
+
+**Absorption % = (W_SSD − W₁) ÷ W₁ × 100; free water % = total moisture % − absorption %**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W_SSD | Weight in saturated surface dry condition | g |
+| W₁ | Oven-dry weight | g |
+
+- **Use:** separating the water inside pores from the water on the surface.
+- **Conditions:** all percentages on oven-dry weight.
+- **Example (AI practice):** OD 1000 g, SSD 1010 g, site weight 1040 g → absorption 1%, total 4%, free water **3%**.
+- **Application:** only free water changes the w/c ratio.
+- **Shortcut:** a negative answer means the aggregate will **absorb** water from the mix.
+- **Watch out:** the slide names absorption but does not give this formula. It is the standard definition (IS 2386 Part 3).
+
+### F1.18 Mixing water correction ⭐
+
+**Water to add = W_d − f × A; wet aggregate to weigh = A × (1 + f)**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W_d | Design water | kg |
+| A | Aggregate weight on SSD basis | kg |
+| f | Free surface water, as a decimal | no unit |
+
+- **Use:** keeping the w/c ratio correct when aggregate is wet.
+- **Conditions:** f is taken on SSD weight. For dry aggregate, f is negative, so water is added.
+- **Example (AI practice):** W_d 180 kg, sand 700 kg, f = 3% → water 180 − 21 = **159 kg**, sand **721 kg**.
+- **Application:** batching plant correction after rain.
+- **Shortcut:** water removed = sand added, so the total weight does not change.
+- **Watch out:** wet aggregate means **deduct** water. The working is an addition; the slide states only the rule.
+
+### F1.19 Flaky and elongated limits ⭐
+
+**Flaky: t < 0.6 d_m · Elongated: L > 1.8 d_m**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| t | Thickness (least dimension) | mm |
+| L | Length (greatest dimension) | mm |
+| d_m | Mean size = average of passing and retained sieve | mm |
+
+- **Exam focus:** the teacher wrote both forms, 3/5 and 9/5.
+- **Use:** deciding whether a particle is flaky or elongated.
+- **Conditions:** not for sizes below 6.3 mm (IS 2386 Part 1). Index % = weight of such particles ÷ total weight × 100.
+- **Example (AI practice):** passes 20, retained 16 mm → d_m = 18; flaky if t < **10.8 mm**, elongated if L > **32.4 mm**.
+- **Application:** accepting jalli for concrete and roads.
+- **Shortcut:** 1.8 is 3 times 0.6.
+- **Watch out:** flaky uses **thickness**, elongated uses **length**.
+
+### F1.20 Angularity number
+
+**AN = 67 − 100 W ÷ (C × G) = voids % − 33**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W | Mean weight of aggregate in the cylinder | g |
+| C | Weight of water that fills the cylinder | g |
+| G | Specific gravity of the aggregate | no unit |
+
+- **Use:** measuring how angular an aggregate is.
+- **Conditions:** standard compaction, IS 2386 (Part 1). Rounded gravel has 33% voids and 67% solids.
+- **Example (AI practice):** W 4860 g, C 3000 g, G 2.7 → 67 − 60 = **7**.
+- **Application:** comparing workability of crushed aggregates.
+- **Shortcut:** 0 = rounded; usual range 0 to 11 (textbook).
+- **Watch out:** only the name is in the class PDF. The formula is from the code.
+
+## 1.05 Bulking of sand: mind map and table
+
+<div class="map"><p class="root"><b>Bulking needs water and air together</b> A thin water film keeps sand grains apart.</p><ul><li><p><b>When</b> Look at the voids.</p><ul><li><b>Dry sand</b> Only air. No bulking.</li><li><b>Moist sand</b> Water and air. Bulking, maximum at 4–6% moisture.</li><li><b>Saturated sand</b> Only water. No bulking.</li></ul></li><li><p><b>Why</b> Surface tension of water.</p><ul><li><b>Fine sand</b> More surface, more film, more bulking.</li><li><b>Coarse sand</b> Less surface, less bulking.</li></ul></li><li><p><b>Test</b> Cylinder, add water, stir.</p><ul><li><b>H₁</b> Moist height, bigger.</li><li><b>H₂</b> Saturated height, same as dry volume.</li><li><b>Divide by H₂</b> Never by H₁.</li></ul></li><li><p><b>Effect</b> Only in volume batching.</p><ul><li><b>Problem</b> Less real sand, lower strength.</li><li><b>Fix</b> Add extra volume, or batch by weight.</li></ul></li></ul></div>
+
+**Bulking by type of sand (class values)**
+
+<div class="span"><p><b>Fine</b> <span>20–40%</span><i><i style="margin-left:50%;width:50%"></i></i></p><p><b>Medium</b> <span>15–25%</span><i><i style="margin-left:37.5%;width:25%"></i></i></p><p><b>Coarse</b> <span>10–15%</span><i><i style="margin-left:25%;width:12.5%"></i></i></p></div>
+
+Each bar runs from the lower to the upper value, with full width = 40%.
+
+Details: [Class 7](../../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md)
+
+## 1.05 Bulking of sand (Class 7)
+
+### F1.21 Percentage bulking ⭐
+
+**Bulking % = (H₁ − H₂) ÷ H₂ × 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| H₁ | Height (or volume) of moist sand | mm (or mL) |
+| H₂ | Height (or volume) after full saturation | mm (or mL) |
+
+- **Exam focus:** the teacher starred this formula and wrote it a second time as (h − h′)/h′.
+- **Use:** field test of sand before volume batching.
+- **Conditions:** sand must be fully saturated and stirred. Saturated volume = dry volume (IS 2386 Part 3).
+- **Example (AI practice):** H₁ 200 mm, H₂ 160 mm → 40 ÷ 160 = **25%**.
+- **Application:** checking a sand load on site.
+- **Shortcut:** with a 200 mL start, bulking = 200/Y − 1.
+- **Watch out:** dividing by H₁ gives 20%, a common wrong option.
+
+### F1.22 Bulking factor and volume correction ⭐
+
+**Bulking factor = V_moist ÷ V_dry = 1 + b; V_moist = V_dry × (1 + b)**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| V_moist | Volume of moist sand to measure | L or m³ |
+| V_dry | Dry sand volume in the mix | L or m³ |
+| b | Bulking, as a decimal | no unit |
+
+- **Use:** finding how much moist sand to put in the box.
+- **Conditions:** volume batching only.
+- **Example (AI practice):** 1:2:4, 1 bag = 35 L, b = 25% → dry sand 70 L; measure 70 × 1.25 = **87.5 L**.
+- **Application:** farma box size on small sites.
+- **Shortcut:** need moist volume → multiply; need actual sand → divide.
+- **Watch out:** without correction, 70 L moist sand has only 70 ÷ 1.25 = 56 L, so the mix becomes 1:1.6:4.
+
+Sources: [Class 1](../../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) · [Class 6](../../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) · [Class 7](../../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md)

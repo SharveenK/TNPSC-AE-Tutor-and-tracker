@@ -191,3 +191,10 @@
 ## 2026-12-29 (Mind maps and tables on the Formula page)
 - Unit 1 formula page: mind map, tables and setting time bars for types of cement; mind map and tables for tests on cement. Values are the same as in the Class 4 and 5 notes.
 - `portal.css` and `pdf_style.css`: styles for maps and bars. The new tables have three short columns, so they stay as tables on a phone.
+
+## 2026-12-30 (Concrete Technology Classes 6 and 7)
+- Read in full: CONCRETE TECHNOLOGY CLASS 6 (52 pages), CLASS 7 (28). Originals saved in parts in my private Google Drive; not committed here.
+- New: two class notes, formulas F1.16–F1.22, two mind maps, 16 important values, short notes, 35 class questions and 10 AI model questions. 1.05 Aggregates is now Currently Learning.
+- Checked with IS 2386 Parts 1 and 3 (1963).
+- Flags: bulking maximum 2–5% on one slide and 4–6% on others, bulking gone "above 8–10%", silt shown as fine aggregate, density gap 2600–3000 kg/m³, 10–15% flaky limit (class).
+- Daily log, class links, PDF index, syllabus, progress and revision trackers updated.

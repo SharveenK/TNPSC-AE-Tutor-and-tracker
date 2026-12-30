@@ -1,8 +1,14 @@
 # Update history
 
-_Last Updated: 2026-12-29_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
+_Last Updated: 2026-12-30_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
 
 Newest first. New updates go here, not on the home page.
+
+### 2026-12-30, Concrete Technology Classes 6 and 7
+
+- [Class 6: aggregates and moisture](01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) and [Class 7: bulking of sand](01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md)
+- Formula page: mind maps for [aggregates](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#105-aggregates-mind-map-and-table) and [bulking of sand](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#105-bulking-of-sand-mind-map-and-table), and formulas F1.16–F1.22
+- [Short notes](14_Short_Notes/Unit_01_Concrete_Technology.md), [important values](03_Important_Values/Unit_01_Building_Materials_Values.md) and [35 class questions with 10 model questions](11_PYQ_Collection/Unit_01_Concrete_Technology.md#class-6-and-7-tests-on-cement)
 
 ### 2026-12-29, Concrete Technology Classes 4 and 5
 

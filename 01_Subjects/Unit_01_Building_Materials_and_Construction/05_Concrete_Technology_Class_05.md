@@ -1,13 +1,13 @@
 # Concrete Technology – Class 5 (Tests on Cement)
 
-_Last Updated: 2026-12-29_ · [Unit 1](README.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-30_ · [Unit 1](README.md) · [🏠 Home](../../README.md)
 
 **Class:** 2026-12-29 (date reported) · Er. S. Sathish, VGO IAS Academy · [Class link](https://youtube.com/live/8fwhATRMP9w?feature=share)
 **Source:** class PDF "CONCRETE TECHNOLOGY CLASS 5" (39 pages, read in full; the PDF itself is private and not committed)
 **Class PDF:** [Part 1 (pages 1–14)](https://drive.google.com/file/d/1bZCQcL_CwYV7Ug4lCenWTd4WvGaI2oRS/view) · [Part 2 (pages 15–24)](https://drive.google.com/file/d/1JSgM0LbDLNorZfBSHHzhuHbS-CLxSLzH/view) · [Part 3 (pages 25–38)](https://drive.google.com/file/d/1dWTE8MTLmttQ3SYgsQ8Dcvvy0FlgKxeR/view) · [Part 4 (page 39)](https://drive.google.com/file/d/1xwmGsxjF6usPoOpSlGhT2y9QZBsHXvTL/view) (my private Google Drive, opens only with my account)
 **Syllabus topics:** 1.06 Cement
 **Status:** Currently Learning (attendance ≠ understanding; active recall pending)
-**Previous:** [Class 4 – types of cement](04_Concrete_Technology_Class_04.md)
+**Previous:** [Class 4 – types of cement](04_Concrete_Technology_Class_04.md) · **Next:** [Class 6 – aggregates](06_Concrete_Technology_Class_06.md)
 **Related:** [Mind map](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#106-tests-on-cement-mind-map-and-table) · [Formulas](../../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md) · [Important values](../../03_Important_Values/Unit_01_Building_Materials_Values.md) · [Questions](../../11_PYQ_Collection/Unit_01_Concrete_Technology.md)
 
 ---
