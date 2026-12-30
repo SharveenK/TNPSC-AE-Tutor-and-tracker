@@ -1,8 +1,8 @@
 # PYQ Collection – Unit 1: Concrete Technology
 
-_Last Updated: 2026-12-29_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
-Questions 1 to 63 are from the [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) PDF and 64 to 96 from [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md), with the class key. Stems are shortened. **No exam name or year is printed on the slides, so none of these is marked as a verified genuine PYQ.** Cover the answer column and try first.
+Questions 1 to 63 are from the [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) PDF 64 to 96 from [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md), and 97 to 131 from [Class 6](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) and [Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md), with the class key. Stems are shortened. **No exam name or year is printed on the slides, so none of these is marked as a verified genuine PYQ.** Cover the answer column and try first.
 
 ## Scanned exam-paper questions
 
@@ -174,8 +174,77 @@ Label: **AI model question**. Work on paper, then open.
 
 <details><summary>Answers</summary><ol><li>0.85 × 28 = 23.8%; 400 × 0.238 = <b>95.2 g</b>.</li><li>32/4 + 3 = 11%; 800 × 0.11 = <b>88 g</b>.</li><li>25/5 + 2.5 = 7.5%; 800 × 0.075 = <b>60 g</b>.</li><li>23 − 11 = 12 mm, more than 10 mm: <b>unsound</b>.</li><li>64 ÷ 20.4 = <b>3.14</b>.</li><li>7% is more than 5%: <b>no</b>.</li><li><b>Magnesia</b>. Le Chatelier detects only free lime.</li><li>Tunnel: <b>quick setting</b>. Runway: <b>rapid hardening</b>.</li><li>When <b>chlorides are also high</b>, as in sea water. Low C₃A holds less chloride, so steel is at more risk.</li><li>Quick setting (5 min), OPC (30), low heat (60), masonry (90), high alumina (3.5 h).</li></ol></details>
 
+## Class 6 and 7: tests on cement
+
+Label: **Class practice, not PYQs**. The slides are a set of 50, "Tests on Cement", with no exam or year. Only these 35 are in the two PDFs. Missing: 4, 14, 15, 22, 26, 28, 30, 34, 36, 41, 42, 43, 45, 48 and 50.
+
+### From Class 6
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 97 | 1 | Colour of good cement in the field test | Uniform greenish grey |
+| 98 | 2 | A hand thrust into a bag of good cement feels | Cool |
+| 99 | 3 | Good cement rubbed between the fingers feels | Smooth |
+| 100 | 5 | A handful of good cement thrown into water will | Float briefly, then sink |
+| 101 | 6 | The fineness test mainly determines | Particle size and surface area |
+| 102 | 7 | IS sieve used in the dry sieving test | 90 μm |
+| 103 | 8 | Weight of cement taken for the sieve test | 100 g (class; IS 4031 Part 1:1996 uses 10 g) |
+| 104 | 9 | Maximum residue of OPC on the 90 μm sieve | 10% |
+| 105 | 10 | Duration of continuous sieving | 15 minutes (class) |
+| 106 | 11 | Blaine's air permeability test measures | Specific surface |
+| 107 | 12 | Unit of specific surface | m²/kg |
+| 108 | 13 | Minimum Blaine fineness of OPC | 225 m²/kg |
+| 109 | 16 | The normal consistency test is used to find | Water needed for standard paste |
+| 110 | 17 | Apparatus for normal consistency | Vicat apparatus |
+| 111 | 18 | Diameter of the Vicat plunger | 10 mm |
+| 112 | 19 | At normal consistency the plunger stops how far from the bottom | 5–7 mm (33–35 mm is from the top) |
+| 113 | 20 | Normal consistency of OPC usually lies between | 25–35% |
+| 114 | 21 | Cement taken for the consistency test | 400 g |
+| 115 | 23 | Standard laboratory temperature for cement tests | 27 ± 2 °C |
+| 116 | 24 | Water for the setting time test | 0.85 P |
+| 117 | 25 | Cross-section of the initial setting needle | 1 mm × 1 mm |
+| 118 | 27 | Minimum initial setting time of OPC | 30 minutes |
+
+### From Class 7
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 119 | 29 | The final setting attachment has a | 5 mm annular collar |
+| 120 | 31 | The soundness test detects | Volume expansion after setting |
+| 121 | 32 | The Le Chatelier method detects unsoundness due to | Free lime |
+| 122 | 33 | Water used in the Le Chatelier test | 0.78 P |
+| 123 | 35 | Maximum Le Chatelier expansion for OPC | 10 mm |
+| 124 | 37 | Side of the cube for cement compressive strength | 70.6 mm |
+| 125 | 38 | Cement to standard sand ratio for the strength test | 1 : 3 |
+| 126 | 39 | Water percentage for compressive strength mortar | P/4 + 3 |
+| 127 | 40 | Indian standard sand is obtained from | Ennore |
+| 128 | 44 | The specimen for the cement tensile test is called a | Briquette |
+| 129 | 46 | Water percentage for tensile test mortar (1:3) | P/5 + 2.5 |
+| 130 | 47 | Flask used for the specific gravity of cement | Le Chatelier flask |
+| 131 | 49 | Specific gravity of OPC is about | 3.15 |
+
+There are no class questions yet on aggregates or bulking, so the next set is AI-made.
+
+## AI model questions: aggregates and bulking (Classes 6 and 7)
+
+Label: **AI model question**. Work on paper, then open.
+
+1. Wet sand weighs 636 g and the same sand oven-dry weighs 600 g. Find the moisture content.
+2. Absorption of the sand in question 1 is 1.5%. Find the free surface water %.
+3. A mix needs 190 kg water and 650 kg SSD sand. The sand has 4% free water. Find the water to add and the wet sand to weigh.
+4. A particle passes 25 mm and is retained on 20 mm. It is 12 mm thick and 45 mm long. Is it flaky, elongated, both or neither?
+5. Moist sand stands at 260 mm. After saturation it settles to 200 mm. Find the bulking % and the bulking factor.
+6. For 1:1.5:3 with 2 bags of cement (35 L each), bulking is 20%. How much moist sand should be measured?
+7. In question 6, the mason measures the dry-sand volume in moist sand without correction. What is the actual cement : sand ratio?
+8. Two aggregates have 33% and 40% voids. Which needs more cement paste, and which has better interlocking?
+9. Sand is delivered after heavy rain and is fully under water. A student says bulking will be highest now. Is that right?
+10. Choose the aggregate: (a) X-ray room wall, (b) roof insulation, (c) high strength column.
+
+<details><summary>Answers</summary><ol><li>36 ÷ 600 = <b>6%</b>.</li><li>6 − 1.5 = <b>4.5%</b>.</li><li>Free water = 26 kg. Add <b>164 kg</b> water, weigh <b>676 kg</b> sand.</li><li>Mean 22.5 mm; limits 13.5 mm and 40.5 mm. 12 is less than 13.5 and 45 is more than 40.5: <b>both</b>.</li><li>60 ÷ 200 = <b>30%</b>, factor <b>1.30</b>.</li><li>Dry sand 1.5 × 70 = 105 L; × 1.2 = <b>126 L</b>.</li><li>105 ÷ 1.2 = 87.5 L for 70 L of cement: <b>1 : 1.25</b>.</li><li>The 40% one (angular) for <b>both</b>.</li><li><b>No.</b> Saturated sand has no air in its voids, so bulking is zero.</li><li>(a) <b>barytes or magnetite</b>, (b) <b>pumice, cinder or expanded clay</b>, (c) <b>angular crushed stone</b>.</li></ol></details>
+
 ## Pattern in these questions
 
 - **Bogue's compounds** are asked most: early strength (C₃S), later strength (C₂S), flash set and heat (C₃A).
 - Next: **gypsum**, **23% and 38% water**, **unit of fineness** and **setting times**.
 - Types of cement: **use → cement** is the usual pattern (dam, marine, road repair, underwater, canal lining, furnace), then **which compound or ingredient changes**.
+- Tests on cement: **apparatus → test** and the **four water formulas** repeat in every set.

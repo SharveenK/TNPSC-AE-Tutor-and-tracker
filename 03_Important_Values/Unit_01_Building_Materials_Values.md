@@ -1,8 +1,8 @@
 # Important Values – Unit 1: Building Materials (Concrete Technology)
 
-_Last Updated: 2026-12-29_ · [Important Values index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [Important Values index](README.md) · [🏠 Home](../README.md)
 
-"Code" = checked against the code values in the BIS compendium of cement standards. "Class" = classroom or textbook value.
+"Code" = checked against the code values in the BIS compendium of cement standards or the IS code named in the row. "Class" = classroom or textbook value.
 
 | Value / fact | Source | Verified? | Mnemonic | Why it matters | Possible MCQ |
 |---|---|---|---|---|---|
@@ -58,5 +58,21 @@ _Last Updated: 2026-12-29_ · [Important Values index](README.md) · [🏠 Home]
 | Standard sand = **Ennore** sand; three equal grades from 2 mm to 90 μ | IS 650:1991; Class 5 (older 850/600 μ) | Code | – | Strength test | "Standard sand comes from?" → Ennore |
 | Tensile strength: **2 N/mm²** (3 days), **2.5 N/mm²** (7 days); 10–15% of compressive | Class 5 | Class | – | Briquette test | "Tensile test mould?" → briquette |
 | Specific gravity of cement **3.15** | Class 5 | Class (standard textbook value) | – | Mix design | "Specific gravity of cement?" → 3.15 |
+| Aggregates = **70–80%** of concrete volume | Class 6 | Class; books vary | – | Why aggregate quality matters | "Share of aggregate in concrete?" → 70–80% |
+| Fine **75 μ–4.75 mm**; coarse **4.75–75 mm**; cyclopean above **75 mm** | Class 6 | Class | 75 at both ends: μ and mm | Classification | "Lower size limit of fine aggregate?" → 75 μ |
+| Silt **2–75 μ**, clay below **2 μ** | Class 6 | Class | – | Harmful fines | "Size of clay?" → below 0.002 mm |
+| Aggregate use: **40 mm PCC, 20 mm RCC, 10 mm flooring** | Class 6 | Class | Half each time | Bar spacing | "Common size for RCC?" → 20 mm |
+| Voids: rounded **32–33%**, irregular **35–38%**, angular **38–40%** | Class 6 (books also 38–41% for angular) | Class | Rounder, fewer voids | Cement need | "Least voids?" → rounded |
+| Flaky: thickness < **0.6** mean; elongated: length > **1.8** mean | IS 2386 Part 1:1963; Class 6 | Code | 0.6 × 3 = 1.8 | Weak, less workable concrete | "Elongated if length exceeds?" → 1.8 times mean size |
+| Flakiness test not for sizes below **6.3 mm** | IS 2386 Part 1:1963 | Code | – | Test scope | "Flakiness index is not for sizes below?" → 6.3 mm |
+| Flaky particles allowed **10–15%** | Class 6; IS 383:2016 combined index 40% (from a code summary) | Class; code figure not opened | – | Accepting jalli | "Allowed flaky particles?" → 10–15% (class) |
+| Angularity number = voids % − **33**, range **0–11** | IS 2386 Part 1 (67 in the formula); range is textbook | Formula: code | 33 + 67 = 100 | Shape test | "Angularity number of rounded gravel?" → 0 |
+| Density: light < **1200**, normal **1200–2600**, heavy > **3000** kg/m³ | Class 6 | Class; books vary | – | Shielding, insulation | "Aggregate for radiation shielding?" → barytes |
+| Oven drying at **100–110 °C** | Class 6 | Class | Just above boiling | Moisture test | "Oven dry temperature?" → 100–110 °C |
+| **SSD**: pores full, surface dry | Class 6 | Class (standard definition) | Wiped sponge | Mix design basis | "Condition that neither absorbs nor gives water?" → SSD |
+| Maximum bulking at **4–6%** moisture (one slide 2–5%) | Class 7; Virtual Labs page | Class, cross-checked | – | Volume batching | "Bulking is maximum at moisture of?" → 4–6% |
+| Bulking: fine **20–40%**, medium **15–25%**, coarse **10–15%** | Class 7 | Class | Finer, fatter | Volume correction | "Which sand bulks most?" → fine |
+| Saturated sand volume = **dry sand volume** (bulking zero) | IS 2386 Part 3:1963; Class 7 | Code | No air, no bulking | Basis of field test | "Bulking of fully saturated sand?" → zero |
+| Bulking field test: damp sand to **200 mL** in a **250 mL** cylinder | IS 2386 Part 3:1963 | Code | – | Lab test | "Formula with settled level Y?" → (200 − Y)/Y × 100 |
 
-Notes: [Class 1](../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md)
+Notes: [Class 1](../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) · [Class 6](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) · [Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md)

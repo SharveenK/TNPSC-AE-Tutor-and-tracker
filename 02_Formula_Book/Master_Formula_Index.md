@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-29_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -21,6 +21,13 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 1 | 1.06 Tests on cement | F1.13 Le Chatelier expansion = L₂ − L₁ | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
 | 1 | 1.06 Tests on cement | F1.14 Briquette tensile strength = load ÷ neck area | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
 | 1 | 1.06 Tests on cement | F1.15 Specific gravity G = W ÷ (V₂ − V₁) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-29 |
+| 1 | 1.05 Moisture and shape | F1.16 Moisture % = (W₂ − W₁) ÷ W₁ × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Moisture and shape | F1.17 Absorption and free surface water | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Moisture and shape | F1.18 Mixing water correction = W_d − f A | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Moisture and shape | F1.19 Flaky t < 0.6 d_m, elongated L > 1.8 d_m | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Moisture and shape | F1.20 Angularity number = 67 − 100W ÷ (CG) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Bulking of sand | F1.21 Bulking % = (H₁ − H₂) ÷ H₂ × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Bulking of sand | F1.22 Moist volume = dry volume × (1 + b) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
 | 10 | 10.11 Estimating basics | F10.1 Cost = Area × Rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Taking off quantities | F10.2 Volume / area / running metre / Nos | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Analysis of rates | F10.3 Rate per unit = (materials + labour + profit) ÷ qty | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |

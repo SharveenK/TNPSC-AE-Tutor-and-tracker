@@ -1,8 +1,8 @@
 # Unit 1 short notes: Concrete Technology
 
-_Last Updated: 2026-12-29_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/README.md) · [🏠 Home](../README.md)
 
-Covers Classes 1 to 5. Percentages are class or textbook values. Code values are marked with the code number.
+Covers Classes 1 to 7. Percentages are class or textbook values. Code values are marked with the code number.
 
 ## 1.10 Concrete basics
 
@@ -168,6 +168,50 @@ See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_
 
 Full notes: [Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) · Formulas [F1.8 to F1.15](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md)
 
+## 1.05 Aggregates
+
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#105-aggregates-mind-map-and-table).
+
+- <dfn>Aggregate</dfn>: inert filler, <mark>70–80%</mark> of concrete volume.
+- Fine: 75 μ to <mark>4.75 mm</mark>. Coarse: 4.75 to 75 mm. Cyclopean: above 75 mm. All-in: both together.
+- 40 mm PCC · 20 mm RCC · 10 mm flooring.
+
+| Shape | Voids | Key point |
+|---|---|---|
+| Rounded | <mark>32–33%</mark> | Least cement, best workability, poor bond |
+| Irregular | 35–38% | In between |
+| Angular | 38–40% | More cement, best interlocking |
+
+- <dfn>Flaky</dfn>: **thickness** < <mark>0.6</mark> × mean size. <dfn>Elongated</dfn>: **length** > <mark>1.8</mark> × mean size.
+- Shape tests: flakiness index, elongation index, angularity number.
+- Heavy (**barytes, magnetite, hematite**): radiation shielding. Light (**pumice, cinder, expanded clay**): insulation.
+
+| Moisture state | Pores | Surface | Mix water |
+|---|---|---|---|
+| Oven dry | Empty | Dry | Add most |
+| Air dry | Partly full | Dry | Add some |
+| **SSD** | Full | Dry | No change |
+| Wet | Full | Wet | Deduct |
+
+- Moisture % = (wet − dry) ÷ **dry** × 100.
+
+Full notes: [Class 6](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md)
+
+## 1.05 Bulking of sand
+
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#105-bulking-of-sand-mind-map-and-table).
+
+- <dfn>Bulking</dfn>: increase in sand volume when slightly moist. Cause: **surface tension** of the water film.
+- V = Vs + Vv, Vv = Vw + Va. Bulking needs **water and air together**.
+
+<div class="rule"><div><b>Dry</b>No bulking.</div><div><b>Moist</b>Maximum at 4–6% moisture.</div><div><b>Saturated</b>No bulking. Volume = dry volume.</div></div>
+
+- Fine sand <mark>20–40%</mark>, medium 15–25%, coarse 10–15%.
+- Bulking % = (H₁ − H₂) ÷ **H₂** × 100. Bulking factor = moist ÷ dry volume.
+- Volume batching without correction: **less sand**, wrong mix, lower strength. Weight batching is preferred.
+
+Full notes: [Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md) · Formulas [F1.16 to F1.22](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md)
+
 ## Quick check
 
 Say the answer first, then open.
@@ -181,3 +225,7 @@ Say the answer first, then open.
 <details class="qa"><summary>Which cement for marine works, and for canal lining?</summary><p>Marine: blast furnace slag. Canal lining: sulphate resisting.</p></details>
 <details class="qa"><summary>Which test detects magnesia?</summary><p>Autoclave. Le Chatelier detects free lime only.</p></details>
 <details class="qa"><summary>P = 32%. Water for 800 g of 1:3 mortar for the cube test?</summary><p>32/4 + 3 = 11%; 800 × 0.11 = 88 g.</p></details>
+<details class="qa"><summary>Which shape needs the least cement, and why?</summary><p>Rounded. It has the least voids, 32–33%.</p></details>
+<details class="qa"><summary>What is SSD?</summary><p>Pores full of water, surface dry. It neither absorbs nor gives water.</p></details>
+<details class="qa"><summary>H₁ = 240 mm, H₂ = 200 mm. Bulking?</summary><p>40 ÷ 200 = 20%.</p></details>
+<details class="qa"><summary>Why does saturated sand not bulk?</summary><p>There is no air in the voids, so there is no surface tension film to hold grains apart.</p></details>

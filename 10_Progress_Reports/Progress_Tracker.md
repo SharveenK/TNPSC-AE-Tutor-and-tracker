@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-29_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -36,6 +36,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-23 | Estimating Class 15 | 10.13 (tender, notice, documents, EMD/SD, types of tender); 10.14 (e-tender basics); 10.16 (contract law basics, conditions, types of contract) | All three Not Started → Currently Learning (no recall check yet) |
 | 2026-12-24 | Concrete Technology Classes 1, 2, 3 (new subject, Unit 1) | 1.06 (cement: manufacture, oxides, gypsum, Bogue's compounds, hydration, fineness, setting, OPC grades); 1.10 (introduction); 1.05 and 1.12 (one or two slides only) | 1.06 and 1.10 Not Started → Currently Learning; 1.05, 1.12 stay Not Started (no recall check yet) |
 | 2026-12-29 | Concrete Technology Classes 4, 5 | 1.06 (types of cement; field and laboratory tests on cement) | 1.06 Currently Learning (no recall check yet) |
+| 2026-12-30 | Concrete Technology Classes 6, 7 | 1.05 (classification, shape, density, moisture conditions, bulking of sand); 1.06 (question practice on tests) | 1.05 Not Started → Currently Learning; 1.06 Currently Learning (no recall check yet) |
 
 ## Test score history
 
