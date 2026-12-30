@@ -1,6 +1,6 @@
 # Weak Topic Revision Notes
 
-_Last Updated: 2026-12-25_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
 
 Created only from real test performance. Each note: concept re-explained from basics, why my answer was wrong, correct approach, formulas/values, similar practice questions, previous mistakes, improvement after revision. Old mistakes are never deleted.
 
@@ -13,3 +13,4 @@ Created only from real test performance. Each note: concept re-explained from ba
 | 10.11/10.15 | Sunday test 20 Dec: lead 8 km vs 30 m **repeated**, material/labour split **repeated**, outgoings (income tax not an outgoing; sinking fund is) | 2026-12-20 | Formula/value confusion (repeat), memory | 95% (57/60) | [Note](Unit_10_Sunday_Test_2026-12-20_Weak_Points.md) |
 | 10.11/10.15 | Estimation Unit Test 2 (class test): capitalized value vs rental value, FAR → approximate cost, plaster one side with door (half deduction), abstract vs specification, plaster faces convention | 2026-12-21 | Conceptual, rule mix-up, memory | 90% (45/50) | [Note](Unit_10_Estimation_Unit_Test_2_Weak_Points.md) |
 | 10.15, 10.13, 10.16, 1.06 | Saturday test 26 Dec: depreciation and rent numericals (9 not answered), capitalised value **repeated**, value names (assessed, distress), EMD forfeiture, contract types, calcareous vs argillaceous, dry process | 2026-12-25 | Conceptual, skipped numericals, memory, misreading | 56% (28/50) | [Note](Saturday_Test_2026-12-26_Weak_Points.md) |
+| 10.15, 10.16, 1.06, 10.11 | Estimation and Concrete Test 1 (class test): straight line vs declining balance **repeated**, contract types **repeated**, easement vs lease, autoclave 0.8%, LSF; new facts: clinker size, U-hook 9d, bent-up 0.42h, belting method | 2026-12-30 | Conceptual (repeat), memory, new topic | 94% (141/150) | [Note](Estimation_Concrete_Test_1_Weak_Points.md) |

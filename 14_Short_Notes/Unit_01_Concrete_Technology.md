@@ -37,6 +37,7 @@ Full notes: [Class 1](../01_Subjects/Unit_01_Building_Materials_and_Construction
 | Calcination | 800–1000 °C |
 | Clinkering | <mark>1300–1500 °C</mark> (class); 1400–1500 °C (slide) |
 
+- Clinker leaves the kiln as **3 to 25 mm** nodules.
 - <dfn>Gypsum</dfn>, CaSO₄·2H₂O: <mark>2–3%</mark>, added at **final grinding**, **delays setting**.
 
 ## 1.06 Oxides

@@ -1,6 +1,6 @@
 # Unit 10 short notes: Estimation, valuation and contracts
 
-_Last Updated: 2026-12-24_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-30_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_10_Project_Management_and_Estimation/README.md) · [🏠 Home](../README.md)
 
 Most percentages here are class or textbook values, not IS code values. Code values are marked with the code number.
 
@@ -92,6 +92,7 @@ Full notes: [Class 4](../01_Subjects/Unit_10_Project_Management_and_Estimation/0
 
 - One cement bag: <mark>50 kg = 0.0347 m³ ≈ 35 litres</mark>. 1 m³ of cement = 28.8 bags.
 - Steel bar: **D²/162** kg per metre (D in mm). 10 mm = 0.617, 12 mm = 0.888, 16 mm = 1.58.
+- U-hook adds **9d** each; two hooks 18d. A 45° bent-up bar adds **0.42h** per bend.
 - Steel thumb rule, % of concrete volume: slab 0.6–1, beam 1–2, column 1–5, footing 0.5–0.8.
 - Conversions: 1 m³ = 1000 litres = 35.31 cu.ft · 1 m² = 10.764 sq.ft · 1 inch = 2.54 cm · 1 quintal = 100 kg.
 
@@ -205,7 +206,7 @@ Full notes: [Class 11](../01_Subjects/Unit_10_Project_Management_and_Estimation/
 | Depreciation method | Loss each year |
 |---|---|
 | Straight line | **Equal**: (C − S)/n |
-| Constant percentage | Fixed % of the **reducing** book value |
+| Constant percentage | Fixed % of the **reducing** book value (also called declining balance) |
 | Sinking fund | Fund grows with compound interest |
 | Sum of years' digits | Higher in the early years |
 
@@ -219,6 +220,7 @@ Full notes: [Class 11](../01_Subjects/Unit_10_Project_Management_and_Estimation/
 - <dfn>Sinking fund</dfn>: money saved regularly to replace the asset. Amount = cost − salvage value.
 - **Mortgagor** = owner who takes the loan. **Mortgagee** = lender. Loan is 50–70% of valuation, or ½ to ⅔ of capitalized value.
 - Building lease **99 or 999 years**. Occupational lease **35–40 years**.
+- <dfn>Belting method</dfn>: a **deep plot** is divided into strips from the road. Front belt gets the highest rate.
 - Easement: **dominant** owner enjoys the right. **Servient** owner's property is used.
 - Distress value is **lower** than market value. Assessed value is in the municipal register, for tax.
 

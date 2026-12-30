@@ -12,3 +12,7 @@ For the study assistant. This page is not shown on the website.
 4. In the private Drive folder "TNPSC AE Civil - Original Class PDFs", open `Tests/Saturday` or `Tests/Sunday`, create a folder named with the test date (`YYYY-MM-DD`) and upload the five PDFs. Turn off conversion to Google Docs (`disableConversionToGoogleType`), so they stay PDFs. Do not share the folder.
 5. Add the Drive folder link to the test page, then update the index page and the trackers.
 6. Say the files are saved only after the upload is confirmed.
+
+## Class tests
+
+Use the same five PDFs, saved in `Tests/Class Tests/<date>` in Drive. The class questions are copyrighted, so keep the full question table in a private file outside this repository and run the script on that. The page here has only short topic labels.

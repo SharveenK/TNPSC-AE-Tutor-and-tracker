@@ -82,3 +82,5 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 10 | 10.16 Contract | F10.52 Item rate: Σ measured quantity × rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
 | 10 | 10.16 Contract | F10.53 Cost plus: C(1 + p/100) or C + F | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
 | 10 | 10.13 Tender | F10.54 Cost = direct + indirect + profit | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-23 |
+| 10 | 10.11 Steel | F10.55 Bar with U-hooks: L = l + 9d per hook | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-30 |
+| 10 | 10.11 Steel | F10.56 45° bent-up bar: extra = 0.42h | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-30 |
