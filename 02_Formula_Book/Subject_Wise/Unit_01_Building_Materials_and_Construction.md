@@ -1,8 +1,8 @@
 # Formula Book – Unit 1: Building Materials and Construction Practices
 
-_Last Updated: 2026-12-30_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
+_Last Updated: 2026-12-31_ · [Master index](../Master_Formula_Index.md) · [Unit 10 formulas](Unit_10_Project_Management_and_Estimation.md) · [🏠 Home](../../README.md)
 
-**Mind maps and tables:** [Types of cement](#106-types-of-cement-mind-map-and-table) · [Tests on cement](#106-tests-on-cement-mind-map-and-table) · [Aggregates](#105-aggregates-mind-map-and-table) · [Bulking of sand](#105-bulking-of-sand-mind-map-and-table)
+**Mind maps and tables:** [Types of cement](#106-types-of-cement-mind-map-and-table) · [Tests on cement](#106-tests-on-cement-mind-map-and-table) · [Aggregates](#105-aggregates-mind-map-and-table) · [Bulking of sand](#105-bulking-of-sand-mind-map-and-table) · [Fresh concrete](#110-fresh-concrete-mind-map-and-table) · [Hardened concrete](#110-hardened-concrete-mind-map-and-table) · [Admixtures](#112-admixtures-mind-map-and-table)
 
 ## 1.06 Cement chemistry (Class 1)
 
@@ -503,4 +503,264 @@ Details: [Class 7](../../01_Subjects/Unit_01_Building_Materials_and_Construction
 - **Shortcut:** need moist volume → multiply; need actual sand → divide.
 - **Watch out:** without correction, 70 L moist sand has only 70 ÷ 1.25 = 56 L, so the mix becomes 1:1.6:4.
 
-Sources: [Class 1](../../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) · [Class 6](../../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) · [Class 7](../../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md)
+## 1.05 Fineness modulus (Class 8)
+
+### F1.23 Fineness modulus ⭐
+
+**FM = Σ (cumulative % retained) ÷ 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| FM | Fineness modulus, index of average size | no unit |
+| Cumulative % retained | % retained on that sieve and all bigger sieves | % |
+
+- **Exam focus:** the teacher marked the formula and the values 2.5–3 (sand) and 7 (coarse).
+- **Use:** comparing how coarse two aggregates are.
+- **Conditions:** standard sieves 80, 40, 20, 10, 4.75, 2.36, 1.18 mm, 600, 300, 150 μ.
+- **Example (class):** 5 + 15 + 35 + 60 + 85 + 95 = 295 → FM = **2.95**.
+- **Application:** accepting sand for a mix design.
+- **Shortcut:** higher FM = coarser.
+- **Watch out:** for coarse aggregate, add 100 for each smaller sieve where everything is already retained (usually +500).
+
+### F1.24 Fine aggregate needed for a required FM ⭐
+
+**x = (F₂ − F) ÷ (F − F₁) × 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| x | Fine aggregate as % of coarse aggregate | % by weight |
+| F₁, F₂ | FM of fine and of coarse aggregate | no unit |
+| F | Required FM of the mixed aggregate | no unit |
+
+- **Exam focus:** the teacher wrote TNPSC beside this formula.
+- **Use:** finding the sand to jalli ratio.
+- **Conditions:** F must lie between F₁ and F₂.
+- **Derivation:** F = (r F₁ + F₂) ÷ (r + 1) → r = (F₂ − F) ÷ (F − F₁).
+- **Example (AI practice):** 2.8, 7 and 5.4 → 1.6 ÷ 2.6 = **61.5%**.
+- **Application:** combining aggregates in mix design.
+- **Shortcut:** coarse gap on top, fine gap below.
+- **Watch out:** x is not a % of the total. Share in total = x ÷ (100 + x).
+
+## 1.10 Fresh concrete: mind map and table
+
+<div class="map"><p class="root"><b>Workability = easy to place without separating</b> Water content is the most important factor.</p><ul><li><p><b>Goes up with</b> Less friction.</p><ul><li><b>More</b> Water, cement, admixture.</li><li><b>Aggregate</b> Bigger, rounded, smooth, well graded.</li></ul></li><li><p><b>Goes down with</b> The three teacher marked.</p><ul><li><b>Time</b> Loss of slump.</li><li><b>Temperature</b> Water evaporates.</li><li><b>Aggregate-cement ratio</b> Less paste.</li></ul></li><li><p><b>Tests</b> Dry mix to wet mix.</p><ul><li><b>Vee-Bee</b> Very low. Seconds.</li><li><b>Compaction factor</b> Low. W₁ ÷ W₂, below 1.</li><li><b>Slump, Kelly ball</b> Medium. Field, mm.</li><li><b>Flow table</b> High. Spread %.</li></ul></li><li><p><b>Defects</b> What goes wrong.</p><ul><li><b>Segregation</b> Ingredients separate. Drop 1.5 m or less.</li><li><b>Bleeding</b> Water rises. Leaves laitance.</li><li><b>Harshness</b> Too few fines.</li><li><b>Plastic shrinkage</b> Evaporation beats bleeding.</li></ul></li></ul></div>
+
+**Recommended workability (class table)**
+
+| Workability | Slump, mm | Compaction factor | Vee-Bee, s |
+|---|---|---|---|
+| Very low | 0–25 | 0.75–0.80 | 20–10 |
+| Low | 25–50 | 0.80–0.85 | 10–5 |
+| Medium | 50–100 | 0.85–0.92 | 5–2 |
+| High | 100–150 | > 0.92 | 2–0 |
+
+**Production order:** batching → mixing → transporting → placing → compaction → finishing → curing
+
+Details: [Class 8](../../01_Subjects/Unit_01_Building_Materials_and_Construction/08_Concrete_Technology_Class_08.md) · [Class 9](../../01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md)
+
+## 1.10 Grades and fresh concrete (Classes 8 and 9)
+
+### F1.25 Nominal mix volumes from one bag
+
+**Sand = s × 35 L; coarse = c × 35 L for a mix 1 : s : c**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| s, c | Sand and coarse parts per part of cement | no unit |
+| 35 L | Volume of one 50 kg bag, box 27 × 27 × 48 cm | litres |
+
+- **Use:** site volume batching.
+- **Conditions:** dry sand. Add bulking for moist sand (F1.22). IS 456 allows nominal mix up to M20.
+- **Example (AI practice):** M20, 1:1.5:3 → sand **52.5 L**, coarse **105 L**.
+- **Application:** number of gauge boxes per bag.
+- **Shortcut:** 1 box = 1 bag.
+- **Watch out:** M10 1:3:6, M15 1:2:4, M20 1:1.5:3, M25 1:1:2.
+
+### F1.26 Target mean strength ⭐
+
+**f_m = f_ck + 1.65 σ**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| f_m | Target mean strength at 28 days | N/mm² |
+| f_ck | Characteristic strength | N/mm² |
+| σ | Standard deviation | N/mm² |
+
+- **Exam focus:** the teacher boxed this formula.
+- **Use:** first step of mix design.
+- **Conditions:** 1.65 is for **5%** results allowed to fall below f_ck, normal distribution.
+- **Example (AI practice):** M25, σ = 4 → 25 + 6.6 = **31.6 N/mm²**.
+- **Application:** why a plant makes stronger concrete than the grade.
+- **Shortcut:** better quality control → smaller σ → less cement.
+- **Watch out:** always plus, never minus.
+
+### F1.27 Slump
+
+**Slump = 300 − height of concrete after lifting the cone**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| 300 | Height of the slump cone | mm |
+
+- **Use:** field check of every batch.
+- **Conditions:** cone 100 × 200 × 300 mm, rod 16 mm, 25 strokes per layer.
+- **Example (AI practice):** height 225 mm → slump **75 mm**, medium.
+- **Application:** accepting or rejecting an RMC truck.
+- **Shortcut:** zero slump means the height is still 300 mm.
+- **Watch out:** slump is the fall, not the remaining height.
+
+### F1.28 Compaction factor ⭐
+
+**CF = W₁ ÷ W₂**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| W₁ | Weight of partially compacted concrete | kg |
+| W₂ | Weight of fully compacted concrete, same cylinder | kg |
+
+- **Exam focus:** class MCQs ask the ratio, the medium value 0.92 and "low workability".
+- **Use:** low workability concrete.
+- **Conditions:** subtract the empty cylinder weight from both.
+- **Example (AI practice):** 11.4 ÷ 12.0 = **0.95**.
+- **Application:** stiff road concrete.
+- **Shortcut:** closer to 1 = more workable.
+- **Watch out:** always below 1.
+
+### F1.29 Flow percentage
+
+**Flow % = (D − D₀) ÷ D₀ × 100**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| D | Average spread diameter | cm |
+| D₀ | Base diameter of the mould, 25.4 (class) or 25 (IS 1199:1959) | cm |
+
+- **Use:** high workability concrete.
+- **Conditions:** 15 drops of 12.5 mm in 15 seconds.
+- **Example (AI practice):** D = 50.8, D₀ = 25.4 → **100%**.
+- **Application:** flowing concrete, segregation check.
+- **Shortcut:** spread twice the base = 100%.
+- **Watch out:** divide by the base, not by the spread.
+
+## 1.10 Hardened concrete: mind map and table
+
+<div class="map"><p class="root"><b>Is the hardened concrete strong enough?</b> Break a sample, or test without breaking.</p><ul><li><p><b>Break it</b> Destructive.</p><ul><li><b>Cube</b> 150 mm. P ÷ A. IS 516.</li><li><b>Split tensile</b> Cylinder lying down. 2P ÷ πLD. IS 5816.</li><li><b>Flexure</b> Beam 150 × 150 × 700. PL ÷ bd².</li></ul></li><li><p><b>Do not break it</b> NDT.</p><ul><li><b>UPV</b> Sound. L ÷ t. IS 13311 Part 1.</li><li><b>Rebound hammer</b> Surface hardness. IS 13311 Part 2.</li></ul></li><li><p><b>Break a little</b> Partly destructive.</p><ul><li><b>Core</b> 3 cores. Average 85%, each 75%.</li><li><b>Pull-out</b> Pull an embedded insert.</li></ul></li><li><p><b>Compare</b> Same concrete.</p><ul><li><b>Cube above cylinder</b> Cylinder is 0.8 of cube.</li><li><b>Tension</b> About 10% of compression.</li><li><b>Order</b> Compression, flexure, split tension.</li></ul></li></ul></div>
+
+| Quality | UPV, km/s | Rebound number (class) |
+|---|---|---|
+| Excellent / very good | > 4.5 | > 40 |
+| Good | 3.5–4.5 | 30–40 |
+| Medium / fair | 3.0–3.5 | 20–30 |
+| Doubtful / poor | < 3.0 | < 20 |
+
+Details: [Class 10](../../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md)
+
+## 1.10 Tests on hardened concrete (Class 10)
+
+### F1.30 Cube compressive strength ⭐
+
+**σ = P ÷ A**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| P | Failure load | N |
+| A | Loaded area, 150 × 150 = 22,500 | mm² |
+
+- **Exam focus:** size 150 mm, rate 140 kg/cm²/min, ±15%.
+- **Use:** proving the grade at 28 days.
+- **Conditions:** cured at 27 ± 2 °C; average of 3 cubes, each within ±15%.
+- **Example (AI practice):** 562.5 kN → **25 N/mm²**.
+- **Application:** cube register on every site.
+- **Shortcut:** 150 mm cube: strength = kN ÷ 22.5.
+- **Watch out:** cylinder strength ≈ 0.8 × cube strength.
+
+### F1.31 Split tensile strength ⭐
+
+**f_ct = 2P ÷ (π L D)**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| P | Splitting load | N |
+| L | Cylinder length, 300 | mm |
+| D | Cylinder diameter, 150 | mm |
+
+- **Exam focus:** the teacher starred this formula and the name Brazilian test.
+- **Use:** indirect tensile strength.
+- **Conditions:** cylinder horizontal, load along its full length, 1.2–2.4 N/mm²/min (IS 5816).
+- **Derivation:** broken face is a rectangle, A = L × D. A line load turns only 2/π (0.637) of P ÷ A into horizontal tension, so f_ct = (2/π) × P ÷ (L D). Full proof and pictures: [Class 10, section 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md#3-split-tensile-test--how-2pπld-comes).
+- **Example (AI practice):** P = 180 kN → 360000 ÷ 141372 = **2.55 N/mm²**.
+- **Application:** cracking of water tanks and pavements.
+- **Shortcut:** 150 × 300 cylinder: kN ÷ 70.7.
+- **Watch out:** area is L × D, not πD²/4.
+
+### F1.32 Flexural strength from the beam test ⭐
+
+**f = P L ÷ (b d²) for a > 200 mm; f = 3 P a ÷ (b d²) for a = 170 to 200 mm**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| P | Maximum load | N |
+| L | Span, 600 | mm |
+| b, d | Width and depth, 150 each | mm |
+| a | Crack to nearer support | mm |
+
+- **Exam focus:** beam size 150 × 150 × 700 mm, name "modulus of rupture".
+- **Use:** bending tension strength.
+- **Conditions:** two-point loading at third points, 150 mm beam. Discard if a < 170 mm (IS 516:1959).
+- **Derivation:** M = (P/2)(L/3) = PL/6; Z = bd²/6; f = M/Z = PL/bd².
+- **Example (AI practice):** P = 22.5 kN → **4.0 N/mm²**.
+- **Application:** concrete road slabs.
+- **Shortcut:** 150 mm beam, span 600: f = kN × 0.178.
+- **Watch out:** look at a before choosing the formula.
+
+### F1.33 Flexural strength from the grade ⭐
+
+**f_cr = 0.7 √f_ck**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| f_cr | Flexural strength | N/mm² |
+| f_ck | Characteristic cube strength | N/mm² |
+
+- **Exam focus:** the teacher wrote it three times.
+- **Use:** when there is no beam test (IS 456 cl. 6.2.2).
+- **Conditions:** both in N/mm².
+- **Example (AI practice):** M25 → 0.7 × 5 = **3.5 N/mm²**.
+- **Application:** cracking moment in RCC design.
+- **Shortcut:** M25 is 3.5; keep it as a check.
+- **Watch out:** 5000 √f_ck is the **elastic modulus**, a common wrong option.
+
+### F1.34 Ultrasonic pulse velocity ⭐
+
+**V = L ÷ t**
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| L | Path length | m (or km) |
+| t | Transit time | s |
+| V | Pulse velocity | m/s (or km/s) |
+
+- **Use:** finding cracks, voids and honeycombs without breaking.
+- **Conditions:** couplant on both faces; direct method is best.
+- **Example (AI practice):** 300 mm in 75 μs → **4 km/s**, good.
+- **Application:** checking old bridges.
+- **Shortcut:** mm ÷ μs = km/s directly.
+- **Watch out:** longer time means lower quality.
+
+## 1.12 Admixtures: mind map and table
+
+<div class="map"><p class="root"><b>Admixture = anything except cement, water and aggregate</b> Added before or during mixing.</p><ul><li><p><b>Chemical: water</b> Free the trapped water.</p><ul><li><b>Plasticizer</b> Cuts 5–15%. Lignosulphonate.</li><li><b>Superplasticizer</b> Cuts up to 30%. SMF, SNF, PCE.</li></ul></li><li><p><b>Chemical: time</b> Change the setting.</p><ul><li><b>Accelerator</b> Cold weather, repair. Calcium chloride.</li><li><b>Retarder</b> Hot weather, long haul. Gypsum, sugar.</li></ul></li><li><p><b>Mineral: from industry</b> Reacts with Ca(OH)₂.</p><ul><li><b>Fly ash</b> Thermal power plant.</li><li><b>GGBS</b> Iron blast furnace.</li><li><b>Silica fume</b> Ferrosilicon. Finest.</li></ul></li><li><p><b>Mineral: other</b> Also pozzolana.</p><ul><li><b>Rice husk ash</b> Farm waste, rich in silica.</li><li><b>Metakaolin, surkhi</b> Burnt clay.</li><li><b>Volcanic ash</b> Natural.</li></ul></li></ul></div>
+
+| Material | Usual quantity (class) | Remember |
+|---|---|---|
+| Plasticizer | 0.1–0.4% of cement | IS 9103 |
+| Superplasticizer | 0.5–2% | PCE for SCC |
+| Calcium chloride | Up to 2% | Never in prestressed concrete |
+| Fly ash in PPC | 15–35% | Round grains, less water |
+| Slag in PSC | 25–70% | Marine |
+| Silica fume | 5–10% | 100 times finer than cement |
+| Rice husk ash | 10–20% | 85–95% silica |
+
+Details: [Class 10](../../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md)
+
+Sources: [Class 1](../../01_Subjects/Unit_01_Building_Materials_and_Construction/01_Concrete_Technology_Class_01.md) · [Class 2](../../01_Subjects/Unit_01_Building_Materials_and_Construction/02_Concrete_Technology_Class_02.md) · [Class 3](../../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) · [Class 4](../../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md) · [Class 5](../../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) · [Class 6](../../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) · [Class 7](../../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md) · [Class 8](../../01_Subjects/Unit_01_Building_Materials_and_Construction/08_Concrete_Technology_Class_08.md) · [Class 9](../../01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md) · [Class 10](../../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md)

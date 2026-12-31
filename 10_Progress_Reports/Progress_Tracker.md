@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -10,7 +10,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 
 | Unit | Subject | Topics | Not Started | Learning | Understood | Practised | Revision Due | Mastered | Accuracy |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Building Materials and Construction Practices | 23 | 21 | 2 | 0 | 0 | 0 | 0 | 94% (class test 2026-12-30, cement) · 75% (Saturday 26 Dec test, Concrete Classes 1–3) |
+| 1 | Building Materials and Construction Practices | 23 | 20 | 3 | 0 | 0 | 0 | 0 | 94% (class test 2026-12-30, cement) · 75% (Saturday 26 Dec test, Concrete Classes 1–3) |
 | 2 | Engineering Survey | 16 | 16 | 0 | 0 | 0 | 0 | 0 | – |
 | 3 | Engineering Mechanics and Strength of Materials | 17 | 17 | 0 | 0 | 0 | 0 | 0 | – |
 | 4 | Structural Analysis | 12 | 12 | 0 | 0 | 0 | 0 | 0 | – |
@@ -37,6 +37,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-24 | Concrete Technology Classes 1, 2, 3 (new subject, Unit 1) | 1.06 (cement: manufacture, oxides, gypsum, Bogue's compounds, hydration, fineness, setting, OPC grades); 1.10 (introduction); 1.05 and 1.12 (one or two slides only) | 1.06 and 1.10 Not Started → Currently Learning; 1.05, 1.12 stay Not Started (no recall check yet) |
 | 2026-12-29 | Concrete Technology Classes 4, 5 | 1.06 (types of cement; field and laboratory tests on cement) | 1.06 Currently Learning (no recall check yet) |
 | 2026-12-30 | Concrete Technology Classes 6, 7 | 1.05 (classification, shape, density, moisture conditions, bulking of sand); 1.06 (question practice on tests) | 1.05 Not Started → Currently Learning; 1.06 Currently Learning (no recall check yet) |
+| 2026-12-31 | Concrete Technology Classes 8, 9, 10 | 1.05 (fineness modulus); 1.10 (w/c, grades, workability and its tests, production, tests on hardened concrete); 1.12 (chemical and mineral admixtures) | 1.12 Not Started → Currently Learning; 1.05, 1.10 Currently Learning (no recall check yet) |
 
 ## Test score history
 

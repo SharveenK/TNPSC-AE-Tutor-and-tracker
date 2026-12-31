@@ -1,6 +1,6 @@
 # Class Links Index
 
-_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
 
 Original class URLs only (videos are not downloaded or copied).
 
@@ -40,3 +40,6 @@ _Will be updated when shared._
 | 2026-12-29 | 1 | Concrete Technology – Class 5 (Er. S. Sathish, VGO IAS Academy): tests on cement: field tests, fineness (sieve, Blaine), standard consistency, setting time, soundness, compressive and tensile strength, specific gravity, water for each test | [YouTube live](https://youtube.com/live/8fwhATRMP9w?feature=share) | [Class 5 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) |
 | 2026-12-30 | 1 | Concrete Technology – Class 6 (Er. S. Sathish, VGO IAS Academy): revision questions on tests on cement; classification of aggregates by size, source, shape and density; flaky and elongated; moisture conditions (oven dry, air dry, SSD, wet) | [YouTube live](https://youtube.com/live/ZNliEHfEbN8?feature=share) | [Class 6 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) |
 | 2026-12-30 | 1 | Concrete Technology – Class 7 (Er. S. Sathish, VGO IAS Academy): revision questions on tests on cement; bulking of sand: cause, three-phase view, moisture graph, fine and coarse sand, field test, effect on volume batching | [YouTube live](https://youtube.com/live/PN-FLWpm334?feature=share) | [Class 7 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md) |
+| 2026-12-31 | 1 | Concrete Technology – Class 8 (Er. S. Sathish, VGO IAS Academy): fineness modulus and mixing of aggregates, water–cement ratio and Abrams' law, grades of concrete, characteristic and target mean strength, workability factors, slump test | [YouTube live](https://youtube.com/live/RnPxXBrkObo?feature=share) | [Class 8 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/08_Concrete_Technology_Class_08.md) |
+| 2026-12-31 | 1 | Concrete Technology – Class 9 (Er. S. Sathish, VGO IAS Academy): workability tests (slump, compaction factor, Vee-Bee, flow table, Kelly ball), properties of fresh concrete, production of concrete (batching to curing), questions | [YouTube live](https://youtube.com/live/3xAOgvK8roc?feature=share) | [Class 9 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md) |
+| 2026-12-31 | 1 | Concrete Technology – Class 10 (Er. S. Sathish, VGO IAS Academy): tests on hardened concrete (compressive, split tensile with 2P/πLD derivation, flexural, rebound hammer, UPV), chemical and mineral admixtures, exam-paper questions | [YouTube live](https://youtube.com/live/RFtnZuxkIwM?feature=share) | [Class 10 notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md) |

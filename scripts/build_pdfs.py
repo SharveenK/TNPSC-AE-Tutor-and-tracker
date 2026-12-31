@@ -35,6 +35,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
 BUILD_VERSION = "1"  # bump to force every PDF to rebuild after a layout change
 SITE_URL = "https://sharveenk.github.io/TNPSC-AE-Tutor-and-tracker"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -91,7 +92,7 @@ def clean(md):
             if line.startswith("**Related:**"):
                 continue
             # [text](relative/link) -> text ; keep http(s) links
-            line = re.sub(r"\[([^\]]+)\]\((?!https?://)[^)]*\)", r"\1", line)
+            line = re.sub(r"(?<!!)\[([^\]]+)\]\((?!https?://)[^)]*\)", r"\1", line)
             line = line.replace("🏠 ", "").replace("🏠", "")
             if re.match(r"^\*\*[^*]+:\*\*", line):
                 line = line.rstrip() + "  "  # keep "**Label:** value" lines on their own lines
@@ -143,6 +144,11 @@ def collect(root, units):
                     print(f"warning: {f} has no '**Syllabus topics:**' line, skipped", file=sys.stderr)
                 hit = ids & started
                 if hit:
+                    # pictures: make "images/x.jpg" findable from the repo root
+                    rel = f.parent.relative_to(root).as_posix()
+                    raw = re.sub(r"(!\[[^\]]*\]\()(?!https?://)", rf"\g<1>repo:{rel}/", raw)
+                    # a closed box cannot be opened on paper: print proofs open
+                    raw = raw.replace("<details><summary>Full proof", "<details open><summary>Full proof")
                     entry["notes"].append((f, raw))
                     entry["notes_topics"] |= hit
         ff = unit_dir(root, n, "02_Formula_Book/Subject_Wise")
@@ -229,7 +235,7 @@ def render(cover_md, md, out_pdf, title, css, chrome):
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         (td / "cover.md").write_text(cover_md, encoding="utf-8")
-        (td / "in.md").write_text(md, encoding="utf-8")
+        (td / "in.md").write_text(md.replace("](repo:", f"]({ROOT.as_uri()}/"), encoding="utf-8")
         (td / "head.html").write_text(f"<style>\n{css}\n</style>\n", encoding="utf-8")
         fmt = "markdown-smart+pipe_tables"
         subprocess.run(["pandoc", str(td / "cover.md"), "-f", fmt, "-t", "html5", "--mathml",

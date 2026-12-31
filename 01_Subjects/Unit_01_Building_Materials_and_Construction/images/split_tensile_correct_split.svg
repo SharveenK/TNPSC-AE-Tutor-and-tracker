@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1b2a3a">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a3a"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect width="900" height="400" fill="#fff"/>
+<text x="190" y="28" text-anchor="middle" font-weight="bold">1. End view under load</text>
+<path d="M190 48V92" stroke="#1b2a3a" stroke-width="4" marker-end="url(#a)"/><text x="206" y="68">P</text>
+<rect x="172" y="94" width="36" height="10" fill="#a9794a"/><rect x="172" y="304" width="36" height="10" fill="#a9794a"/>
+<circle cx="190" cy="204" r="100" fill="#d9dcdf" stroke="#4a5560" stroke-width="2"/>
+<path d="M190 106l-5 28 9 30-8 34 8 36-7 34 3 34" fill="none" stroke="#1b2a3a" stroke-width="4"/>
+<g stroke="#b3261e" stroke-width="2.5"><path d="M176 164H118" marker-end="url(#r)"/><path d="M176 204H112" marker-end="url(#r)"/><path d="M176 244H118" marker-end="url(#r)"/><path d="M204 164H262" marker-end="url(#r)"/><path d="M204 204H268" marker-end="url(#r)"/><path d="M204 244H262" marker-end="url(#r)"/></g>
+<path d="M190 360V318" stroke="#1b2a3a" stroke-width="4" marker-end="url(#a)"/><text x="206" y="350">P</text>
+<text x="312" y="100" font-size="15">hardboard</text><text x="312" y="118" font-size="15">strip</text><path d="M308 100H214" stroke="#4a5560"/>
+<text x="190" y="388" text-anchor="middle" font-size="15">Crack is vertical, in line with P</text>
+<path d="M420 40V370" stroke="#c5ccd3"/>
+<text x="660" y="28" text-anchor="middle" font-weight="bold">2. After splitting: two half cylinders</text>
+<g stroke="#4a5560" stroke-width="2">
+<path d="M540 130L650 70V230L540 290z" fill="#f6c667"/>
+<path d="M540 130A80 80 0 0 0 540 290z" fill="#d9dcdf"/>
+<path d="M540 130L650 70" fill="none"/>
+<path d="M690 130A80 80 0 0 1 690 290z" fill="#d9dcdf"/>
+<path d="M690 130L800 70A80 80 0 0 1 857 206L747 266A80 80 0 0 0 690 130z" fill="#c3c8cd"/>
+</g>
+<text x="595" y="186" text-anchor="middle" font-size="15" font-weight="bold">A = L × D</text>
+<path d="M528 134V286" stroke="#1b2a3a" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/><text x="488" y="216">D</text>
+<path d="M548 306L654 248" stroke="#1b2a3a" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/><text x="610" y="302">L</text>
+<path d="M452 210H424" stroke="#b3261e" stroke-width="3" marker-end="url(#r)"/><path d="M864 170H894" stroke="#b3261e" stroke-width="3" marker-end="url(#r)"/>
+<text x="660" y="356" text-anchor="middle" font-size="15">Broken face is a flat rectangle, full length L and full diameter D</text>
+</svg>
