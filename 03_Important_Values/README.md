@@ -1,12 +1,12 @@
 # Important Values, Constants and Code Provisions
 
-_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
 
 Each entry: correct value · code and edition · mnemonic · why it matters · possible TNPSC MCQ. Code values and classroom approximations are marked separately.
 
 | Unit | Value / provision | Code & edition | Verified? | File |
 |---|---|---|---|---|
-| 1 | OPC fineness 225 m²/kg, setting 30 / 600 min, strengths of OPC 33 / 43 / 53, MgO 6%, loss on ignition, chloride; oxide %, Bogue's compounds %, gypsum, kiln temperature, 23 + 15 = 38% water; types of cement (setting times, fineness, heat, C₃A, slag, pozzolana, pigment); test values (90 μ, 10%, plunger, needle, 0.85P, 0.78P, 10 mm, 3.15); aggregates (4.75 mm, 75 μ, voids by shape, 0.6 / 1.8, density, SSD, bulking 4–6%) | Concrete Technology Class 1–7 PDFs; IS 269:2015 and the IS code of each cement; IS 4031; IS 2386 Parts 1 and 3 | IS 269 values checked; percentages are class or textbook values | [Unit 1 values](Unit_01_Building_Materials_Values.md) |
+| 1 | OPC fineness 225 m²/kg, setting 30 / 600 min, strengths of OPC 33 / 43 / 53, MgO 6%, loss on ignition, chloride; oxide %, Bogue's compounds %, gypsum, kiln temperature, 23 + 15 = 38% water; types of cement (setting times, fineness, heat, C₃A, slag, pozzolana, pigment); test values (90 μ, 10%, plunger, needle, 0.85P, 0.78P, 10 mm, 3.15); aggregates (4.75 mm, 75 μ, voids by shape, 0.6 / 1.8, density, SSD, bulking 4–6%, fineness modulus); concrete (grades, slump, compaction factor, curing, cube, split tensile, flexure, UPV); admixtures | Concrete Technology Class 1–10 PDFs; IS 269:2015 and the IS code of each cement; IS 4031; IS 2386 Parts 1 and 3; IS 456, IS 516, IS 1199, IS 5816, IS 13311 | IS 269 values checked; percentages are class or textbook values | [Unit 1 values](Unit_01_Building_Materials_Values.md) |
 | 10 | SOR (SE, yearly), data for estimate, units of measurement, technical spec → NBC | Class 1 PDF (classroom values) | Partly | [Unit 10 values](Unit_10_Estimation_Values.md) |
 | 10 | Contractor's profit 10%, labour 25%, lead > 8 km, trade/group system, deduction rules (0.1 / 0.5 / 3 m²), accuracy (0.01), units of works, out-turn table, lead 30 m / lift 1.5 m | Class 2–4 PDFs; IS 1200 Parts 3 and 12 for deduction rules | Partly (deduction rules verified) | [Unit 10 values](Unit_10_Estimation_Values.md) |
 | 10 | Steel thumb-rule %, D²/162, densities (1440/2400/2500/7850), cement bag 50 kg = 0.0347 m³ = 35 L, modular & traditional brick sizes, wall thickness, 500 bricks/m³ | Class 5 PDF; IS 456, IS 875 (Part 1), IS 1077 | Mostly (2 density values flagged) | [Unit 10 values](Unit_10_Estimation_Values.md) |

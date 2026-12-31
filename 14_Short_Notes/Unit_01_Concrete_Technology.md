@@ -1,8 +1,8 @@
 # Unit 1 short notes: Concrete Technology
 
-_Last Updated: 2026-12-30_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [Short notes](README.md) · [Full class notes](../01_Subjects/Unit_01_Building_Materials_and_Construction/README.md) · [🏠 Home](../README.md)
 
-Covers Classes 1 to 7. Percentages are class or textbook values. Code values are marked with the code number.
+Covers Classes 1 to 10. Percentages are class or textbook values. Code values are marked with the code number.
 
 ## 1.10 Concrete basics
 
@@ -213,6 +213,109 @@ See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_
 
 Full notes: [Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md) · Formulas [F1.16 to F1.22](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md)
 
+## 1.05 Fineness modulus
+
+- <dfn>Fineness modulus</dfn>: index of average size = Σ **cumulative** % retained ÷ 100. Higher = coarser.
+- Sand <mark>2.5–3</mark> (range 2.0–3.2). Coarse aggregate <mark>6–8</mark>, usually 7.
+- Fine as % of coarse: (F₂ − F) ÷ (F − F₁) × 100.
+- Sand zones (IS 383): I coarse, II and III common, IV fine.
+
+## 1.10 Water-cement ratio and grades
+
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#110-fresh-concrete-mind-map-and-table).
+
+- w/c up: strength **down**, workability **up**. Law by **Duff Abrams**.
+- <dfn>Characteristic strength</dfn>: not more than <mark>5%</mark> of results fall below it.
+- Target mean strength = f_ck + <mark>1.65 σ</mark>.
+- M10 1:3:6 · M15 1:2:4 · M20 1:1.5:3 · M25 1:1:2. IS 456 allows nominal mix only up to M20.
+
+| IS 456 | Grades |
+|---|---|
+| 1978 | **7**, M10 to M40 |
+| 2000 | **15**: ordinary M10–M20, standard M25–M55, high strength M60–M80 |
+
+- Mix design code: **IS 10262**. Design mix needs preliminary tests, nominal mix does not.
+
+Full notes: [Class 8](../01_Subjects/Unit_01_Building_Materials_and_Construction/08_Concrete_Technology_Class_08.md)
+
+## 1.10 Workability tests
+
+- Most important factor: **water content**. Time, temperature and A/C ratio up → workability down.
+
+| Test | Best for | Result | Remember |
+|---|---|---|---|
+| Slump | Medium | mm | 100 × 200 × 300 mm, 16 mm rod, 25 strokes |
+| Compaction factor | Low | W₁ ÷ W₂ | Always below 1 |
+| Vee-Bee | Very low | Seconds | V. Bahrner. More time, less workable |
+| Flow table | High | % | 15 drops, 12.5 mm |
+| Kelly ball | Medium | mm | 13.6 kg, field |
+
+| Workability | Slump | CF | Vee-Bee |
+|---|---|---|---|
+| Very low | 0–25 | 0.75–0.80 | 20–10 s |
+| Low | 25–50 | 0.80–0.85 | 10–5 s |
+| Medium | <mark>50–100</mark> | 0.85–0.92 | 5–2 s |
+| High | 100–150 | > 0.92 | 2–0 s |
+
+- **True** slump: accept. **Shear**: lack of cohesion. **Collapse**: too wet. **Zero**: very dry.
+- <dfn>Laitance</dfn>: weak dusty layer left by bleeding. <dfn>Harshness</dfn>: lack of fines.
+- <dfn>Plastic shrinkage</dfn>: cracks before hardening, evaporation faster than bleeding.
+
+## 1.10 Making concrete
+
+**Order:** batching → mixing → transporting → placing → compaction → finishing → curing.
+
+- Box 27 × 27 × 48 cm = 35 L = 1 bag. Accuracy: cement **±2%**, others **±3%**.
+- Mixing at least <mark>2 min</mark>, 15–20 rpm. Hand mixing: 10% extra cement.
+- Free fall <mark>1.5 m</mark> or less. Under water: **tremie**. RMC: **transit mixer**.
+- <mark>5% voids</mark> → about 30% strength loss. Slab: **screed vibrator**. Precast: **table vibrator**, **steam curing**.
+- Finishing: screeding → floating → trowelling.
+- Curing (IS 456): OPC <mark>7 days</mark>, hot and dry 10. Blended 10, hot and dry 14.
+
+Full notes: [Class 9](../01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md)
+
+## 1.10 Tests on hardened concrete
+
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#110-hardened-concrete-mind-map-and-table).
+
+| Test | Specimen | Formula | Code |
+|---|---|---|---|
+| Compressive | 150 mm cube | P ÷ A | IS 516 |
+| Split tensile | 150 × 300 cylinder, lying down | <mark>2P ÷ πLD</mark> | IS 5816 |
+| Flexural | 150 × 150 × 700 beam | PL ÷ bd² | IS 516 |
+| UPV | The structure | L ÷ t | IS 13311-1 |
+| Rebound hammer | The structure | Surface hardness | IS 13311-2 |
+
+- **Why 2P ÷ πLD:** broken face is a rectangle L × D. A line load turns only 2/π of P ÷ A into sideways tension.
+- Cube: 35 strokes, 27 ± 2 °C, 140 kg/cm²/min, each within ±15%.
+- Cylinder = <mark>0.8</mark> cube. 100 mm cube is stronger than 150 mm. Tension ≈ 10% of compression.
+- f_cr = <mark>0.7 √f_ck</mark>, also called modulus of rupture.
+- Cores: at least 3, average 85%, none below 75%.
+- UPV above 4.5 km/s excellent, 3.5–4.5 good, below 3 doubtful.
+
+## 1.12 Admixtures
+
+See also: [mind map](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#112-admixtures-mind-map-and-table).
+
+| Chemical (IS 9103) | Job | Example |
+|---|---|---|
+| Plasticizer | Cuts water 5–15% | Lignosulphonate |
+| Superplasticizer | Cuts up to 30% | SMF, SNF, PCE (SCC) |
+| Accelerator | Cold weather, emergency repair | Calcium chloride, max 2% |
+| Retarder | Hot weather, long haul | Gypsum, sugar |
+
+| Mineral | Source | Key value |
+|---|---|---|
+| Fly ash | Thermal power plant | 15–35% in PPC |
+| GGBS | Iron blast furnace | 25–70% in slag cement |
+| Silica fume | Ferrosilicon industry | 100 times finer than cement |
+| Rice husk ash | Farm waste | 85–95% silica |
+
+- Pozzolana + Ca(OH)₂ + water → **C-S-H gel**. Low heat, slow early strength.
+- Chloride corrodes steel: **never in prestressed** concrete.
+
+Full notes: [Class 10](../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md) · Formulas [F1.23 to F1.34](../02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md)
+
 ## Quick check
 
 Say the answer first, then open.
@@ -230,3 +333,10 @@ Say the answer first, then open.
 <details class="qa"><summary>What is SSD?</summary><p>Pores full of water, surface dry. It neither absorbs nor gives water.</p></details>
 <details class="qa"><summary>H₁ = 240 mm, H₂ = 200 mm. Bulking?</summary><p>40 ÷ 200 = 20%.</p></details>
 <details class="qa"><summary>Why does saturated sand not bulk?</summary><p>There is no air in the voids, so there is no surface tension film to hold grains apart.</p></details>
+<details class="qa"><summary>Cumulative % retained adds to 275. FM?</summary><p>2.75, a medium sand.</p></details>
+<details class="qa"><summary>Which workability test suits very stiff concrete, and its unit?</summary><p>Vee-Bee, in seconds.</p></details>
+<details class="qa"><summary>Can the compaction factor be 1.05?</summary><p>No. Partly compacted concrete cannot weigh more than fully compacted concrete.</p></details>
+<details class="qa"><summary>Why is the split tensile area L × D and not πD²/4?</summary><p>The cylinder splits along its length through the diameter, so the broken face is a rectangle.</p></details>
+<details class="qa"><summary>Standard cylinder splits at 212 kN. Tensile strength?</summary><p>212 ÷ 70.7 = 3.0 N/mm².</p></details>
+<details class="qa"><summary>f_cr of M25, and target mean strength if σ = 4?</summary><p>3.5 N/mm² and 31.6 N/mm².</p></details>
+<details class="qa"><summary>Hot day, long haul: which admixture? Emergency repair?</summary><p>Retarder. Accelerator.</p></details>

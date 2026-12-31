@@ -1,8 +1,8 @@
 # PYQ Collection – Unit 1: Concrete Technology
 
-_Last Updated: 2026-12-30_ · [PYQ index](README.md) · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [PYQ index](README.md) · [🏠 Home](../README.md)
 
-Questions 1 to 63 are from the [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) PDF 64 to 96 from [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md), and 97 to 131 from [Class 6](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) and [Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md), with the class key. Stems are shortened. **No exam name or year is printed on the slides, so none of these is marked as a verified genuine PYQ.** Cover the answer column and try first.
+Questions 1 to 63 are from the [Class 3](../01_Subjects/Unit_01_Building_Materials_and_Construction/03_Concrete_Technology_Class_03.md) PDF, 64 to 96 from [Class 4](../01_Subjects/Unit_01_Building_Materials_and_Construction/04_Concrete_Technology_Class_04.md), and 97 to 131 from [Class 6](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) and [Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md), 132 to 160 from [Class 9](../01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md) and 161 to 203 from [Class 10](../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md), with the class key. Stems are shortened. **No exam name or year is printed on the slides, so none of these is marked as a verified genuine PYQ.** Cover the answer column and try first.
 
 ## Scanned exam-paper questions
 
@@ -242,9 +242,135 @@ Label: **AI model question**. Work on paper, then open.
 
 <details><summary>Answers</summary><ol><li>36 ÷ 600 = <b>6%</b>.</li><li>6 − 1.5 = <b>4.5%</b>.</li><li>Free water = 26 kg. Add <b>164 kg</b> water, weigh <b>676 kg</b> sand.</li><li>Mean 22.5 mm; limits 13.5 mm and 40.5 mm. 12 is less than 13.5 and 45 is more than 40.5: <b>both</b>.</li><li>60 ÷ 200 = <b>30%</b>, factor <b>1.30</b>.</li><li>Dry sand 1.5 × 70 = 105 L; × 1.2 = <b>126 L</b>.</li><li>105 ÷ 1.2 = 87.5 L for 70 L of cement: <b>1 : 1.25</b>.</li><li>The 40% one (angular) for <b>both</b>.</li><li><b>No.</b> Saturated sand has no air in its voids, so bulking is zero.</li><li>(a) <b>barytes or magnetite</b>, (b) <b>pumice, cinder or expanded clay</b>, (c) <b>angular crushed stone</b>.</li></ol></details>
 
+## Class 9: workability and production
+
+Label: **Class practice, not PYQs**. Slides are titled "TNPSC Practice", with no exam or year.
+
+### Workability tests (set of 20; no. 12 is not in the PDF)
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 132 | 1 | Height of slump cone | 300 mm |
+| 133 | 2 | Bottom diameter of slump cone | 200 mm |
+| 134 | 3 | Diameter of the tamping rod in slump test | 16 mm |
+| 135 | 4 | Strokes per layer in slump test | 25 |
+| 136 | 5 | Slump that indicates lack of cohesion | Shear |
+| 137 | 6 | Best test for very stiff concrete | Vee-Bee |
+| 138 | 7 | Vee-Bee result is expressed in | Seconds |
+| 139 | 8 | Vee-Bee consistometer was developed by | V. Bahrner (Sweden) |
+| 140 | 9 | Compaction factor is the ratio of | Partial / full compacted weight |
+| 141 | 10 | Compaction factor test suits concrete of | Low workability |
+| 142 | 11 | Compaction factor for medium workability is about | 0.92 |
+| 143 | 13 | Kelly ball test measures | Penetration depth |
+| 144 | 14 | Weight of the Kelly ball | 13.6 kg |
+| 145 | 15 | Number of drops in flow table test (IS 1199:1959) | 15 |
+| 146 | 16 | Test that also indicates segregation tendency | Flow table |
+| 147 | 17 | Increase in water content makes workability | Increase |
+| 148 | 18 | Aggregate shape giving maximum workability | Rounded |
+| 149 | 19 | IS code of 1959 for workability tests | IS 1199 |
+| 150 | 20 | Slump range for medium workability (IS 456) | 50–100 mm |
+
+### Production of concrete (set of 10)
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 151 | 1 | Correct sequence of concrete production | Batching, mixing, transporting |
+| 152 | 2 | Most accurate method of batching | Weigh batching |
+| 153 | 3 | Volume of one 50 kg cement bag | 35 litres |
+| 154 | 4 | Minimum mixing time as per IS 456 | 2 minutes |
+| 155 | 5 | Concrete under water is placed using | Tremie |
+| 156 | 6 | Vibrator most suitable for slabs and pavements | Screed |
+| 157 | 7 | Honeycombing is mainly caused by | Poor compaction |
+| 158 | 8 | About 5% voids reduce strength by nearly | 30% |
+| 159 | 9 | Minimum curing period for OPC concrete (IS 456) | 7 days |
+| 160 | 10 | Curing method commonly used for precast units | Steam curing |
+
+## Class 10: hardened concrete
+
+Label: **Class practice, not PYQs**. Set of 20; nos. 12, 14, 16 and 18 are not in the PDF.
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 161 | 1 | Standard cube size for compressive strength | 150 mm |
+| 162 | 2 | Rate of loading in cube test (kg/cm²/min) | 140 |
+| 163 | 3 | Water temperature for curing test cubes | 27 ± 2 °C |
+| 164 | 4 | Cylinder size for split tensile test | 150 × 300 mm |
+| 165 | 5 | Split tensile strength is given by | 2P / (πDL) |
+| 166 | 6 | IS code for split tensile strength test | IS 5816 |
+| 167 | 7 | Flexural strength is also called | Modulus of rupture |
+| 168 | 8 | Flexural strength f_cr as per IS 456 | 0.7 √f_ck |
+| 169 | 9 | Size of the standard beam for flexure test | 150 × 150 × 700 mm |
+| 170 | 10 | Minimum number of cores to be tested (IS 456) | 3 |
+| 171 | 11 | Required average core strength (IS 456) | 85% of f_ck (no core below 75%) |
+| 172 | 13 | Rebound hammer test basically measures | Surface hardness |
+| 173 | 15 | IS code for rebound hammer test | IS 13311 (Part 2) |
+| 174 | 17 | Pulse velocity in UPV test | L / t |
+| 175 | 19 | Which is a non-destructive test | UPV test |
+| 176 | 20 | Tensile strength of concrete is nearly | 10% of compressive strength |
+
+## Class 10: admixtures
+
+Label: **Class practice, not PYQs**. Set of 10.
+
+| # | Set no. | Question (short) | Answer |
+|---|---|---|---|
+| 177 | 1 | IS code for chemical admixtures | IS 9103 |
+| 178 | 2 | Which is a superplasticizer | Sulphonated naphthalene formaldehyde |
+| 179 | 3 | Commonly used accelerator | Calcium chloride |
+| 180 | 4 | Admixture preferred in hot weather concreting | Retarder |
+| 181 | 5 | Plasticizers mainly help to | Reduce water |
+| 182 | 6 | Pozzolana reacts with which compound | Calcium hydroxide |
+| 183 | 7 | Fly ash is obtained from | Thermal power plants |
+| 184 | 8 | GGBS is a by-product of which industry | Iron |
+| 185 | 9 | Finest among cement, silica fume, fly ash, GGBS | Silica fume |
+| 186 | 10 | Rice husk ash is rich in | Silica |
+
+## Class 10: exam-paper questions
+
+Label: **Class-slide PYQ, year and source not verified**. The slide title is "TNPSC CTSE Previous Year Questions"; no year is printed. Answers are as ticked on the scans.
+
+| # | Paper no. | Question (short) | Answer | Note |
+|---|---|---|---|---|
+| 187 | 133 | Most suitable admixture for emergency repair work | Accelerators | Fast setting |
+| 188 | 134 | One of the most effective retarding agents | Common sugar | – |
+| 189 | 135 | Factor which does **not** affect workability: type of superplasticizer, its dosage, w/c ratio, volume of concrete | Volume of concrete | – |
+| 190 | 136 | Match: Vicat, Le Chatelier, slump, fineness test | Initial setting time · soundness · workability · mean size of grains | – |
+| 191 | 139 | No-fines concrete is | Lightweight concrete | No sand, more voids |
+| 192 | 141 | Fineness of cement is tested by | Air permeability method | – |
+| 193 | 142 | Concrete conveyed from mixer to placement through pipes | Pumped concrete | – |
+| 194 | 144 | Sieve set for coarse aggregate ("as per IS 565") | 80 mm to 4.75 mm | Same as the Class 8 list. The code number is as printed; not checked |
+| 195 | 145 | Before the setting time test, test for | Consistency | P is needed for 0.85P |
+| 196 | 119 | Filling ability and passing ability belong to | Self-compacting concrete | – |
+| 197 | 120 | Proper proportioning and complete mixing reduces (segregation, bleeding, pumping, spreading) | Bleeding | ⚠️ Segregation is also reduced. Marked as in the slide |
+| 198 | 121 | Bleeding of concrete leads to | Formation of pores inside and decrease in strength | – |
+| 199 | 122 | Correct statement: admixtures are added to concrete to | Delay the setting time and reduce the w/c ratio | – |
+| 200 | 123 | To prevent segregation, do not drop concrete from more than (½, 1, 1.5, 2 m) | 1 m (as ticked) | ⚠️ IS 456 cl. 13.2 and Class 9 say **1.5 m**. Ask the teacher about this key |
+| 201 | 128 | Mainly responsible for 7 days strength and hardness | Tricalcium silicate | Repeat of question 1 |
+| 202 | 92 | Effect of cold weather on concrete | Delay in setting and hardening | – |
+| 203 | 94 | Elastic modulus of concrete and aggregate are the same in | High strength concrete | Strong paste, close in stiffness to the stone |
+
+## AI model questions (Classes 8 to 10)
+
+Label: **AI model question**. Work on paper, then open.
+
+1. % retained on 4.75, 2.36, 1.18 mm, 600, 300, 150 μ: 4, 10, 16, 30, 24, 12. Find FM and the type of sand.
+2. Fine FM 2.6, coarse FM 7.0, required 5.8. Find fine aggregate as % of coarse and as % of total.
+3. M30, standard deviation 5 N/mm². Find the target mean strength.
+4. After lifting the cone the concrete is 260 mm high. Find the slump and the degree of workability.
+5. Empty cylinder 6 kg; with partly compacted concrete 17.2 kg; fully compacted 18.4 kg. Find the compaction factor.
+6. A standard cylinder splits at 150 kN. Find the tensile strength. What would a student get by wrongly using πD²/4?
+7. A 150 mm beam on 600 mm span fails at 27 kN, 230 mm from the nearer support. Find the flexural strength. What if the crack were at 160 mm?
+8. Three cubes give 24, 26 and 31 N/mm². Is the sample valid?
+9. Three cores of M20 concrete give 18, 17 and 14.5 N/mm² (equivalent cube). Accept?
+10. A wall 250 mm thick gives 100 μs. Find the velocity and quality. What may be inside?
+
+<details><summary>Answers</summary><ol><li>Cumulative 4, 14, 30, 60, 84, 96 = 288 → <b>2.88</b>, medium sand.</li><li>1.2 ÷ 3.2 = <b>37.5%</b> of coarse; 37.5 ÷ 137.5 = <b>27.3%</b> of total.</li><li>30 + 8.25 = <b>38.25 N/mm²</b>.</li><li><b>40 mm</b>, low.</li><li>11.2 ÷ 12.4 = <b>0.90</b>, medium.</li><li>150 ÷ 70.7 = <b>2.12 N/mm²</b>. The wrong area gives 150000 ÷ 17671 = 8.5, far too high for concrete in tension.</li><li>a > 200: PL/bd² = <b>4.8 N/mm²</b>. At 160 mm: <b>discard</b>.</li><li>Average 27; limits 22.95 to 31.05. All inside: <b>valid</b>.</li><li>Average 16.5, needs 17: <b>no</b>. (14.5 is also below 15.)</li><li>0.25 ÷ 0.0001 = <b>2.5 km/s</b>, doubtful. Cracks, voids or honeycombing.</li></ol></details>
+
 ## Pattern in these questions
 
 - **Bogue's compounds** are asked most: early strength (C₃S), later strength (C₂S), flash set and heat (C₃A).
 - Next: **gypsum**, **23% and 38% water**, **unit of fineness** and **setting times**.
 - Types of cement: **use → cement** is the usual pattern (dam, marine, road repair, underwater, canal lining, furnace), then **which compound or ingredient changes**.
 - Tests on cement: **apparatus → test** and the **four water formulas** repeat in every set.
+- Fresh concrete: **test → workability range** and **IS 456 limits** (1.5 m, 2 min, 7 days).
+- Hardened concrete: **specimen size, formula, IS number**. Admixtures: **use → type** and **source of the material**.

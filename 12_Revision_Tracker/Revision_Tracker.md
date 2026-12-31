@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -29,6 +29,9 @@ Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 
 | 1.06 (CT5) | Tests on cement: 90 μ, consistency, needles, test water 0.85P / 0.78P / P/4 + 3 / P/5 + 2.5, soundness 10 mm, briquette, 3.15 – [Concrete Class 5](../01_Subjects/Unit_01_Building_Materials_and_Construction/05_Concrete_Technology_Class_05.md) | 2026-12-29 | Due 2026-12-30 | 2027-01-01 | 2027-01-05 | 2027-01-28 | Strong (92%, tests on cement, class test 30 Dec) | 2026-12-30 (recall) + water numericals |
 | 1.05 (CT6) | Aggregates: 4.75 mm, voids by shape, flaky 0.6 / elongated 1.8, density, moisture states, SSD, water correction – [Concrete Class 6](../01_Subjects/Unit_01_Building_Materials_and_Construction/06_Concrete_Technology_Class_06.md) | 2026-12-30 | Due 2026-12-31 | 2027-01-02 | 2027-01-06 | 2027-01-29 | – (not tested yet) | 2026-12-31 (recall) |
 | 1.05 (CT7) | Bulking of sand: surface tension, three-phase view, 4–6%, fine 20–40%, (H₁ − H₂)/H₂, volume correction – [Concrete Class 7](../01_Subjects/Unit_01_Building_Materials_and_Construction/07_Concrete_Technology_Class_07.md) | 2026-12-30 | Due 2026-12-31 | 2027-01-02 | 2027-01-06 | 2027-01-29 | – (not tested yet) | 2026-12-31 (recall) + correction numericals |
+| 1.05, 1.10 (CT8) | FM and (F₂ − F)/(F − F₁), w/c and Abrams, f_ck + 1.65σ, 7 and 15 grades, workability factors – [Concrete Class 8](../01_Subjects/Unit_01_Building_Materials_and_Construction/08_Concrete_Technology_Class_08.md) | 2026-12-31 | Due 2027-01-01 | 2027-01-03 | 2027-01-07 | 2027-01-30 | – (not tested yet) | 2027-01-01 (recall) + FM numericals |
+| 1.10 (CT9) | Workability tests and table, fresh concrete defects, production, 1.5 m, 2 min, 7 days curing – [Concrete Class 9](../01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md) | 2026-12-31 | Due 2027-01-01 | 2027-01-03 | 2027-01-07 | 2027-01-30 | – (not tested yet) | 2027-01-01 (recall) + blank workability table |
+| 1.10, 1.12 (CT10) | Cube, 2P/πLD derivation, PL/bd², 0.7√f_ck, cores, hammer, UPV; chemical and mineral admixtures – [Concrete Class 10](../01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md) | 2026-12-31 | Due 2027-01-01 | 2027-01-03 | 2027-01-07 | 2027-01-30 | – (not tested yet) | 2027-01-01 (recall) + split tensile derivation |
 
 Classes 2–4 (2026-12-13), Class 5 (2026-12-14) Classes 6–7 (2026-12-15) and Class 8 (2026-12-16) are tracked as separate rows under 10.11 so each class gets its own recall schedule. Nothing is ticked until recall/practice is checked.
 
@@ -59,3 +62,5 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 **2026-12-30:** Concrete Technology Classes 6 and 7 learned (Day 0); new rows CT6, CT7. Day 1 recall for both due 2026-12-31, along with Day 7 for Classes 1–3. Due today: Classes 4 and 5 Day 1 recall, Estimating Class 15 Day 7. Nothing ticked: no recall was checked.
 
 **2026-12-30 class test, Estimation and Concrete Test 1 (141/150, 94%):** MCQ practice, not recall without notes, so no step is ticked. Bands for CT4 and CT5 added. C13, C14 and C15 stay Weak until a test with longer numericals confirms them: contracts 5/6 and valuation 32/35 here were mostly one-line questions. Extra practice: declining balance, contract types. The Sunday 27 Dec test is still pending. [Weak points](../04_Weak_Topic_Revision/Estimation_Concrete_Test_1_Weak_Points.md)
+
+**2026-12-31:** Concrete Technology Classes 8, 9 and 10 learned (Day 0); new rows CT8, CT9, CT10. Day 1 recall for all three due 2027-01-01, along with Day 3 for Classes 4 and 5. Due today: Classes 6 and 7 Day 1 recall, Classes 1–3 Day 7. Nothing ticked: no recall was checked.

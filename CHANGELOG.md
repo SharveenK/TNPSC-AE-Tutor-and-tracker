@@ -205,3 +205,12 @@
 ## 2026-12-30 (Estimation and Concrete Test 1 evaluated, 141/150)
 - Test page, weak points note, class test index, daily log, progress and revision trackers updated. Five test PDFs saved in the private Drive folder Tests/Class Tests/2026-12-30.
 - Facts missing from my notes added: F10.55 hook length, F10.56 bent-up bar, belting method, clinker size. Source: the class discussion PDF.
+
+## 2026-12-31 (Concrete Technology Classes 8, 9 and 10)
+- Read in full: CONCRETE TECHNOLOGY CLASS 8 (49 pages), CLASS 9 (70), CLASS 10 (78). Originals saved in parts in my private Google Drive; not committed here.
+- New: three class notes, formulas F1.23–F1.34, three mind maps, 27 important values, short notes, 72 class questions and 10 AI model questions. 1.12 Admixtures is now Currently Learning.
+- Two of my own split tensile images added to the Class 10 note, with a correction: the large picture shows a horizontal split, the real one is vertical. The animated GIF was left out because it shows the cylinder breaking across its length. A line diagram and the 2/π proof were added.
+- Checked with IS 516:1959, IS 1199:1959, IS 5816:1999, IS 13311 (Part 1):1992 and copies of IS 456:2000.
+- Flags: free fall 1 m in an exam key, slump layers 3 or 4, compaction factor tables, "CF > 1", grade grouping, sugar dose.
+- `scripts/build_pdfs.py`: pictures in notes now print in the PDFs.
+- Daily log, class links, PDF index, syllabus, progress and revision trackers updated.

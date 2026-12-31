@@ -1,6 +1,6 @@
 # TNPSC AE Civil (Code 398, Degree Standard) – Syllabus Tracker
 
-_Last Updated: 2026-12-30_
+_Last Updated: 2026-12-31_
 
 Source: official TNPSC syllabus PDF "Civil Engineering (Degree Standard), Code 398" uploaded by me on 2026-12-11. [Syllabus PDF](https://drive.google.com/file/d/1gmH_VVw3uellhDXb9HAIeC7Yxz-dKabh/view) (my private Google Drive). Topics below are split from the official unit text; wording is kept close to the PDF.
 
@@ -31,14 +31,14 @@ Folder: [`01_Subjects/Unit_01_Building_Materials_and_Construction`](../01_Subjec
 | 1.02 | Bricks | – | Not Started | – |
 | 1.03 | Stones | – | Not Started | – |
 | 1.04 | M-sand | – | Not Started | – |
-| 1.05 | Aggregates | 2026-12-24 (introduction only), 2026-12-30 (Concrete Technology Classes 6–7) | Currently Learning | 2026-12-30 |
+| 1.05 | Aggregates | 2026-12-24 (introduction only), 2026-12-30 (Concrete Technology Classes 6–7), 2026-12-31 (Class 8, fineness modulus) | Currently Learning | 2026-12-31 |
 | 1.06 | Cement | 2026-12-24 (Concrete Technology Classes 1–3), 2026-12-29 (Classes 4–5) | Currently Learning | 2026-12-29 |
 | 1.07 | Timber | – | Not Started | – |
 | 1.08 | Recycled materials | – | Not Started | – |
 | 1.09 | Modern materials: glass, plastic, FRP, ceramic | – | Not Started | – |
-| 1.10 | Concrete: properties and testing | 2026-12-24 (Class 1, introduction) | Currently Learning | 2026-12-24 |
+| 1.10 | Concrete: properties and testing | 2026-12-24 (Class 1, introduction), 2026-12-31 (Concrete Technology Classes 8–10) | Currently Learning | 2026-12-31 |
 | 1.11 | Concrete mix design | – | Not Started | – |
-| 1.12 | Admixtures | 2026-12-24 (introduction only) | Not Started | – |
+| 1.12 | Admixtures | 2026-12-24 (introduction only), 2026-12-31 (Class 10) | Currently Learning | 2026-12-31 |
 | 1.13 | Self-compacting concrete | – | Not Started | – |
 | 1.14 | Steel (as construction material) | – | Not Started | – |
 | 1.15 | Stone masonry | – | Not Started | – |

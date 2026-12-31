@@ -1,8 +1,16 @@
 # Update history
 
-_Last Updated: 2026-12-30_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
+_Last Updated: 2026-12-31_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
 
 Newest first. New updates go here, not on the home page.
+
+### 2026-12-31, Concrete Technology Classes 8, 9 and 10
+
+- [Class 8: fineness modulus, w/c ratio, grades, workability](01_Subjects/Unit_01_Building_Materials_and_Construction/08_Concrete_Technology_Class_08.md), [Class 9: workability tests and production](01_Subjects/Unit_01_Building_Materials_and_Construction/09_Concrete_Technology_Class_09.md) and [Class 10: hardened concrete and admixtures](01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md)
+- [Why split tensile strength is 2P/πLD](01_Subjects/Unit_01_Building_Materials_and_Construction/10_Concrete_Technology_Class_10.md), with my images, a line diagram and the proof
+- Formula page: mind maps for [fresh concrete](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#110-fresh-concrete-mind-map-and-table), [hardened concrete](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#110-hardened-concrete-mind-map-and-table) and [admixtures](02_Formula_Book/Subject_Wise/Unit_01_Building_Materials_and_Construction.md#112-admixtures-mind-map-and-table), and formulas F1.23–F1.34
+- [Short notes](14_Short_Notes/Unit_01_Concrete_Technology.md), [important values](03_Important_Values/Unit_01_Building_Materials_Values.md) and [72 class questions with 10 model questions](11_PYQ_Collection/Unit_01_Concrete_Technology.md#class-9-workability-and-production)
+- 1.12 Admixtures started (Currently Learning)
 
 ### 2026-12-30, Estimation and Concrete Test 1
 

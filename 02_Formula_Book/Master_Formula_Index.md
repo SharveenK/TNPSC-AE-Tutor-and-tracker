@@ -1,6 +1,6 @@
 # Master Formula Index
 
-_Last Updated: 2026-12-30_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
 
 Every formula added to `Subject_Wise/` gets one row here.
 
@@ -28,6 +28,18 @@ Every formula added to `Subject_Wise/` gets one row here.
 | 1 | 1.05 Moisture and shape | F1.20 Angularity number = 67 − 100W ÷ (CG) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
 | 1 | 1.05 Bulking of sand | F1.21 Bulking % = (H₁ − H₂) ÷ H₂ × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
 | 1 | 1.05 Bulking of sand | F1.22 Moist volume = dry volume × (1 + b) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-30 |
+| 1 | 1.05 Fineness modulus | F1.23 FM = Σ cumulative % retained ÷ 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.05 Fineness modulus | F1.24 Fine as % of coarse = (F₂ − F) ÷ (F − F₁) × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Grades and fresh concrete | F1.25 Nominal mix volumes, 35 L per bag | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Grades and fresh concrete | F1.26 Target mean strength = f_ck + 1.65 σ | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Grades and fresh concrete | F1.27 Slump = 300 − height | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Grades and fresh concrete | F1.28 Compaction factor = W₁ ÷ W₂ | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Grades and fresh concrete | F1.29 Flow % = (D − D₀) ÷ D₀ × 100 | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Hardened concrete | F1.30 Cube strength = P ÷ A | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Hardened concrete | F1.31 Split tensile = 2P ÷ (π L D) | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Hardened concrete | F1.32 Flexural strength = PL ÷ bd² or 3Pa ÷ bd² | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Hardened concrete | F1.33 f_cr = 0.7 √f_ck | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
+| 1 | 1.10 Hardened concrete | F1.34 Pulse velocity = L ÷ t | [Unit 1](Subject_Wise/Unit_01_Building_Materials_and_Construction.md) | 2026-12-31 |
 | 10 | 10.11 Estimating basics | F10.1 Cost = Area × Rate | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Taking off quantities | F10.2 Volume / area / running metre / Nos | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-12 |
 | 10 | 10.11 Analysis of rates | F10.3 Rate per unit = (materials + labour + profit) ÷ qty | [Unit 10](Subject_Wise/Unit_10_Project_Management_and_Estimation.md) | 2026-12-13 |
