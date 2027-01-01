@@ -338,7 +338,7 @@ Label: **Class-slide PYQ, year and source not verified**. The slide title is "TN
 | 191 | 139 | No-fines concrete is | Lightweight concrete | No sand, more voids |
 | 192 | 141 | Fineness of cement is tested by | Air permeability method | – |
 | 193 | 142 | Concrete conveyed from mixer to placement through pipes | Pumped concrete | – |
-| 194 | 144 | Sieve set for coarse aggregate ("as per IS 565") | 80 mm to 4.75 mm | Same as the Class 8 list. The code number is as printed; not checked |
+| 194 | 144 | Sieve set for coarse aggregate ("as per IS 565") | 80 mm to 4.75 mm | Same as the Class 8 list. ⚠️ The code number is as printed. Checked 2027-01-01: IS 565 is a DDT powder specification; test sieves are IS 460 |
 | 195 | 145 | Before the setting time test, test for | Consistency | P is needed for 0.85P |
 | 196 | 119 | Filling ability and passing ability belong to | Self-compacting concrete | – |
 | 197 | 120 | Proper proportioning and complete mixing reduces (segregation, bleeding, pumping, spreading) | Bleeding | ⚠️ Segregation is also reduced. Marked as in the slide |

@@ -19,6 +19,7 @@
 | [Full notes](01_Subjects/README.md) | Complete class notes for every unit started |
 | [Short notes](14_Short_Notes/README.md) | Quick revision of a topic |
 | [Formulas](02_Formula_Book/Subject_Wise/README.md) | Symbols, units, examples and a memory test |
+| [Code book sheet](15_Code_Book/README.md) | Which IS code is used for what, with 🔥 asked and ⭐ important codes |
 | [Important values](03_Important_Values/README.md) | Values, memory hooks and possible questions |
 | [Tests](06_Weekly_Tests/README.md) | Marked papers with explanations |
 
@@ -48,6 +49,7 @@
 - [Syllabus Tracker (every topic + status)](00_Syllabus/Syllabus_Tracker.md)
 - [Short notes](14_Short_Notes/README.md)
 - [Master Formula Index](02_Formula_Book/Master_Formula_Index.md)
+- [Code Book Reference Sheet](15_Code_Book/README.md)
 - [Important Values](03_Important_Values/README.md)
 - [Weak Topic Revision](04_Weak_Topic_Revision/README.md)
 - [Daily Study Log](05_Daily_Study_Log/README.md)
@@ -75,6 +77,7 @@
 11_PYQ_Collection/      topic-wise PYQs (genuine vs model, labelled)
 12_Revision_Tracker/    spaced repetition schedule
 14_Short_Notes/         quick revision notes, unit-wise
+15_Code_Book/           which code book is used for what, unit-wise
 13_PDF_Downloads/       PDF tracker + download page (auto-generated)
 pdfs/                   generated notes and formula-sheet PDFs (auto-built)
 scripts/                PDF and test-pack build scripts
@@ -87,4 +90,4 @@ Not Started → Currently Learning → Understood → Practised → Revision Due
 
 > Note: the official Code 398 syllabus has no separate Engineering Mathematics unit, so the subject folders follow the 10 official units instead of the generic list.
 
-_Last Updated: 2026-12-31_
+_Last Updated: 2027-01-01_

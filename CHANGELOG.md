@@ -214,3 +214,8 @@
 - Flags: free fall 1 m in an exam key, slump layers 3 or 4, compaction factor tables, "CF > 1", grade grouping, sugar dose.
 - `scripts/build_pdfs.py`: pictures in notes now print in the PDFs.
 - Daily log, class links, PDF index, syllabus, progress and revision trackers updated.
+
+## 2027-01-01 (code book sheet)
+- `15_Code_Book/README.md` added: codes for Units 1 and 10 with 🔥 / ⭐ marks, where each was asked, old and new numbers, traps. Update steps are in a comment at the top of that file.
+- Website: "Codes" in the menu, highlighted rows and a filter on that page. `scripts/build_pdfs.py` and the PDF workflow now also build `pdfs/Total_Civil_Code_Book_Sheet.pdf`.
+- PYQ collection Unit 1, question 194: note on the printed "IS 565" checked and corrected.

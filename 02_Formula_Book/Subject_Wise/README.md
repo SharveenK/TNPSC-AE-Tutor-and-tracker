@@ -1,6 +1,6 @@
 # Formula Book – Subject Wise
 
-_Last Updated: 2026-12-31_ · [Master index](../Master_Formula_Index.md)
+_Last Updated: 2026-12-31_ · [Master index](../Master_Formula_Index.md) · [Code book sheet](../../15_Code_Book/README.md)
 
 | Unit | Formulas | Topics |
 |---|---|---|

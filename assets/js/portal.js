@@ -108,6 +108,16 @@ for(const t of all('table',main)){const h=heads(t);if(h[0]!='Value / fact')conti
  const bar=el('div','tools','<input id="vq" type="search" placeholder="Search: brick, tender, plaster" aria-label="Search values">'),none=el('p','','No value matches. Try a shorter word.');none.hidden=true;
  t.replaceWith(bar,none,box);$('input',bar).oninput=e=>{const q=e.target.value.trim().toLowerCase();let n=0;for(const a of box.children){a.hidden=q&&!a.textContent.toLowerCase().includes(q);n+=!a.hidden}none.hidden=n>0}}
 
+/* ---------- code book: highlight asked and important codes, and a filter ---------- */
+{const T=all('table',main).filter(t=>heads(t)[0]=='Mark'&&heads(t)[1]=='Code');
+ if(T.length){const R=T.flatMap(rows).map(c=>c[0].parentNode),lv=r=>/🔥/.test(txt(r.cells[0]))?2:/⭐/.test(txt(r.cells[0]))?1:0;
+  R.forEach(r=>{const l=lv(r);if(l)r.classList.add(l>1?'asked':'imp')});
+  const bar=el('div','tools','<input type="search" placeholder="Search: cement, slump, brick, 456" aria-label="Search codes"><button class="btn" aria-pressed="true">All codes</button><button class="btn" aria-pressed="false">🔥 Asked only</button><button class="btn" aria-pressed="false">🔥 and ⭐</button>'),none=el('p','','No code matches. Try a shorter word, or press “All codes”.'),min=[0,2,1],bs=all('button',bar);none.hidden=true;let m=0;
+  const f=()=>{const q=$('input',bar).value.trim().toLowerCase();let n=0;R.forEach(r=>{r.hidden=lv(r)<m||!!q&&!r.textContent.toLowerCase().includes(q);n+=!r.hidden});none.hidden=n>0;
+   T.forEach(t=>{const e=rows(t).every(c=>c[0].parentNode.hidden);t.hidden=e;let h=(t.closest('.tw')||t).previousElementSibling;if(h&&h.tagName=='H3')h.hidden=e})};
+  bs.forEach((b,x)=>b.onclick=()=>{m=min[x];bs.forEach((o,y)=>o.setAttribute('aria-pressed',x==y));f()});$('input',bar).oninput=f;
+  const h=all('h2',main).find(x=>/^Unit \d/.test(txt(x)));h.before(bar,none)}}
+
 /* ---------- tables: scroll box, or stacked rows on a phone ---------- */
 for(const t of all('table',main)){const h=heads(t);
  if(h.length>3||(h.length==3&&rows(t).some(r=>r.some(c=>txt(c).length>45)))){if(h.some(Boolean)&&!t.classList.contains('sym')&&!t.closest('.mix')){t.classList.add('stack');if(rows(t).length==1)t.classList.add('one');rows(t).forEach(r=>r.forEach((c,n)=>{if(h[n])c.dataset.l=h[n]}))}}
