@@ -1,6 +1,6 @@
 # Important Values, Constants and Code Provisions
 
-_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
+_Last Updated: 2026-12-31_ · [Code book sheet](../15_Code_Book/README.md) · [🏠 Home](../README.md)
 
 Each entry: correct value · code and edition · mnemonic · why it matters · possible TNPSC MCQ. Code values and classroom approximations are marked separately.
 

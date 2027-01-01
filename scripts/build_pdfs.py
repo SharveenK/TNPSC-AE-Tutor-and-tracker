@@ -6,6 +6,7 @@ Outputs (in pdfs/):
   Unit_XX_<name>_Formula_Sheet.pdf  one per unit that has formulas for such topics
   Total_Civil_Notes.pdf             all unit notes together
   Total_Civil_Formula_Sheet.pdf     all unit formula sheets together
+  Total_Civil_Code_Book_Sheet.pdf   which code book is used for what (15_Code_Book)
 
 Rules:
   * Only topics whose status in 00_Syllabus/Syllabus_Tracker.md is not
@@ -128,7 +129,7 @@ def collect(root, units):
         title = {tid: t for tid, t, _ in u["topics"]}
         started = {tid for tid, st in status.items() if st != NOT_STARTED}
         entry = {"n": n, "name": u["name"], "notes": [], "notes_topics": set(),
-                 "formula": [], "formula_topics": set(), "values": None,
+                 "formula": [], "formula_topics": set(), "values": None, "code_topics": set(),
                  "status": status, "title": title}
         d = unit_dir(root, n, "01_Subjects")
         if d:
@@ -165,6 +166,14 @@ def collect(root, units):
         if vf and vf.is_file() and entry["notes"]:
             entry["values"] = vf.read_text(encoding="utf-8")
         plan[n] = entry
+    cf = root / "15_Code_Book" / "README.md"
+    if cf.is_file():
+        for sec in re.split(r"(?m)^(?=## )", cf.read_text(encoding="utf-8")):
+            m = re.match(r"## Unit (\d+):", sec)
+            t = re.search(r"(?m)^\*\*Topics:\*\*(.+)$", sec)
+            if m and t and int(m.group(1)) in plan:
+                e = plan[int(m.group(1))]
+                e["code_topics"] = {i for i in TOPIC_ID.findall(t.group(1)) if e["status"].get(i, NOT_STARTED) != NOT_STARTED}
     return plan
 
 
@@ -179,7 +188,7 @@ def topic_table(e, ids):
 
 def status_note(plan):
     sts = [st for e in plan.values() for tid, st in e["status"].items()
-           if tid in e["notes_topics"] | e["formula_topics"]]
+           if tid in e["notes_topics"] | e["formula_topics"] | e["code_topics"]]
     if sts and "Mastered" not in sts:
         return ("> No topic is **Mastered** yet under the mastery rules, so this PDF holds every topic "
                 "you have **started** (status shown for each). It grows automatically as you study.")
@@ -194,7 +203,7 @@ def cover(title, subtitle, plan, units_ids, kind):
              "</div>", "", status_note(plan), "", "**Topics in this PDF**", ""]
     for n in units_ids:
         e = plan[n]
-        ids = e["notes_topics"] if kind == "notes" else e["formula_topics"]
+        ids = e[f"{kind}_topics"]
         if len(units_ids) > 1:
             lines += [f"*Unit {n}: {e['name']}*", ""]
         lines += [topic_table(e, ids), ""]
@@ -278,7 +287,8 @@ def downloads_page(manifest, plan, today):
         return (f"| {label} | {topic_names(plan, m['topics'])} | {m['last_updated']} | "
                 f'<a href="../pdfs/{fn}" download style="{BTN}">⬇ Download</a> |')
     for fn, label in [("Total_Civil_Notes.pdf", "Total Civil Notes"),
-                      ("Total_Civil_Formula_Sheet.pdf", "Total Civil Formula Sheet")]:
+                      ("Total_Civil_Formula_Sheet.pdf", "Total Civil Formula Sheet"),
+                      ("Total_Civil_Code_Book_Sheet.pdf", "Code Book Reference Sheet")]:
         if fn in manifest:
             L.append(row(fn, label))
     L += ["", "## Unit-wise", "", "| Unit | PDF | Topics | Last updated | Download |",
@@ -376,6 +386,15 @@ def main():
                      cover(t, "All units · formula sheet", plan, form_units, "formula"),
                      "\n\n".join(formula_body(plan[n], True) for n in form_units),
                      set().union(*(plan[n]["formula_topics"] for n in form_units))))
+
+    code_units = [n for n, e in plan.items() if e["code_topics"]]
+    if code_units:
+        t = "Code Book Reference Sheet"
+        md = (root / "15_Code_Book" / "README.md").read_text(encoding="utf-8")
+        md = re.sub(r"(?s)<!--.*?-->\n*|<a [^>]*download>.*?</a>\n*", "", md)
+        jobs.append(("Total_Civil_Code_Book_Sheet.pdf", t,
+                     cover(t, "Which code book is used for what", plan, code_units, "code"), clean(md),
+                     set().union(*(plan[n]["code_topics"] for n in code_units))))
 
     manifest, changed = {}, []
     for fn, title, cov, md, ids in jobs:

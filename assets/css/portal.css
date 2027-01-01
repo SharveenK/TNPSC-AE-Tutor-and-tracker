@@ -104,3 +104,7 @@ ul.opts{list-style:none;padding:0;margin:14px 0;display:grid;gap:7px;max-width:8
 .brick text{font-size:32px}.plan text{font-size:27px}.mbar text{font-size:27px}
 .stack thead{display:none}.stack,.stack tbody{display:block}.stack tr{display:block;padding-block:11px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td.no,.stack td.yes{padding-left:8px}.stack td:first-child{font-weight:700}.stack td[data-l]:not(:first-child)::before,.stack.one td[data-l]::before{content:attr(data-l) ": ";color:var(--soft);font-weight:400}.stack td:empty{display:none}}
 @media print{.top,.side,footer,.tools{display:none}.page.toc{display:block}.f,.q{break-inside:avoid}}
+/* code book sheet: asked codes are filled, important codes have a side line */
+tr.asked{background:var(--mark)}tr.asked td:first-child{box-shadow:inset 4px 0 0 var(--blue)}tr.imp td:first-child{box-shadow:inset 4px 0 0 var(--line)}
+tr.asked td:first-child,tr.imp td:first-child{padding-left:12px}
+@media(max-width:600px){.stack tr.asked,.stack tr.imp{padding-left:14px;box-shadow:inset 4px 0 0 var(--blue)}.stack tr.imp{box-shadow:inset 4px 0 0 var(--line)}.stack tr.asked td:first-child,.stack tr.imp td:first-child{padding-left:0;box-shadow:none}}

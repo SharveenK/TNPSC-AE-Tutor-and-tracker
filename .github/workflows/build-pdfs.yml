@@ -10,6 +10,7 @@ on:
       - "01_Subjects/**"
       - "02_Formula_Book/**"
       - "03_Important_Values/**"
+      - "15_Code_Book/**"
       - "scripts/build_pdfs.py"
       - "scripts/pdf_style.css"
       - ".github/workflows/build-pdfs.yml"

@@ -1,8 +1,14 @@
 # Update history
 
-_Last Updated: 2026-12-31_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
+_Last Updated: 2027-01-01_ · [🏠 Home](README.md) · [Change record](CHANGELOG.md)
 
 Newest first. New updates go here, not on the home page.
+
+### 2027-01-01, Code Book Reference Sheet
+
+- New [Code Book Reference Sheet](15_Code_Book/README.md): which code is used for what in Unit 1 and Unit 10, with 🔥 for codes asked in questions and ⭐ for important ones
+- Old and new code numbers (IS 516, IS 5816, IS 13311, IS 1199, IS 1200, NBC), codes that get mixed up, and a memory test
+- Question 194 in the [concrete question collection](11_PYQ_Collection/Unit_01_Concrete_Technology.md): "IS 565" for sieves is a wrong number, test sieves are IS 460
 
 ### 2026-12-31, Concrete Technology Classes 8, 9 and 10
 
