@@ -1,4 +1,21 @@
 {
+  "Total_Civil_Code_Book_Sheet.pdf": {
+    "title": "Code Book Reference Sheet",
+    "topics": [
+      "1.05",
+      "1.06",
+      "1.10",
+      "1.12",
+      "10.11",
+      "10.12",
+      "10.13",
+      "10.14",
+      "10.15",
+      "10.16"
+    ],
+    "hash": "cc25758af0292e47073f2cfb6fbc2f60ffa31e3098f69ae24f88022083bc5733",
+    "last_updated": "2027-01-01"
+  },
   "Total_Civil_Formula_Sheet.pdf": {
     "title": "Total Civil Formula Sheet",
     "topics": [
