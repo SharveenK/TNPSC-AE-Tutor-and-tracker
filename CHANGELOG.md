@@ -222,3 +222,7 @@
 
 ## 2027-01-02 (Concrete Technology revision)
 - New month file `05_Daily_Study_Log/2027-01.md`: 2027-01-01 logged as a study day (self-revision of Concrete Technology Classes 1–10; class and 1 hour not stated). Notes added to the revision and progress trackers. No recall step ticked, no topic status changed.
+
+## 2027-01-02 (code book sheet shortened, at my request)
+- `15_Code_Book/README.md`: only codes named in the class PDFs, checked page by page. Removed IS 3466, IS 460, IS 16714, IS 1077, IS 3861, IS 1786, SP 27, the Acts and tender rules, and the sections on old and new numbers, traps, memory test and sources (they stay in Git history). Added IS 6909, IS 800 and IS 875, which the class PDFs name.
+- Update rules at the top of that file rewritten.
