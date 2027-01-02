@@ -4,6 +4,12 @@ _Last Updated: 2027-01-02_ · [🏠 Home](README.md) · [Change record](CHANGELO
 
 Newest first. New updates go here, not on the home page.
 
+### 2027-01-02, original TNPSC papers analysed
+
+- New [original paper analysis](11_PYQ_Collection/AE_Civil_Original_Papers.md): 600 questions from the official 2024, 2025 and 2026 papers, by unit and question type
+- 25 official concrete questions, and 44 from the older papers in a coaching compilation
+- Ten class-slide questions in the [concrete collection](11_PYQ_Collection/Unit_01_Concrete_Technology.md) now have a confirmed paper year
+
 ### 2027-01-02, Concrete Technology revision logged
 
 - [1 January study log](05_Daily_Study_Log/2027-01.md): full Concrete Technology chapter revised, Classes 1 to 10
