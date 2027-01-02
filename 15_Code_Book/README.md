@@ -37,7 +37,7 @@ Namma class PDF-la sonna code books mattum. Each topic mudiya mudiya, adhoda cod
 | 🔥 | **IS 455** | Portland slag cement | Slag 25–70% |
 | 🔥 | **IS 1489** | Portland Pozzolana Cement (PPC) | Fly ash 15–35% |
 | 🔥 | **IS 12600** | Low heat cement | 65 cal/g at 7 days |
-| ⭐ | **IS 8041** | Rapid hardening cement | |
+| 🔥 | **IS 8041** | Rapid hardening cement | |
 | ⭐ | **IS 12330** | Sulphate resisting cement | C₃A up to 5% |
 | ⭐ | **IS 6452** | High alumina cement | |
 |  | **IS 8042** | White cement | |

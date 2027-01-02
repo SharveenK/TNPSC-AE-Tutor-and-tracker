@@ -226,3 +226,7 @@
 ## 2027-01-02 (code book sheet shortened, at my request)
 - `15_Code_Book/README.md`: only codes named in the class PDFs, checked page by page. Removed IS 3466, IS 460, IS 16714, IS 1077, IS 3861, IS 1786, SP 27, the Acts and tender rules, and the sections on old and new numbers, traps, memory test and sources (they stay in Git history). Added IS 6909, IS 800 and IS 875, which the class PDFs name.
 - Update rules at the top of that file rewritten.
+
+## 2027-01-02 (original papers)
+- Added `11_PYQ_Collection/AE_Civil_Original_Papers.md`: analysis of three official Code 398 papers and the concrete questions of six older papers (coaching compilation, key not official). The PDFs stay private.
+- Paper year added to ten class-slide questions in the Unit 1 collection. IS 8041 marked as asked in the Code Book Sheet. Test pattern rule added for Saturday tests.
