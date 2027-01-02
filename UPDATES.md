@@ -9,6 +9,10 @@ Newest first. New updates go here, not on the home page.
 - [1 January study log](05_Daily_Study_Log/2027-01.md): full Concrete Technology chapter revised, Classes 1 to 10
 - [Revision Tracker](12_Revision_Tracker/Revision_Tracker.md): no step ticked until the recall answers are checked
 
+### 2027-01-02, Code Book Reference Sheet made shorter
+
+- [Code Book Reference Sheet](15_Code_Book/README.md): now only the codes named in my class PDFs, with the code number and its use. Values are shown only where they must be remembered
+
 ### 2027-01-01, Code Book Reference Sheet
 
 - New [Code Book Reference Sheet](15_Code_Book/README.md): which code is used for what in Unit 1 and Unit 10, with 🔥 for codes asked in questions and ⭐ for important ones
