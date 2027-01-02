@@ -219,3 +219,6 @@
 - `15_Code_Book/README.md` added: codes for Units 1 and 10 with 🔥 / ⭐ marks, where each was asked, old and new numbers, traps. Update steps are in a comment at the top of that file.
 - Website: "Codes" in the menu, highlighted rows and a filter on that page. `scripts/build_pdfs.py` and the PDF workflow now also build `pdfs/Total_Civil_Code_Book_Sheet.pdf`.
 - PYQ collection Unit 1, question 194: note on the printed "IS 565" checked and corrected.
+
+## 2027-01-02 (Concrete Technology revision)
+- New month file `05_Daily_Study_Log/2027-01.md`: 2027-01-01 logged as a study day (self-revision of Concrete Technology Classes 1–10; class and 1 hour not stated). Notes added to the revision and progress trackers. No recall step ticked, no topic status changed.

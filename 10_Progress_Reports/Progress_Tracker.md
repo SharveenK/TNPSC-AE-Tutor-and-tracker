@@ -1,6 +1,6 @@
 # Progress Tracker
 
-_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
+_Last Updated: 2027-01-02_ · [🏠 Home](../README.md)
 
 Updated only from real study logs and test results.
 
@@ -38,6 +38,7 @@ PDF status (which topics are in each PDF, last updated date): [PDF Tracker & Dow
 | 2026-12-29 | Concrete Technology Classes 4, 5 | 1.06 (types of cement; field and laboratory tests on cement) | 1.06 Currently Learning (no recall check yet) |
 | 2026-12-30 | Concrete Technology Classes 6, 7 | 1.05 (classification, shape, density, moisture conditions, bulking of sand); 1.06 (question practice on tests) | 1.05 Not Started → Currently Learning; 1.06 Currently Learning (no recall check yet) |
 | 2026-12-31 | Concrete Technology Classes 8, 9, 10 | 1.05 (fineness modulus); 1.10 (w/c, grades, workability and its tests, production, tests on hardened concrete); 1.12 (chemical and mineral admixtures) | 1.12 Not Started → Currently Learning; 1.05, 1.10 Currently Learning (no recall check yet) |
+| 2027-01-01 | No new class reported. Self-revision of Concrete Technology Classes 1 to 10 | 1.05, 1.06, 1.10, 1.12 | All four Currently Learning (revised, recall not checked yet) |
 
 ## Test score history
 

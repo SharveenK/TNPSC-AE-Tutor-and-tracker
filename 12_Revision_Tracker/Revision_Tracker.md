@@ -1,6 +1,6 @@
 # Spaced Repetition Tracker
 
-_Last Updated: 2026-12-31_ · [🏠 Home](../README.md)
+_Last Updated: 2027-01-02_ · [🏠 Home](../README.md)
 
 Schedule: Day 0 learn → Day 1 recall without notes → Day 3 practice → Day 7 concept revision + MCQs → Day 30 retention test. Strong topics get longer gaps, weak topics shorter gaps + extra practice. A step is ticked only after recall/practice is verified, not after reading.
 
@@ -64,3 +64,5 @@ Bands from tests: Class 1 = Saturday 2026-12-12 (90%) + Sunday 2026-12-13 sectio
 **2026-12-30 class test, Estimation and Concrete Test 1 (141/150, 94%):** MCQ practice, not recall without notes, so no step is ticked. Bands for CT4 and CT5 added. C13, C14 and C15 stay Weak until a test with longer numericals confirms them: contracts 5/6 and valuation 32/35 here were mostly one-line questions. Extra practice: declining balance, contract types. The Sunday 27 Dec test is still pending. [Weak points](../04_Weak_Topic_Revision/Estimation_Concrete_Test_1_Weak_Points.md)
 
 **2026-12-31:** Concrete Technology Classes 8, 9 and 10 learned (Day 0); new rows CT8, CT9, CT10. Day 1 recall for all three due 2027-01-01, along with Day 3 for Classes 4 and 5. Due today: Classes 6 and 7 Day 1 recall, Classes 1–3 Day 7. Nothing ticked: no recall was checked.
+
+**2027-01-01:** self-revision of the full Concrete Technology chapter (Classes 1–10, rows CT1 to CT10) reported on 2027-01-02. Reading is not counted as a recall step, so nothing is ticked and the due dates stay. Recall questions covering all ten classes were given on 2027-01-02; steps will be ticked only after the answers are checked. Due on 2027-01-02: Classes 6–7 Day 3 practice.
